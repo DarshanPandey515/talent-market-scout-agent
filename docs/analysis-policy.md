@@ -1,0 +1,47 @@
+# Evidence and analysis policy
+
+## Hiring intent and search scope
+
+The API retains the exact submitted object in `raw_request`. `hiring_request` holds the normalized, effective context. Existing seniority and work-mode fields are reused; currency and remote scope are optional. Clarification merges answers without replacing the original input. Explicit plan edits change effective context and preserve original input.
+
+Remote scope distinguishes candidate location, employer advertisement location, and global eligibility. Adzuna advertisement location alone proves none of these eligibility conditions. Unknown seniority, arrangement, and eligibility stay unknown. Reports disclose incomplete remote coverage. Currency is a reporting preference, never a required keyword in job descriptions.
+
+A structured model proposes equivalent titles and explicit criteria. Criteria are constrained to the supplied role intent; location and currency cannot silently become inclusion keywords. Normalized title aliases run first. Unresolved title equivalence can use model evaluation with exact source quotes. Explicit preference conflicts and exclusions take precedence. Relevance decisions are retained in the report's search context.
+
+Searches retain titles, pages, age windows, returned counts, and provider matching counts. Matching counts from overlapping searches must not be summed. Retrieved unique advertisements are a sample, not the total number of jobs in a market. The target is a goal within the request and execution budgets, not a promise of complete coverage. Broadening runs at most twice and retains geography, preferences, and exclusions.
+
+## Skills
+
+Model extraction uses open vocabulary and requires exact supporting quotes. Aliases normalize to a canonical skill; each skill counts once per posting. Unsupported or negated requirements are rejected. Batch payloads use complete supplied snippets, with bounded posting counts. Adzuna snippets can omit requirements in full descriptions.
+
+A failed batch uses conservative explicit matching against a documented vocabulary, including common ML/GenAI technologies. This fallback cannot discover arbitrary skills; affected batches and reduced skill confidence are disclosed. It does not invalidate independently computed advertisement counts.
+
+## Compensation
+
+Prediction flags accept explicit boolean, numeric 0/1, and string 0/1 or true/false values. Missing or unrecognized values remain unknown. Employer-disclosed pay means at least one supplied salary bound with an explicitly non-predicted provenance flag. Disclosure share uses all relevant retrieved postings as the denominator and is independent of a usable salary band.
+
+Comparable records require two nonnegative finite ordered bounds, explicit pay period, known currency, and non-predicted provenance. Records are grouped by currency and period, using the largest eligible group in the requested currency when specified. No conversion or silent period annualization occurs. If the requested currency has no eligible group, no recommendation is invented.
+
+Each valid range contributes its midpoint. Median, 25th percentile, and 75th percentile are computed over these midpoints with linear interpolation. These are sample statistics of advertised ranges, not worker earnings or a guaranteed offer recommendation. One-sided, inconsistent, predicted, and unknown-provenance data cannot populate the comparable band.
+
+## Confidence
+
+Every insight identifies supporting posting IDs and explains its confidence. Supporting sample sizes below 10 are low, 10–29 medium, and at least 30 high. These are heuristic thresholds, not statistical confidence intervals or proof of representativeness. Skill insights using failed-batch fallback remain low. Verified count insight confidence is independent of skill failures and explicitly applies to the retrieved sample.
+
+## Required hiring-outlook labels
+
+The assessment requires exactly one of Favourable, Competitive, and Hard to fill. Current advertisements do not measure available candidates, time-to-hire, or comparative pay premiums. Accordingly, no Favourable conclusion is inferred from a small or empty sample.
+
+A provisional demand-pressure heuristic uses at least 30 relevant postings, at least 80% posted within 30 days, and distinct-employer count divided by posting count of at least 80% for Hard to fill. Otherwise the label is Competitive. Sample counts alone do not determine the label. All reasons disclose the absence of supply evidence and incomplete coverage. Below 30 postings, `evidence_sufficient` is false. With zero postings, Competitive is explicitly an unassessed schema placeholder, not a market conclusion. The UI prominently displays insufficient evidence.
+
+This convention preserves the assessment schema while exposing its limitations. A defensible supply-based Favourable classification would require additional evidence; none is fabricated.
+
+## Structured interpretation and exports
+
+Python owns arithmetic, evidence IDs, outlook rules, and report assembly. The model selects summary and recommendation facts by validated IDs, an approved title, and supported skills. It cannot introduce new numerical claims. Invalid selections retry through the provider layer and then use a disclosed deterministic fallback.
+
+JSON and Markdown derive from the same validated report. Both contain context, metrics, employer and skill evidence, pay disclosure, full run notes, and source references. Original input and effective search scope are distinguishable. Markdown includes all evidence IDs rather than silently truncating them.
+
+## Recovery and bounded execution
+
+The existing execution deadline, API ownership checks, duplicate-resume protection, checkpoints, and SSE persistence rules remain in force. Model calls have per-stage bounds. Search-model failure may use the approved first page through the same guarded search tool and records this fallback. API failures and exhausted budgets never authorize a broader unapproved market or an automatic repeated user request. Sanitized error categories omit credentials and model prompts.

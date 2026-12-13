@@ -1,11 +1,21 @@
-# Technical write-up
+# Talent Market Scout: design and limitations
 
-Talent Market Scout uses a typed LangGraph `StateGraph` to own the run. Django creates an owner-bound run record and invokes the graph with a stable UUID thread ID. A Postgres checkpointer saves graph state before either human pause. The frontend resumes that thread after clarification or plan approval, and a conditional database update prevents duplicate resumes. Django stores the final validated brief and normalized posting references for later inspection.
+## Architecture
 
-The graph first checks whether role, location, and country can be established without invention. It drafts a bounded search plan and pauses for approval. The PydanticAI search agent calls a thin adapter around a LangChain Core `@tool`, which is the single Adzuna implementation. Adzuna requests use a run-level outbound budget, validated query arguments, a short retry policy, and a PostgreSQL response cache. Coverage evaluation can extend the date window twice before analysis continues with the evidence available.
+A typed LangGraph StateGraph separates request assessment, clarification, approved search planning, bounded retrieval and broadening, relevance evaluation, parallel batch analysis, metrics, structured interpretation, and Markdown rendering. Original submitted input is retained alongside normalized effective hiring context. Seniority, work arrangement, remote scope and currency propagate through checkpoints, plan editing, filtering and reporting. Adzuna is exposed as a guarded LangChain tool used by the model through Pydantic AI.
 
-Relevant postings are sent to bounded analysis batches. The model extracts skills from snippets into a Pydantic schema; code checks posting IDs and textual support for every extracted skill. A failed batch uses explicit skill matching and records the fallback. Python computes counts, recency, employer and skill frequency, salary percentiles, and the summary sentence. The report schema, evidence IDs, and numeric fields are validated before Markdown is rendered from the same object. Provider selection follows Groq, OpenRouter, then Gemini when configured.
+## Human input and recovery
 
-Django and DRF were chosen over the assessment's suggested FastAPI stack to provide one ORM-backed run lifecycle alongside persistent checkpoints. This is a deliberate framework deviation. Neon is the intended single persistence platform. The design has no queue, Redis, or extraction cache because the assessment path is bounded and synchronous.
+`interrupt()` pauses for material ambiguity and again for search approval. `Command(resume=...)` continues the same checkpointed thread. Clear requests do not require optional preferences. Plan editing preserves the original request while changing effective scope. PostgreSQL checkpoints and the owner-bound API support refresh recovery. Opt-in POST SSE streams sanitized activity and persist terminal results before completion; disconnected clients do not automatically repeat requests.
 
-The main limitations are explicit: Adzuna descriptions may be snippets; salary fields lack a reliable period in many responses, so those rows cannot enter a comparable salary band; and postings measure demand rather than candidate supply. Confidence labels are simple sample-size heuristics. Two live sample runs are included. A production deployment must still verify the selected host's proxy timeout and public request path.
+## Evidence and output
+
+Title aliases resolve deterministic equivalence first; unresolved role matches use quote-backed model evaluation. Explicit exclusions and known preference conflicts take precedence; unknown attributes remain unknown. Open-vocabulary skill extraction supplies textual evidence and canonical aliases. Python counts unique postings, recency, employers, skills and salary statistics. Disclosed, predicted and unknown salary provenance remain separate. The model selects interpretation from verified facts, approved titles and supported skills; JSON and Markdown render the same complete report.
+
+## Failure modes
+
+Snippets omit requirements, remote advertisement location does not prove candidate eligibility, retrieval is a bounded sample, and salary periods are often missing. No salary band or conversion is fabricated. Model failures use disclosed conservative fallbacks and stage time bounds. Confidence is per insight, so skill failures do not downgrade independent counts. The required hiring outlook uses a documented provisional demand heuristic; candidate supply and time-to-hire remain unmeasured. Empty samples explicitly mark insufficient evidence rather than claiming favourable conditions.
+
+## Next steps
+
+Prioritize better eligibility evidence and representative retrieval, evaluate relevance and extraction against a labelled corpus, and add sourced currency conversion only when needed. Additional talent-supply evidence would make the outlook more defensible. See `analysis-policy.md` for exact formulas and thresholds. Automated fixtures and live examples are distinguished in `samples/README.md`.

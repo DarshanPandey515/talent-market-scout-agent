@@ -1,6 +1,6 @@
 # Talent Market Scout
 
-Talent Market Scout turns a hiring request into a short, evidence-linked market brief. It asks for missing details, lets a person approve the search, retrieves Adzuna job postings, and computes counts, recent activity, skills, and comparable salary statistics from the postings in that run.
+Talent Market Scout turns a hiring request into a short, evidence-linked market brief. It preserves optional seniority, work arrangement, remote-market scope, and reporting currency; asks for material missing details; lets a person approve the search; and retrieves real Adzuna postings. Reports distinguish the retrieved sample from market-wide totals.
 
 ```mermaid
 flowchart LR
@@ -82,8 +82,6 @@ Apply the included Django migration before starting the updated backend. Streami
 
 ## Limitations and attribution
 
-Adzuna supplies description snippets, so skill counts can miss requirements in full job descriptions. Model skill extraction is validated against snippets; a failed batch falls back to explicit skill matching and is disclosed in run notes. Salary percentiles exclude predicted values and records without an explicit comparable pay period; the salary band can therefore be unavailable. The hiring outlook is a demand-side indicator based on postings, not a measure of candidate supply. Confidence labels are heuristics, not statistical guarantees.
+Adzuna supplies description snippets, so skills and eligibility can be incomplete. Open-vocabulary model extraction requires source quotes; failed batches use conservative explicit matching and are disclosed. Unknown preferences and salary provenance are not treated as known. Salary statistics require an explicit comparable period and currency; no currency conversion is performed. A zero-result report marks outlook evidence insufficient, with a documented placeholder convention for the assessment's required labels. JSON and Markdown include complete run notes and source references.
 
-The application is designed for assessment-scale synchronous runs. Multiple concurrent runs multiply model usage, and a worker occupied by a run cannot serve another request. Deployment is deferred; the full hosted request path and proxy timeout remain to be checked after a host is selected.
-
-Job posting data is sourced from [Adzuna](https://developer.adzuna.com/). The included briefs are derived from live API responses; raw bulk responses are not committed.
+See [analysis policy](docs/analysis-policy.md) for normalization, denominators, confidence thresholds, outlook rules, fallback behavior, and limitations. Optional preferences are available under **Hiring preferences** in the composer and can be edited with the search plan.
