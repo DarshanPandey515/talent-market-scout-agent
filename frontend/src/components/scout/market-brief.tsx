@@ -114,8 +114,8 @@ export function MarketBrief({ run }: { run: Run }) {
             )}
             {!!brief.run_notes.failed_batches.length && (
               <p className="notice">
-                Some analysis batches used deterministic fallback. Review
-                confidence and supporting evidence before sharing.
+                Some analysis batches were degraded. Review the notes for
+                fallbacks or rejected claims before sharing.
               </p>
             )}
             {!!brief.run_notes.provider_errors.length && (

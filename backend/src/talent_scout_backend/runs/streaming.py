@@ -62,7 +62,9 @@ def task_activity(task):
         if result.get("failed_batch_ids"):
             status, message = (
                 "warning",
-                "Batch used deterministic fallback after model analysis failed",
+                "Rejected unsupported skill claims; retained verified evidence"
+                if any("rejected" in note for note in result.get("run_notes", []))
+                else "Batch used deterministic fallback after model analysis failed",
             )
         else:
             message = "Posting batch analysed"

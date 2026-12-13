@@ -95,7 +95,7 @@ def build_brief(
                 evidence_posting_ids=supporting,
                 confidence_reason=f"Exact supporting text; {metrics.analysed_count}/{metrics.relevant_count} relevant postings analysed. "
                 + (
-                    "Some batches used conservative fallback extraction."
+                    "Some batches required fallback or rejection of unsupported skill claims."
                     if failed_batches
                     else "Snippets may omit requirements from full descriptions."
                 ),
@@ -234,7 +234,7 @@ def render_markdown(brief: MarketBrief, metrics: MarketMetrics) -> str:
         "",
         f"- Postings retrieved: {brief.run_notes.postings_retrieved}",
         f"- Postings analysed: {brief.run_notes.postings_analysed}",
-        f"- Fallback batches: {', '.join(brief.run_notes.failed_batches) or 'None'}",
+        f"- Degraded analysis batches: {', '.join(brief.run_notes.failed_batches) or 'None'}",
     ]
     for heading, entries in (
         ("Clarification history", brief.run_notes.questions_and_answers),
