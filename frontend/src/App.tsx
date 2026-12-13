@@ -23,6 +23,10 @@ import { GlassLocationIcon } from "@/components/icons/glass/location";
 import { GlassAlertsIcon } from "@/components/icons/glass/alerts";
 import { MarketBrief } from "@/components/scout/market-brief";
 import { RunActivity } from "@/components/scout/run-activity";
+import {
+  HiringPreferences,
+  RemoteMarket,
+} from "@/components/scout/hiring-preferences";
 import { PlanEditor } from "@/components/scout/plan-editor";
 import { getRun, sendRun } from "@/lib/scout-api";
 import type { Activity, Run } from "@/lib/scout-types";
@@ -277,28 +281,42 @@ export function App() {
                     }}
                   >
                     <div className="clarification-fields">
-                      {pending.questions.map((question) => (
-                        <Input
-                          key={question}
-                          label={
-                            answerKey(question) === "country_code"
-                              ? `${question} Use a two-letter country code.`
-                              : question
-                          }
-                          value={answers[answerKey(question)] || ""}
-                          onChange={(value) =>
-                            setAnswers((current) => ({
-                              ...current,
-                              [answerKey(question)]:
-                                answerKey(question) === "country_code"
-                                  ? value.toLowerCase()
-                                  : value,
-                            }))
-                          }
-                          disabled={busy}
-                          required
-                        />
-                      ))}
+                      {pending.questions.map((question) =>
+                        answerKey(question) === "remote_scope" ? (
+                          <RemoteMarket
+                            key={question}
+                            value={answers.remote_scope || ""}
+                            onChange={(value) =>
+                              setAnswers((current) => ({
+                                ...current,
+                                remote_scope: value,
+                              }))
+                            }
+                            disabled={busy}
+                          />
+                        ) : (
+                          <Input
+                            key={question}
+                            label={
+                              answerKey(question) === "country_code"
+                                ? `${question} Use a two-letter country code.`
+                                : question
+                            }
+                            value={answers[answerKey(question)] || ""}
+                            onChange={(value) =>
+                              setAnswers((current) => ({
+                                ...current,
+                                [answerKey(question)]:
+                                  answerKey(question) === "country_code"
+                                    ? value.toLowerCase()
+                                    : value,
+                              }))
+                            }
+                            disabled={busy}
+                            required
+                          />
+                        ),
+                      )}
                     </div>
                   </ApprovalCard>
                 </MessageContent>
@@ -439,7 +457,7 @@ export function App() {
                       value={role}
                       onChange={setRole}
                       required
-                      maxLength={120}
+                      maxLength={100}
                       disabled={busy || restoring}
                     />
                     <Input
@@ -452,39 +470,17 @@ export function App() {
                       disabled={busy || restoring}
                     />
                   </div>
-                  <details>
-                    <summary className="cursor-pointer text-sm">
-                      Hiring preferences (optional)
-                    </summary>
-                    <div className="grid gap-3 py-3 sm:grid-cols-2">
-                      <Input
-                        label="Seniority"
-                        value={seniority}
-                        onChange={setSeniority}
-                        disabled={busy || restoring}
-                        maxLength={60}
-                      />
-                      <Input
-                        label="Work arrangement: remote, hybrid, onsite, or any"
-                        value={workMode}
-                        onChange={setWorkMode}
-                        disabled={busy || restoring}
-                      />
-                      <Input
-                        label="Reporting currency (three-letter code)"
-                        value={currency}
-                        onChange={(value) => setCurrency(value.toUpperCase())}
-                        maxLength={3}
-                        disabled={busy || restoring}
-                      />
-                      <Input
-                        label="Remote market: candidate_location, employer_location, or global"
-                        value={remoteScope}
-                        onChange={setRemoteScope}
-                        disabled={busy || restoring}
-                      />
-                    </div>
-                  </details>
+                  <HiringPreferences
+                    seniority={seniority}
+                    workMode={workMode}
+                    currency={currency}
+                    remoteScope={remoteScope}
+                    setSeniority={setSeniority}
+                    setWorkMode={setWorkMode}
+                    setCurrency={setCurrency}
+                    setRemoteScope={setRemoteScope}
+                    disabled={busy || restoring}
+                  />
                 </div>
               }
               submitControl={
