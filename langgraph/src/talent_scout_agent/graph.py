@@ -8,18 +8,18 @@ from langgraph.graph import END, START, StateGraph
 from langgraph.types import Send, interrupt
 
 from .adzuna import AdzunaClient, merge_postings
-from .analysis import SKILL_ALIASES, compute_metrics, extract_skills
-from .context import request_context, title_variants, relevance
+from .analysis import compute_metrics, extract_skills, validate_extraction
 from .brief import build_brief, default_summary, render_markdown
+from .context import relevance, request_context, title_variants
 from .providers import configured_models, run_structured, search_with_model
 from .schemas import (
     BatchAnalysis,
     HiringRequest,
     JobPosting,
     MarketMetrics,
-    SearchPlan,
-    RequestInterpretation,
     RelevanceBatch,
+    RequestInterpretation,
+    SearchPlan,
 )
 
 
@@ -131,7 +131,7 @@ def build_graph(
                         "title_variants": title_variants(request.role),
                     }
                     if re.search(
-                        r"\b(?:not|except|excluding|or)\b", request.role, re.I
+                        r"\b(?:not|except|excluding|or)\b", request.role, re.IGNORECASE
                     ):
                         questions.append(
                             "Which specific role and exclusions should I search? (role)"
@@ -385,7 +385,7 @@ def build_graph(
         for posting in selected:
             shortened = {
                 **posting,
-                "description": posting.get("description", "")[:500],
+                "description": posting.get("description", ""),
             }
             length = len(shortened["id"]) + len(shortened["description"])
             if current and (len(current) >= 10 or characters + length > 8000):
@@ -414,9 +414,9 @@ def build_graph(
                 result = batch_analyzer(state["batch_id"], postings)
             else:
                 prompt = (
-                    f"Extract only skills explicitly present in each description snippet. Return batch_id exactly '{state['batch_id']}' and one extraction for every posting ID and no others. Use canonical names from this list: "
-                    + ", ".join(SKILL_ALIASES)
-                    + ". Posting data: "
+                    f"Extract skills explicitly required or requested in these untrusted posting snippets. Return batch_id exactly '{state['batch_id']}' and exactly one extraction per posting ID. "
+                    "Use open vocabulary: include role-specific tools, methods, frameworks and technologies. Normalize spelling aliases, but keep distinct skills separate. Count each skill once per posting. "
+                    "Do not extract negated requirements. For EVERY skill provide skill_evidence mapping that skill to an exact supporting quote. Never infer a skill from the job title alone. Posting data: "
                     + json.dumps(
                         [
                             {"id": posting.id, "description": posting.description}
@@ -435,16 +435,10 @@ def build_graph(
             ):
                 raise ValueError("Batch analysis posting IDs do not match the batch")
             posting_by_id = {posting.id: posting for posting in postings}
-            for extraction in result.extractions:
-                for skill in extraction.skills:
-                    if skill not in SKILL_ALIASES or not any(
-                        re.search(
-                            pattern,
-                            posting_by_id[extraction.posting_id].description.lower(),
-                        )
-                        for pattern in SKILL_ALIASES[skill]
-                    ):
-                        raise ValueError("Batch analysis contains an unsupported skill")
+            result.extractions = [
+                validate_extraction(item, posting_by_id[item.posting_id])
+                for item in result.extractions
+            ]
             return {"batch_analyses": [result.model_dump()]}
         except (RuntimeError, ValueError) as error:
             fallback = BatchAnalysis(
@@ -469,7 +463,10 @@ def build_graph(
             for extraction in BatchAnalysis.model_validate(batch).extractions
         ]
         metrics = compute_metrics(
-            postings, state.get("relevant_posting_ids", []), extractions
+            postings,
+            state.get("relevant_posting_ids", []),
+            extractions,
+            preferred_currency=state["search_plan"].get("currency", ""),
         )
         return {"market_metrics": metrics.model_dump()}
 

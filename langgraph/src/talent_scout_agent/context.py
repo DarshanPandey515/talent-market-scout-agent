@@ -34,7 +34,7 @@ def request_context(request: dict) -> dict:
     for level in ("junior", "senior", "lead", "principal", "staff", "mid"):
         if not data["seniority"] and level in words(data["role"]).split():
             data["seniority"] = level
-    if not data["work_mode"] and re.search(r"\bremote\b", data["role"], re.I):
+    if not data["work_mode"] and re.search(r"\bremote\b", data["role"], re.IGNORECASE):
         data["work_mode"] = "remote"
     return data
 
@@ -66,7 +66,7 @@ def relevance(posting, plan: dict) -> tuple[bool, str]:
             ("onsite", r"\bon[- ]site\b"),
             ("remote", r"\b(?:fully remote|100% remote|remote position)\b"),
         ):
-            if re.search(pattern, posting.description, re.I):
+            if re.search(pattern, posting.description, re.IGNORECASE):
                 observed_mode = mode
                 break
     mode = plan.get("work_mode")
