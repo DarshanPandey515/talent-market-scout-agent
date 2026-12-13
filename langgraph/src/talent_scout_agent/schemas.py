@@ -50,8 +50,8 @@ class JobPosting(BaseModel):
     location: str
     description: str = ""
     created: datetime | None = None
-    salary_min: float | None = None
-    salary_max: float | None = None
+    salary_min: float | None = Field(default=None, ge=0, allow_inf_nan=False)
+    salary_max: float | None = Field(default=None, ge=0, allow_inf_nan=False)
     salary_is_predicted: bool | None = None
     salary_currency: str | None = None
     salary_period: str | None = None
@@ -119,10 +119,10 @@ class Recommendations(BaseModel):
 
 
 class BriefInterpretation(BaseModel):
-    summary: str
+    summary_fact_ids: list[int] = Field(min_length=1, max_length=3)
     suggested_title: str
-    recommendation_reason: str
-    evidence_posting_ids: list[str]
+    lead_skills: list[str] = Field(max_length=5)
+    recommendation_fact_ids: list[int] = Field(min_length=1, max_length=3)
 
 
 class RequestInterpretation(BaseModel):

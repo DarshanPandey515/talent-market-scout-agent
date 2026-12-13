@@ -1,5 +1,6 @@
 import os
 
+import httpx
 from pydantic_ai import Agent, Tool, UsageLimits
 from pydantic_ai.exceptions import AgentRunError
 
@@ -41,8 +42,8 @@ def run_structured(prompt: str, output_type: type, tools: list[Tool] | None = No
                 usage_limits=UsageLimits(request_limit=4, tool_calls_limit=4),
                 timeout=timeout,
             ).output
-        except AgentRunError as error:
-            errors.append(f"{model.split(':', 1)[0]}: {type(error).__name__}")
+        except (AgentRunError, httpx.HTTPError, TimeoutError) as error:
+            errors.append(f"{model.split(':', 1)[0]}: {failure_category(error)}")
     raise RuntimeError("All configured LLM providers failed: " + ", ".join(errors))
 
 
@@ -90,3 +91,19 @@ def search_with_model(plan: dict, remaining_requests: int, client_factory):
     if not client.request_count and not collector:
         raise RuntimeError("Search agent did not call Adzuna")
     return collector, client.request_count, errors
+
+
+def failure_category(error: Exception) -> str:
+    name = type(error).__name__.lower()
+    message = str(error).lower()
+    if "timeout" in name or "timed out" in message or "timeout" in message:
+        return "timeout"
+    if "budget" in message or "usage" in name or "limit" in name:
+        return "budget exhaustion"
+    if (
+        isinstance(error, ValueError)
+        or "unexpectedmodel" in name
+        or "validation" in name
+    ):
+        return "output validation failure"
+    return "provider failure"
