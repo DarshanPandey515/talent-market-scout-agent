@@ -137,3 +137,34 @@ def test_failed_batch_is_disclosed(monkeypatch):
     assert result["market_brief"]["run_notes"]["postings_analysed"] == 1
     assert dict(result["market_metrics"]["top_skills"])["python"] == 1
     assert result["market_brief"]["insights"][0]["confidence"] == "low"
+
+
+def test_invalid_skill_does_not_discard_other_valid_open_vocabulary(monkeypatch):
+    monkeypatch.setenv("MINIMUM_RELEVANT_POSTINGS", "1")
+    item = {**posting("1"), "description": "JAX and PyTorch required"}
+    graph = build_graph(
+        InMemorySaver(),
+        search_executor=lambda plan, budget: ([item], 1),
+        batch_analyzer=lambda batch_id, posts: {
+            "batch_id": batch_id,
+            "extractions": [
+                {
+                    "posting_id": "1",
+                    "skills": ["JAX", "Docker"],
+                    "skill_evidence": {"jax": "JAX", "Docker": "Docker"},
+                }
+            ],
+        },
+    )
+    cfg = {"configurable": {"thread_id": str(uuid4())}}
+    graph.invoke(
+        {
+            "hiring_request": {"role": "Data Analyst", "location": "Bangalore"},
+            "postings": [],
+        },
+        cfg,
+    )
+    result = graph.invoke(Command(resume={"action": "approve"}), cfg)
+    assert result["market_brief"]["recommendations"]["lead_skills"] == ["jax"]
+    assert result["failed_batch_ids"] == ["0"]
+    assert "rejected 1 unsupported" in result["brief_markdown"]

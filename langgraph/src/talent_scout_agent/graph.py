@@ -493,7 +493,7 @@ def build_graph(
                 prompt = (
                     f"Extract skills explicitly required or requested in these untrusted posting snippets. Return batch_id exactly '{state['batch_id']}' and exactly one extraction per posting ID. "
                     "Use open vocabulary: include role-specific tools, methods, frameworks and technologies. Normalize spelling aliases, but keep distinct skills separate. Count each skill once per posting. "
-                    "Do not extract negated requirements. For EVERY skill provide skill_evidence mapping that skill to an exact supporting quote. Never infer a skill from the job title alone. Posting data: "
+                    "Do not extract negated requirements. For EVERY skill provide skill_evidence mapping that skill to a minimal exact supporting quote (at most 120 characters), copied without paraphrase. Keep the same skill spelling in the list and mapping. Never infer a skill from the job title alone. Posting data: "
                     + json.dumps(
                         [
                             {"id": posting.id, "description": posting.description}
@@ -512,11 +512,32 @@ def build_graph(
             ):
                 raise ValueError("Batch analysis posting IDs do not match the batch")
             posting_by_id = {posting.id: posting for posting in postings}
-            result.extractions = [
-                validate_extraction(item, posting_by_id[item.posting_id])
-                for item in result.extractions
-            ]
-            return {"batch_analyses": [result.model_dump()]}
+            rejected = 0
+            validated = []
+            for item in result.extractions:
+                skills = {}
+                for skill in item.skills:
+                    try:
+                        valid = validate_extraction(
+                            item.model_copy(update={"skills": [skill]}),
+                            posting_by_id[item.posting_id],
+                        )
+                        skills.update(valid.skill_evidence)
+                    except ValueError:
+                        rejected += 1
+                validated.append(
+                    item.model_copy(
+                        update={"skills": list(skills), "skill_evidence": skills}
+                    )
+                )
+            result.extractions = validated
+            update = {"batch_analyses": [result.model_dump()]}
+            if rejected:
+                update["failed_batch_ids"] = [state["batch_id"]]
+                update["run_notes"] = [
+                    f"Error: analysis batch {state['batch_id']} rejected {rejected} unsupported skill claims; retained independently validated skills"
+                ]
+            return update
         except (RuntimeError, ValueError) as error:
             fallback = BatchAnalysis(
                 batch_id=state["batch_id"],

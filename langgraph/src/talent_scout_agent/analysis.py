@@ -58,11 +58,12 @@ def validate_extraction(
     extraction: PostingExtraction, posting: JobPosting
 ) -> PostingExtraction:
     evidence = {}
+    quotes = {
+        normalize_skill(key): value for key, value in extraction.skill_evidence.items()
+    }
     for original in extraction.skills:
         skill = normalize_skill(original)
-        quote = extraction.skill_evidence.get(
-            original, extraction.skill_evidence.get(skill, "")
-        )
+        quote = quotes.get(skill, "")
         if not quote:
             raise ValueError("Skill extraction requires a supporting quote")
         if (
