@@ -71,3 +71,27 @@ def test_failures_do_not_downgrade_independent_counts_and_exports_are_complete()
         assert value in markdown
     assert len(brief.insights[0].evidence_posting_ids) == 50
     assert "Requested reporting currency USD" in markdown
+
+
+def test_interpretation_cannot_invent_claims_or_skills():
+    import pytest
+    from talent_scout_agent.brief import apply_interpretation, interpretation_facts
+
+    brief, _ = report(12)
+    facts = interpretation_facts(brief)
+    selection = {
+        "summary_fact_ids": [0, 1],
+        "recommendation_fact_ids": [0],
+        "suggested_title": "ML Engineer",
+        "lead_skills": ["python"],
+    }
+    result = apply_interpretation(brief, selection, facts, ["ML Engineer"])
+    assert facts[0] in result.summary
+    with pytest.raises(ValueError):
+        apply_interpretation(
+            brief, {**selection, "lead_skills": ["invented"]}, facts, ["ML Engineer"]
+        )
+    with pytest.raises(ValueError):
+        apply_interpretation(
+            brief, {**selection, "summary_fact_ids": [999]}, facts, ["ML Engineer"]
+        )

@@ -253,3 +253,50 @@ def render_markdown(brief: MarketBrief, metrics: MarketMetrics) -> str:
         )
     lines += ["", "Source: Adzuna Search API. Descriptions may be snippets."]
     return "\n".join(lines) + "\n"
+
+
+def interpretation_facts(brief: MarketBrief) -> list[str]:
+    metrics = brief.metrics
+    facts = [insight.statement for insight in brief.insights]
+    facts += [
+        f"Employer-disclosed pay appears in {metrics.salary_disclosed_count} of {metrics.relevant_count} relevant postings ({metrics.pay_disclosure_share:.1%}).",
+        f"The sample includes {metrics.distinct_employer_count} distinct employers; top employers are "
+        + (
+            ", ".join(f"{name} ({count})" for name, count in metrics.top_employers[:3])
+            or "unavailable"
+        )
+        + ".",
+        brief.recommendation_reason,
+        brief.hiring_outlook.reason,
+    ]
+    return facts
+
+
+def apply_interpretation(
+    brief: MarketBrief, selection, facts: list[str], allowed_titles: list[str]
+) -> MarketBrief:
+    from .schemas import BriefInterpretation
+
+    selection = BriefInterpretation.model_validate(selection)
+    indexes = selection.summary_fact_ids + selection.recommendation_fact_ids
+    if any(index < 0 or index >= len(facts) for index in indexes):
+        raise ValueError("Interpretation references an unknown fact")
+    if len(set(selection.summary_fact_ids)) != len(selection.summary_fact_ids):
+        raise ValueError("Duplicate summary fact")
+    if selection.suggested_title not in allowed_titles:
+        raise ValueError("Interpretation changes the approved role")
+    skills = {skill for skill, _ in brief.metrics.top_skills}
+    if not set(selection.lead_skills) <= skills or len(
+        set(selection.lead_skills)
+    ) != len(selection.lead_skills):
+        raise ValueError("Interpretation recommends unsupported skills")
+    brief.summary = (
+        f"For {brief.request_context['role']} in {brief.request_context['location']}: "
+        + " ".join(facts[index] for index in selection.summary_fact_ids)
+    )
+    brief.recommendation_reason = " ".join(
+        facts[index] for index in selection.recommendation_fact_ids
+    )
+    brief.recommendations.suggested_title = selection.suggested_title
+    brief.recommendations.lead_skills = selection.lead_skills
+    return brief
