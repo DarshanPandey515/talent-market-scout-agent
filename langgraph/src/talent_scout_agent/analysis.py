@@ -41,29 +41,30 @@ def normalize_skill(skill: str) -> str:
     )
 
 
-def supported_skill(skill: str, text: str) -> bool:
+def skill_matches(skill: str, text: str):
     patterns = SKILL_ALIASES.get(skill, (r"(?<!\w)" + re.escape(skill) + r"(?!\w)",))
     for pattern in patterns:
-        for match in re.finditer(pattern, text.lower()):
+        for match in re.finditer(pattern, text, re.IGNORECASE):
             before = text[max(0, match.start() - 35) : match.start()].lower()
             after = text[match.end() : match.end() + 30].lower()
             if re.search(
                 r"(?:no|without|not|does not require|not required[: ]*)\s*$", before
             ) or re.match(r"\s+(?:is |experience is )?not (?:required|needed)", after):
                 continue
-            return True
-    return False
+            yield match
+
+
+def supported_skill(skill: str, text: str) -> bool:
+    return next(skill_matches(skill, text), None) is not None
 
 
 def skill_excerpt(skill: str, text: str) -> str:
-    patterns = SKILL_ALIASES.get(skill, (r"(?<!\w)" + re.escape(skill) + r"(?!\w)",))
-    for pattern in patterns:
-        match = re.search(pattern, text, re.IGNORECASE)
-        if match:
-            start = max(0, match.start() - 48)
-            end = min(len(text), max(match.end(), start + 160))
-            return text[start:end]
-    return ""
+    match = next(skill_matches(skill, text), None)
+    if match is None:
+        return ""
+    start = max(0, match.start() - 48)
+    end = min(len(text), max(match.end(), start + 160))
+    return text[start:end]
 
 
 def validate_extraction(

@@ -173,3 +173,18 @@ def test_skill_aliases_count_once_per_posting_across_extractions():
     metrics = compute_metrics([posting], ["ai"], extractions)
     assert metrics.top_skills == [("artificial intelligence", 1)]
     assert metrics.analysed_count == 1
+
+
+def test_export_excerpt_uses_a_non_negated_skill_occurrence():
+    from talent_scout_agent.analysis import skill_excerpt
+
+    text = (
+        "Python is not required. "
+        + "Unrelated background. " * 10
+        + "Python required for this position."
+    )
+    excerpt = skill_excerpt("python", text)
+    assert excerpt in text
+    assert "Python required" in excerpt
+    assert "Python is not required" not in excerpt
+    assert len(excerpt) <= 160
