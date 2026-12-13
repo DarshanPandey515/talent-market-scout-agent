@@ -159,7 +159,7 @@ def compatibility(posting, plan: dict) -> dict:
                 re.IGNORECASE,
             )
             worldwide = re.search(
-                r"\b(?:worldwide|globally|anywhere in the world|work from anywhere)\b",
+                r"\b(?:work from anywhere(?: in the world)?|(?:remote|candidates? (?:accepted|welcome|eligible)|(?:open|available) to candidates?) (?:worldwide|globally|anywhere in the world))\b",
                 text,
                 re.IGNORECASE,
             )
@@ -191,7 +191,9 @@ def compatibility(posting, plan: dict) -> dict:
                     )
                 break
             if worldwide and not re.search(
-                r"\b(?:except|excluding|restrictions|restricted)\b", text, re.IGNORECASE
+                r"\b(?:not|no|except|excluding|restrictions|restricted)\b",
+                text,
+                re.IGNORECASE,
             ):
                 eligibility.update(
                     observed="global", field=source_field, evidence=worldwide.group()

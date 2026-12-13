@@ -181,3 +181,26 @@ def test_arrangement_title_evidence_and_canonical_entry_level():
         negative["preference_compatibility"]["work_arrangement"]["status"] == "conflict"
     )
     assert not negative["relevant"]
+
+
+@pytest.mark.parametrize(
+    "description",
+    [
+        "Fully remote. We serve customers globally.",
+        "Fully remote. This role is not available to candidates worldwide.",
+    ],
+)
+def test_global_marketing_and_negation_do_not_confirm_eligibility(description):
+    result = evaluate_posting(
+        job("AI Engineer", description=description),
+        {
+            "title_variants": ["AI Engineer"],
+            "work_mode": "remote",
+            "remote_scope": "global",
+            "country_code": "in",
+        },
+    )
+    assert (
+        result["preference_compatibility"]["candidate_eligibility"]["status"]
+        == "unknown"
+    )
