@@ -63,6 +63,12 @@ def validate_extraction(
     }
     for original in extraction.skills:
         skill = normalize_skill(original)
+        if words(skill) in {
+            words(posting.title),
+            words(posting.company),
+            words(posting.location),
+        }:
+            raise ValueError("Posting labels are not skill requirements")
         quote = quotes.get(skill, "")
         if not quote:
             raise ValueError("Skill extraction requires a supporting quote")

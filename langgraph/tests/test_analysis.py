@@ -132,3 +132,25 @@ def test_salary_flags_disclosure_and_preferred_currency():
     assert metrics.salary_predicted_count == 1
     assert metrics.salary_unknown_count == 1
     assert metrics.pay_disclosure_share == 0.3333
+
+
+def test_role_and_employer_labels_are_not_recommended_as_skills():
+    import pytest
+    from talent_scout_agent.analysis import validate_extraction
+    from talent_scout_agent.schemas import PostingExtraction
+
+    posting = JobPosting(
+        id="1",
+        title="Blockchain Reference Data Analyst",
+        company="Example Employer",
+        location="Bangalore",
+        description="Blockchain Reference Data Analyst at Example Employer. Python required.",
+    )
+    for label in [posting.title, posting.company]:
+        with pytest.raises(ValueError, match="labels"):
+            validate_extraction(
+                PostingExtraction(
+                    posting_id="1", skills=[label], skill_evidence={label: label}
+                ),
+                posting,
+            )
