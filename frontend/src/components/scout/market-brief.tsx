@@ -84,6 +84,34 @@ export function MarketBrief({ run }: { run: Run }) {
         <TabsContent value="brief">
           <div className="grid gap-4">
             <p>{brief.summary}</p>
+            {brief.request_context && (
+              <p className="muted">
+                {[
+                  brief.request_context.seniority,
+                  brief.request_context.work_mode,
+                  brief.request_context.remote_scope &&
+                    `Remote market: ${String(brief.request_context.remote_scope).replaceAll("_", " ")}`,
+                  brief.request_context.currency &&
+                    `Reporting currency: ${brief.request_context.currency}`,
+                ]
+                  .filter(Boolean)
+                  .map(String)
+                  .join(" · ")}
+              </p>
+            )}
+            {brief.hiring_outlook.evidence_sufficient === false && (
+              <p className="notice">
+                Insufficient evidence for a supported hiring outlook. Read the
+                limitations before sharing.
+              </p>
+            )}
+            {brief.metrics && (
+              <p>
+                {brief.metrics.relevant_count} relevant postings from{" "}
+                {brief.metrics.retrieved_count} retrieved. This is a bounded
+                sample, not the total market.
+              </p>
+            )}
             {!!brief.run_notes.failed_batches.length && (
               <p className="notice">
                 Some analysis batches used deterministic fallback. Review
@@ -126,6 +154,9 @@ export function MarketBrief({ run }: { run: Run }) {
                   {insight.confidence} confidence · {insight.evidence_count}{" "}
                   postings
                 </div>
+                {insight.confidence_reason && (
+                  <p className="muted">{insight.confidence_reason}</p>
+                )}
                 <div className="evidence-links">
                   {insight.evidence_posting_ids.slice(0, 8).map((id) => {
                     const item = evidence.get(id);
@@ -142,9 +173,25 @@ export function MarketBrief({ run }: { run: Run }) {
                       <span key={id}>Posting {id}</span>
                     );
                   })}
+                  {insight.evidence_posting_ids.length > 8 && (
+                    <span>
+                      {insight.evidence_posting_ids.length - 8} more sources in
+                      the export
+                    </span>
+                  )}
                 </div>
               </div>
             ))}
+            {brief.metrics && (
+              <div>
+                <h3>Top hiring employers</h3>
+                <p>
+                  {brief.metrics.top_employers
+                    .map(([name, count]) => `${name} (${count})`)
+                    .join(", ") || "Insufficient evidence"}
+                </p>
+              </div>
+            )}
             <Card size="compact">
               <CardHeader>
                 <CardTitle as="h3">Compensation</CardTitle>
@@ -156,10 +203,53 @@ export function MarketBrief({ run }: { run: Run }) {
                     : "Insufficient comparable salary data."}
                 </p>
                 <p className="muted">
-                  Predicted or ambiguous records are excluded from this range.
+                  Percentiles use disclosed range midpoints. Predicted,
+                  unknown-provenance, and incomparable records are excluded.
                 </p>
+                {brief.metrics && (
+                  <p>
+                    Employer-disclosed pay:{" "}
+                    {brief.metrics.salary_disclosed_count}/
+                    {brief.metrics.relevant_count} (
+                    {(brief.metrics.pay_disclosure_share * 100).toFixed(1)}%).
+                    Unknown pay provenance: {brief.metrics.salary_unknown_count}{" "}
+                    postings.
+                  </p>
+                )}
               </CardContent>
             </Card>
+            {brief.recommendation_reason && (
+              <p>{brief.recommendation_reason}</p>
+            )}
+            <details className="run-notes">
+              <summary>Run notes and limitations</summary>
+              <div className="grid gap-3 py-3">
+                <p>
+                  {brief.run_notes.postings_analysed} postings analysed;{" "}
+                  {brief.run_notes.postings_retrieved} retrieved.
+                </p>
+                {[
+                  [
+                    "Clarification history",
+                    brief.run_notes.questions_and_answers,
+                  ],
+                  ["Search changes", brief.run_notes.search_changes],
+                  ["Assumptions and limitations", brief.run_notes.assumptions],
+                ].map(([label, entries]) => (
+                  <div key={String(label)}>
+                    <h3>{String(label)}</h3>
+                    <ul>
+                      {(Array.isArray(entries) && entries.length
+                        ? entries
+                        : ["None recorded"]
+                      ).map((entry, index) => (
+                        <li key={index}>{entry}</li>
+                      ))}
+                    </ul>
+                  </div>
+                ))}
+              </div>
+            </details>
             <details className="source-postings">
               <summary>Inspect {run.evidence.length} source postings</summary>
               <div className="source-list">

@@ -38,9 +38,21 @@ export type Run = {
     | null;
   result_json: {
     summary: string;
+    request_context?: Record<string, unknown>;
+    search_context?: Record<string, unknown>;
+    recommendation_reason?: string;
+    metrics?: {
+      relevant_count: number;
+      retrieved_count: number;
+      salary_disclosed_count: number;
+      pay_disclosure_share: number;
+      salary_unknown_count: number;
+      top_employers: [string, number][];
+    };
     insights: {
       statement: string;
       confidence: string;
+      confidence_reason?: string;
       evidence_count: number;
       evidence_posting_ids: string[];
     }[];
@@ -58,12 +70,16 @@ export type Run = {
     hiring_outlook: {
       label: string;
       reason: string;
+      evidence_sufficient?: boolean;
     };
     run_notes: {
       postings_retrieved: number;
       postings_analysed: number;
       failed_batches: string[];
       provider_errors: string[];
+      questions_and_answers?: string[];
+      assumptions?: string[];
+      search_changes?: string[];
     };
   } | null;
   result_markdown: string;
