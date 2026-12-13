@@ -189,7 +189,8 @@ def make_search_tool(client: AdzunaClient, approved_plan: dict, collector: list[
             results_per_page=results_per_page,
         )
         if (
-            search.country_code != approved_plan["country_code"]
+            search.page > int(os.getenv("MAX_PAGES_PER_SEARCH", "2"))
+            or search.country_code != approved_plan["country_code"]
             or search.location != approved_plan["location"]
             or search.title not in approved_plan["title_variants"]
             or search.max_days_old > approved_plan["max_days_old"]

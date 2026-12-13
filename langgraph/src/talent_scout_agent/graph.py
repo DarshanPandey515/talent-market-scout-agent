@@ -134,10 +134,19 @@ def build_graph(
                     interpretation = RequestInterpretation.model_validate(
                         request_interpreter(normalized)
                         if request_interpreter
-                        else run_structured(prompt, RequestInterpretation)
+                        else run_structured(
+                            prompt, RequestInterpretation, max_seconds=8
+                        )
                     ).model_dump()
                     normalized["role"] = interpretation["role"]
-                    questions.extend(interpretation["questions"])
+                    if re.search(
+                        r"\b(?:not|except|excluding|or)\b", request.role, re.IGNORECASE
+                    ) or request.role.lower().strip() in {
+                        "engineer",
+                        "developer",
+                        "manager",
+                    }:
+                        questions.extend(interpretation["questions"])
                 except (RuntimeError, ValueError):
                     interpretation = {
                         "role": request.role,
@@ -208,7 +217,7 @@ def build_graph(
             **{
                 key: value
                 for key, value in answers.items()
-                if key in HiringRequest.model_fields
+                if key in HiringRequest.model_fields and key != "raw_request"
             },
         }
         request = HiringRequest.model_validate(request).model_dump()
@@ -466,7 +475,7 @@ def build_graph(
                         ]
                     )
                 )
-                result = run_structured(prompt, BatchAnalysis)
+                result = run_structured(prompt, BatchAnalysis, max_seconds=20)
             result = BatchAnalysis.model_validate(result)
             expected = {posting.id for posting in postings}
             actual = [extraction.posting_id for extraction in result.extractions]
@@ -570,6 +579,7 @@ def build_graph(
                         + " Facts (zero-based): "
                         + json.dumps(facts),
                         BriefInterpretation,
+                        max_seconds=8,
                     )
                 )
                 brief = apply_interpretation(brief, selection, facts, allowed_titles)
