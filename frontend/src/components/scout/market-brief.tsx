@@ -55,7 +55,7 @@ export function MarketBrief({ run }: { run: Run }) {
           setView(value);
           setDownloaded(false);
         }}
-        variant="segment"
+        variant="underline"
         className="min-w-0"
       >
         <div className="output-controls" aria-label="Brief output controls">
