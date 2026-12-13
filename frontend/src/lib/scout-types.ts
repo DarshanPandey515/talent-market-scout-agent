@@ -5,6 +5,13 @@ export type Plan = {
   max_days_old: number;
   results_per_page: number;
   rationale: string;
+  seniority?: string;
+  work_mode?: string;
+  currency?: string;
+  remote_scope?: string;
+  target_postings?: number;
+  inclusions?: string[];
+  exclusions?: string[];
 };
 export type Run = {
   id: string;
@@ -13,6 +20,11 @@ export type Run = {
     role: string;
     location: string;
     country_code: string;
+    seniority?: string;
+    work_mode?: string;
+    currency?: string;
+    remote_scope?: string;
+    raw_request?: Record<string, unknown>;
   };
   pending_interrupt:
     | {

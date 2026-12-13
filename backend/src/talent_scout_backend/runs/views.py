@@ -188,7 +188,9 @@ def execution_response(request, run, graph_input, response_status=200):
 @renderer_classes([JSONRenderer, EventStreamRenderer])
 def create_run(request):
     try:
-        hiring_request = HiringRequest.model_validate(request.data).model_dump()
+        hiring_request = HiringRequest.model_validate(
+            {**dict(request.data), "raw_request": dict(request.data)}
+        ).model_dump()
     except ValueError as error:
         return Response({"error": str(error)}, status=status.HTTP_400_BAD_REQUEST)
     run = ScoutRun.objects.create(

@@ -28,16 +28,22 @@ import { getRun, sendRun } from "@/lib/scout-api";
 import type { Activity, Run } from "@/lib/scout-types";
 
 const answerKey = (question: string) =>
-  question.toLowerCase().includes("role")
-    ? "role"
-    : question.toLowerCase().includes("country")
-      ? "country_code"
-      : "location";
+  question.includes("remote_scope")
+    ? "remote_scope"
+    : question.toLowerCase().includes("role")
+      ? "role"
+      : question.toLowerCase().includes("country")
+        ? "country_code"
+        : "location";
 
 export function App() {
   const [run, setRun] = useState<Run | null>(null);
   const [role, setRole] = useState("");
   const [location, setLocation] = useState("");
+  const [seniority, setSeniority] = useState("");
+  const [workMode, setWorkMode] = useState("");
+  const [currency, setCurrency] = useState("");
+  const [remoteScope, setRemoteScope] = useState("");
   const [answers, setAnswers] = useState<Record<string, string>>({});
   const [editing, setEditing] = useState(false);
   const [busy, setBusy] = useState(false);
@@ -336,6 +342,20 @@ export function App() {
                           label: "Country",
                           value: approval.country_code.toUpperCase(),
                         },
+                        ...[
+                          ["Seniority", approval.seniority],
+                          ["Work arrangement", approval.work_mode],
+                          ["Remote market", approval.remote_scope],
+                          ["Reporting currency", approval.currency],
+                          ["Include", approval.inclusions?.join(", ")],
+                          ["Exclude", approval.exclusions?.join(", ")],
+                        ]
+                          .filter(([, value]) => value)
+                          .map(([label, value]) => ({
+                            id: label!,
+                            label: label!,
+                            value: value!,
+                          })),
                         {
                           id: "age",
                           label: "Posting age",
@@ -404,28 +424,67 @@ export function App() {
                   role: role.trim(),
                   location: location.trim(),
                   country_code: "",
+                  seniority,
+                  work_mode: workMode.toLowerCase().trim(),
+                  currency,
+                  remote_scope: remoteScope.toLowerCase().trim(),
                 })
               }
               className="request-composer"
               content={
-                <div className="composer-fields">
-                  <Input
-                    label="Role"
-                    value={role}
-                    onChange={setRole}
-                    required
-                    maxLength={120}
-                    disabled={busy || restoring}
-                  />
-                  <Input
-                    label="Location"
-                    value={location}
-                    onChange={setLocation}
-                    leftIcon={<GlassLocationIcon size={20} />}
-                    required
-                    maxLength={120}
-                    disabled={busy || restoring}
-                  />
+                <div className="grid gap-3">
+                  <div className="composer-fields">
+                    <Input
+                      label="Role"
+                      value={role}
+                      onChange={setRole}
+                      required
+                      maxLength={120}
+                      disabled={busy || restoring}
+                    />
+                    <Input
+                      label="Location"
+                      value={location}
+                      onChange={setLocation}
+                      leftIcon={<GlassLocationIcon size={20} />}
+                      required
+                      maxLength={120}
+                      disabled={busy || restoring}
+                    />
+                  </div>
+                  <details>
+                    <summary className="cursor-pointer text-sm">
+                      Hiring preferences (optional)
+                    </summary>
+                    <div className="grid gap-3 py-3 sm:grid-cols-2">
+                      <Input
+                        label="Seniority"
+                        value={seniority}
+                        onChange={setSeniority}
+                        disabled={busy || restoring}
+                        maxLength={60}
+                      />
+                      <Input
+                        label="Work arrangement: remote, hybrid, onsite, or any"
+                        value={workMode}
+                        onChange={setWorkMode}
+                        disabled={busy || restoring}
+                      />
+                      <Input
+                        label="Reporting currency (three-letter code)"
+                        value={currency}
+                        onChange={(value) => setCurrency(value.toUpperCase())}
+                        maxLength={3}
+                        disabled={busy || restoring}
+                      />
+                      <Input
+                        label="Remote market: candidate_location, employer_location, or global"
+                        value={remoteScope}
+                        onChange={setRemoteScope}
+                        disabled={busy || restoring}
+                      />
+                    </div>
+                  </details>
                 </div>
               }
               submitControl={
