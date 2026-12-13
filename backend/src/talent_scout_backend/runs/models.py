@@ -22,6 +22,7 @@ class ScoutRun(models.Model):
     result_json = models.JSONField(null=True, blank=True)
     result_markdown = models.TextField(blank=True)
     run_notes = models.JSONField(default=list)
+    activity = models.JSONField(default=list)
     error_code = models.CharField(max_length=64, blank=True)
     error_message = models.TextField(blank=True)
     created_at = models.DateTimeField(auto_now_add=True)
