@@ -24,6 +24,18 @@ class SearchInput(BaseModel):
     results_per_page: int = Field(ge=1, le=50, description="Results on this page")
 
 
+def parse_prediction_flag(value) -> bool | None:
+    if isinstance(value, bool):
+        return value
+    if isinstance(value, (int, str)):
+        normalized = str(value).strip().lower()
+        if normalized in {"0", "false"}:
+            return False
+        if normalized in {"1", "true"}:
+            return True
+    return None
+
+
 def normalize_posting(raw: dict, country_code: str) -> JobPosting:
     currencies = {
         "in": "INR",
@@ -49,7 +61,7 @@ def normalize_posting(raw: dict, country_code: str) -> JobPosting:
         created=created_at,
         salary_min=raw.get("salary_min"),
         salary_max=raw.get("salary_max"),
-        salary_is_predicted=bool(raw.get("salary_is_predicted")),
+        salary_is_predicted=parse_prediction_flag(raw.get("salary_is_predicted")),
         salary_currency=currencies.get(country_code),
         salary_period=raw.get("salary_period")
         if raw.get("salary_period") in {"hour", "day", "month", "year"}

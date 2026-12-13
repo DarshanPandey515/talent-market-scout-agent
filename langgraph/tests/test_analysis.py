@@ -16,6 +16,7 @@ def test_salary_comparability_and_skill_counts():
             created=now,
             salary_min=100,
             salary_max=200,
+            salary_is_predicted=False,
             salary_currency="INR",
             salary_period="year",
         ),
@@ -28,6 +29,7 @@ def test_salary_comparability_and_skill_counts():
             created=now,
             salary_min=200,
             salary_max=300,
+            salary_is_predicted=False,
             salary_currency="INR",
             salary_period="year",
         ),
@@ -53,6 +55,7 @@ def test_salary_comparability_and_skill_counts():
             created=now,
             salary_min=100,
             salary_max=200,
+            salary_is_predicted=False,
             salary_currency="INR",
         ),
     ]
@@ -68,3 +71,64 @@ def test_salary_comparability_and_skill_counts():
     assert metrics.salary_median == 200
     assert metrics.salary_predicted_count == 1
     assert metrics.salary_ambiguous_count == 1
+
+
+def test_open_skills_evidence_aliases_and_negation():
+    import pytest
+    from talent_scout_agent.analysis import validate_extraction
+    from talent_scout_agent.schemas import PostingExtraction
+
+    posting = JobPosting(
+        id="x",
+        title="ML Engineer",
+        company="A",
+        location="India",
+        description="PyTorch, TensorFlow, sklearn, Postgres, PostgreSQL, RAG and JAX. No Python required.",
+    )
+    extraction = PostingExtraction(
+        posting_id="x",
+        skills=["PyTorch", "JAX", "Postgres", "PostgreSQL"],
+        skill_evidence={
+            name: posting.description
+            for name in ["PyTorch", "JAX", "Postgres", "PostgreSQL"]
+        },
+    )
+    validated = validate_extraction(extraction, posting)
+    assert validated.skills == ["pytorch", "jax", "postgresql"]
+    assert "python" not in extract_skills(posting).skills
+    with pytest.raises(ValueError):
+        validate_extraction(
+            PostingExtraction(
+                posting_id="x", skills=["Docker"], skill_evidence={"Docker": "Docker"}
+            ),
+            posting,
+        )
+
+
+def test_salary_flags_disclosure_and_preferred_currency():
+    from talent_scout_agent.adzuna import normalize_posting, parse_prediction_flag
+
+    assert [
+        parse_prediction_flag(x)
+        for x in ["0", 0, False, "false", "1", 1, True, None, "unknown"]
+    ] == [False, False, False, False, True, True, True, None, None]
+    postings = [
+        normalize_posting(
+            {
+                "id": str(i),
+                "salary_min": 100,
+                "salary_max": 200,
+                "salary_is_predicted": flag,
+            },
+            "in",
+        )
+        for i, flag in enumerate(["0", "1", None])
+    ]
+    metrics = compute_metrics(
+        postings, [p.id for p in postings], [], preferred_currency="USD"
+    )
+    assert metrics.salary_sample_size == 0
+    assert metrics.salary_disclosed_count == 1
+    assert metrics.salary_predicted_count == 1
+    assert metrics.salary_unknown_count == 1
+    assert metrics.pay_disclosure_share == 0.3333
