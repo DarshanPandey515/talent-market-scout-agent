@@ -76,3 +76,40 @@ def relevance(posting, plan: dict) -> tuple[bool, str]:
         True,
         "Approved title match; undisclosed preferences and eligibility remain unknown",
     )
+
+
+def constrain_interpretation(interpretation: dict, request: dict) -> dict:
+    original_role = request.get("raw_request", {}).get("role", request["role"])
+    role_text = words(original_role + " " + request["role"])
+    preferences = {
+        words(str(request.get(key, "")))
+        for key in (
+            "location",
+            "country_code",
+            "currency",
+            "seniority",
+            "work_mode",
+            "remote_scope",
+        )
+    }
+    preferences.add(words(request["role"]))
+    interpretation["inclusions"] = [
+        term
+        for term in interpretation.get("inclusions", [])
+        if words(term) in role_text and words(term) not in preferences
+    ]
+    negative = re.search(
+        r"\b(?:not|except|excluding|exclude|without)\b(.+)",
+        original_role + " " + request["role"],
+        re.IGNORECASE,
+    )
+    excluded_words = set(words(negative.group(1)).split()) if negative else set()
+    generic = {"role", "roles", "engineer", "engineers", "developer", "developers"}
+    interpretation["exclusions"] = [
+        term
+        for term in interpretation.get("exclusions", [])
+        if excluded_words
+        and (set(words(term).split()) - generic)
+        and (set(words(term).split()) - generic) <= excluded_words
+    ]
+    return interpretation

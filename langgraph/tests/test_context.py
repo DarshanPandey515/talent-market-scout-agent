@@ -127,7 +127,10 @@ def test_interpreted_exclusions_and_semantic_evidence():
     cfg = {"configurable": {"thread_id": str(uuid4())}}
     result = graph.invoke(
         {
-            "hiring_request": {"role": "GenAI Engineer", "location": "Bangalore"},
+            "hiring_request": {
+                "role": "GenAI Engineer not ML roles",
+                "location": "Bangalore",
+            },
             "postings": [],
         },
         cfg,
@@ -136,3 +139,21 @@ def test_interpreted_exclusions_and_semantic_evidence():
     result = graph.invoke(Command(resume={"action": "approve"}), cfg)
     assert result["relevant_posting_ids"] == ["1"]
     assert result["market_brief"]["recommendations"]["lead_skills"] == ["pytorch"]
+
+
+def test_reporting_preferences_cannot_become_required_job_keywords():
+    from talent_scout_agent.context import constrain_interpretation
+
+    request = request_context(
+        {"role": "Data Analyst", "location": "Bangalore", "currency": "INR"}
+    )
+    result = constrain_interpretation(
+        {
+            "role": "Data Analyst",
+            "inclusions": ["Data Analyst", "Bangalore", "INR", "invented"],
+            "exclusions": ["ML"],
+        },
+        request,
+    )
+    assert result["inclusions"] == []
+    assert result["exclusions"] == []

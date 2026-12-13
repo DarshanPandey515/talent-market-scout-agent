@@ -16,7 +16,12 @@ from .brief import (
     interpretation_facts,
     render_markdown,
 )
-from .context import relevance, request_context, title_variants
+from .context import (
+    constrain_interpretation,
+    relevance,
+    request_context,
+    title_variants,
+)
 from .providers import (
     configured_models,
     failure_category,
@@ -138,6 +143,9 @@ def build_graph(
                             prompt, RequestInterpretation, max_seconds=8
                         )
                     ).model_dump()
+                    interpretation = constrain_interpretation(
+                        interpretation, normalized
+                    )
                     normalized["role"] = interpretation["role"]
                     if re.search(
                         r"\b(?:not|except|excluding|or)\b", request.role, re.IGNORECASE
