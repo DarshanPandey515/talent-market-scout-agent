@@ -1,0 +1,82 @@
+export type Plan = {
+  title_variants: string[];
+  location: string;
+  country_code: string;
+  max_days_old: number;
+  results_per_page: number;
+  rationale: string;
+};
+export type Run = {
+  id: string;
+  status: "CREATED" | "RUNNING" | "WAITING_FOR_INPUT" | "COMPLETED" | "FAILED";
+  request: {
+    role: string;
+    location: string;
+    country_code: string;
+  };
+  pending_interrupt:
+    | {
+        kind: "clarification";
+        questions: string[];
+      }
+    | {
+        kind: "plan_approval";
+        plan: Plan;
+      }
+    | null;
+  result_json: {
+    summary: string;
+    insights: {
+      statement: string;
+      confidence: string;
+      evidence_count: number;
+      evidence_posting_ids: string[];
+    }[];
+    recommendations: {
+      suggested_title: string;
+      lead_skills: string[];
+      salary_band: {
+        low: number | null;
+        high: number | null;
+        currency: string | null;
+        period: string | null;
+        sample_size: number;
+      };
+    };
+    hiring_outlook: {
+      label: string;
+      reason: string;
+    };
+    run_notes: {
+      postings_retrieved: number;
+      postings_analysed: number;
+      failed_batches: string[];
+      provider_errors: string[];
+    };
+  } | null;
+  result_markdown: string;
+  evidence: {
+    id: string;
+    title: string;
+    company: string;
+    location: string;
+    created: string | null;
+    salary_min: number | null;
+    salary_max: number | null;
+    salary_currency: string | null;
+    salary_period: string | null;
+    url: string;
+  }[];
+  error_message: string;
+  activity: Activity[];
+};
+export type Activity = {
+  sequence: number;
+  task_id: string;
+  stage: string;
+  node: string;
+  status: "running" | "completed" | "waiting" | "failed" | "warning";
+  message: string;
+  timestamp: string;
+  counts: Record<string, number>;
+};
