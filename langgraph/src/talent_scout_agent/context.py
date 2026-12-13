@@ -100,7 +100,11 @@ def constrain_interpretation(interpretation: dict, request: dict) -> dict:
     ]
     negative = re.search(
         r"\b(?:not|except|excluding|exclude|without)\b(.+)",
-        original_role + " " + request["role"],
+        original_role,
+        re.IGNORECASE,
+    ) or re.search(
+        r"\b(?:not|except|excluding|exclude|without)\b(.+)",
+        request["role"],
         re.IGNORECASE,
     )
     excluded_words = set(words(negative.group(1)).split()) if negative else set()

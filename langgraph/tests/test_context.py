@@ -190,3 +190,20 @@ def test_target_and_retry_limit_remain_explicit(monkeypatch):
     assert len(searches) == 3
     assert result["broaden_attempt_count"] == 2
     assert result["market_brief"]["search_context"]["target_postings"] == 12
+
+
+def test_clarified_role_is_not_added_to_original_exclusions():
+    from talent_scout_agent.context import constrain_interpretation
+
+    request = request_context(
+        {
+            "role": "GenAI Engineer",
+            "location": "Bangalore",
+            "raw_request": {"role": "AI or GenAI, not ML roles"},
+        }
+    )
+    result = constrain_interpretation(
+        {"role": "GenAI Engineer", "exclusions": ["ML Engineer", "GenAI Engineer"]},
+        request,
+    )
+    assert result["exclusions"] == ["ML Engineer"]
