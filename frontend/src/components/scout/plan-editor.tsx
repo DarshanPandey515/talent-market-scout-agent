@@ -7,6 +7,7 @@ import {
   CardTitle,
 } from "@/components/motion/card";
 import { PressButton } from "@/components/ui/press-button";
+import { HiringPreferences } from "./hiring-preferences";
 import type { Plan } from "@/lib/scout-types";
 export function PlanEditor({
   plan,
@@ -91,6 +92,59 @@ export function PlanEditor({
               disabled={busy}
             />
           </div>
+          <Input
+            label="Target relevant postings"
+            type="number"
+            min={1}
+            max={500}
+            value={String(edited.target_postings ?? 50)}
+            onChange={(value) =>
+              setEdited({ ...edited, target_postings: Number(value) })
+            }
+            disabled={busy}
+            required
+          />
+          <Input
+            label="Required terms, separated by commas"
+            value={edited.inclusions?.join(", ") || ""}
+            onChange={(value) =>
+              setEdited({
+                ...edited,
+                inclusions: value
+                  .split(",")
+                  .map((item) => item.trim())
+                  .filter(Boolean),
+              })
+            }
+            disabled={busy}
+          />
+          <Input
+            label="Excluded roles, separated by commas"
+            value={edited.exclusions?.join(", ") || ""}
+            onChange={(value) =>
+              setEdited({
+                ...edited,
+                exclusions: value
+                  .split(",")
+                  .map((item) => item.trim())
+                  .filter(Boolean),
+              })
+            }
+            disabled={busy}
+          />
+          <HiringPreferences
+            seniority={edited.seniority || ""}
+            workMode={edited.work_mode || ""}
+            currency={edited.currency || ""}
+            remoteScope={edited.remote_scope || ""}
+            setSeniority={(value) => setEdited({ ...edited, seniority: value })}
+            setWorkMode={(value) => setEdited({ ...edited, work_mode: value })}
+            setCurrency={(value) => setEdited({ ...edited, currency: value })}
+            setRemoteScope={(value) =>
+              setEdited({ ...edited, remote_scope: value })
+            }
+            disabled={busy}
+          />
           <div className="action-row">
             <PressButton
               type="submit"
