@@ -372,7 +372,7 @@ export function ApprovalCard({
             </h3>
             {questionMode && interactive ? (
               multipleQuestions ? (
-                <span className="shrink-0 text-xs tabular-nums text-muted-foreground/65">
+                <span className="shrink-0 text-sm tabular-nums text-muted-foreground/65">
                   {t("stepCount", {
                     current: currentStep + 1,
                     total: questions.length,
@@ -382,7 +382,7 @@ export function ApprovalCard({
             ) : (
               <span
                 className={cn(
-                  "shrink-0 rounded-full border px-2 py-0.5 text-[11px] font-medium transition-colors",
+                  "shrink-0 rounded-full border px-2 py-0.5 text-sm font-medium transition-colors",
                   getStatusBadgeClass(status),
                 )}
               >
