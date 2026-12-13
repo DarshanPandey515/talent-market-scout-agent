@@ -1,18 +1,19 @@
 # Live sample runs
 
-Regenerated on December 13, 2026 with live Adzuna data and the configured model providers. These examples execute the same LangGraph implementation with an isolated in-memory checkpointer; API ownership, refresh, JSON and SSE behavior are tested separately. They do not represent persisted Neon API runs.
+Regenerated on December 14, 2026 with live Adzuna data and the configured model providers. These examples execute the production LangGraph implementation with isolated in-memory checkpoints. API ownership, persistence, refresh, JSON and SSE behavior are tested separately; these are not persisted Neon API runs.
 
-| Sample | Request | Retrieved | Relevant | Employer-disclosed pay | Comparable salary records |
-| --- | --- | ---: | ---: | ---: | ---: |
-| `clear/` | Data Analyst, Bangalore, report in INR | 50 | 50 | 5 (10%) | 0 |
-| `ambiguous/` | Engineer, Texas; clarified to Software Engineer | 50 | 48 | 7 (14.6%) | 0 |
+| Sample | Request | Retrieved | Role relevant | Retained analysis | Confirmed preferences | Conflicts | Unknown preferences |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| `clear/` | Data Analyst, Bangalore, INR | 65 | 33 | 33 | 0 | 0 | 0 |
+| `ambiguous/` | Engineer, Texas; clarified to Software Engineer, US | 100 | 30 | 30 | 0 | 0 | 0 |
+| `ai-fresher/` | AI Engineer, Bangalore, Fresher, globally remote, USD | 62 | 4 | 1 | 0 | 3 | 1 |
 
-Each folder contains the final validated JSON, Markdown rendered from that same object, and complete run notes. Original and effective request context, relevance decisions, source IDs and URLs, employer counts, skill evidence counts, disclosure coverage, search history, and limitations are retained. Posting descriptions and credentials are not included.
+The clear and ambiguous samples request no seniority or work-arrangement preference; their role-relevant postings are classified as preferences not requested. The ambiguous export retains the original Engineer/Texas request, clarification questions and answers, and the effective Software Engineer request. Both it and the clear example satisfy the required two sample paths. The additional fresher example demonstrates exclusion of known preference conflicts and retention of unknown evidence without claiming confirmed global eligibility.
 
-The latest live runs encountered model request-budget failures and used conservative skill extraction and grounded report fallbacks. All degraded batches are disclosed; count insights remain independent from skill failures. These samples demonstrate bounded recovery, not high-confidence model analysis. Missing explicit pay periods prevent comparable salary recommendations even when pay is disclosed.
+Each folder contains validated JSON, Markdown rendered from that same object, and complete run notes. Original and effective request context, inferred country, matched variants and rules, source IDs and URLs, posting dates, short skill evidence excerpts, compatibility counts, pay disclosure, search history, and limitations are retained. Full descriptions and credentials are omitted.
 
-Additional live verification during implementation completed Software Engineer (49 relevant / 50 retrieved), senior ML Engineer (38 / 50), and GenAI (50 / 50) searches. Those runs also recorded degraded model batches. Their metrics describe the retrieved samples, not total market size or candidate availability.
+All three runs encountered model degradation and used conservative extraction and grounded report fallbacks. Failed batches and low skill confidence are disclosed. Independent count insights are not downgraded by skill failures. These examples demonstrate bounded recovery, not high-confidence model analysis. None has a comparable salary sample; no salary conversion or recommendation is invented. The fresher run also exhausted its semantic relevance budget: only four postings had established role relevance, three conflicted with preferences, and one was retained with unknown compatibility. Unresolved titles are not classified as relevant by assumption. This is a low-coverage failure-recovery example, not a representative market estimate. Their required outlook labels are explicitly unassessed placeholders because comparative demand and candidate supply evidence are unavailable.
 
-Automated tests use synthetic postings, including open-vocabulary quote validation, rejected claims, zero results, more than 200 postings, title aliases, remote scope, salary normalization, API ownership and stream recovery. Synthetic fixtures are never presented as live market evidence.
+Automated tests use synthetic postings for extraction, title aliases, seniority conflicts, remote eligibility, salary normalization, ownership and stream recovery. Synthetic fixtures are never presented as live market evidence.
 
-See [analysis policy](../docs/analysis-policy.md) for formulas, confidence thresholds, the required-label outlook convention, and limitations. Existing downloaded historical briefs are not rewritten by these fixes.
+See [analysis policy](../docs/analysis-policy.md) for formulas, confidence thresholds and limitations. Existing downloaded historical briefs are not rewritten by these fixes.
