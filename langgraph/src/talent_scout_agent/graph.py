@@ -16,6 +16,7 @@ from .brief import (
     interpretation_facts,
     render_markdown,
 )
+from .budget import remaining_seconds
 from .context import (
     constrain_interpretation,
     relevance,
@@ -363,6 +364,12 @@ def build_graph(
             relevance_evaluator or (not search_executor and configured_models())
         ):
             for offset in range(0, len(unresolved), 30):
+                if not relevance_evaluator and remaining_seconds() < 30:
+                    for item in unresolved[offset:]:
+                        item["reason"] += (
+                            "; semantic evaluation skipped to preserve analysis budget"
+                        )
+                    break
                 candidates = unresolved[offset : offset + 30]
                 payload = [
                     {
@@ -382,6 +389,7 @@ def build_graph(
                             + " Postings: "
                             + json.dumps(payload),
                             RelevanceBatch,
+                            max_seconds=12,
                         )
                     )
                     if {x.posting_id for x in response.decisions} != {

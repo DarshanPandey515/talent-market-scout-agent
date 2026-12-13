@@ -33,9 +33,11 @@ def run_structured(
     for model in models:
         timeout = min(
             float(os.getenv("LLM_TIMEOUT_SECONDS", "30")),
-            remaining_seconds(),
+            remaining_seconds() - 2,
             max_seconds,
         )
+        if timeout <= 0:
+            raise RuntimeError("Model budget reserved for report finalization")
         try:
             agent = Agent(
                 model,
