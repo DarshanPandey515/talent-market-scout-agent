@@ -12,7 +12,7 @@ import {
   CardHeader,
   CardTitle,
 } from "@/components/motion/card";
-import { PressButton } from "@/components/ui/press-button";
+import { StatefulButton } from "@/components/motion/button/stateful";
 import { GlassDownloadIcon } from "@/components/icons/glass/download";
 import { GlassVerifiedIcon } from "@/components/icons/glass/verified";
 import type { Run } from "@/lib/scout-types";
@@ -64,14 +64,16 @@ export function MarketBrief({ run }: { run: Run }) {
             <TabsTrigger value="markdown">Markdown</TabsTrigger>
             <TabsTrigger value="json">JSON</TabsTrigger>
           </TabsList>
-          <PressButton
+          <StatefulButton
             variant="outline"
+            className="focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-ring"
             onClick={download}
             state={downloaded ? "success" : "idle"}
             successText="Downloaded"
+            icon={<GlassDownloadIcon size={20} />}
           >
-            <GlassDownloadIcon size={20} /> Download
-          </PressButton>
+            Download
+          </StatefulButton>
         </div>
         <TabsContent value="markdown">
           <pre className="output-source">{run.result_markdown}</pre>
