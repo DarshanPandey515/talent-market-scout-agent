@@ -151,7 +151,7 @@ button {
 }
 .topbar span {
   color: #6e7d8b;
-  font-size: 13px;
+  font-size: 14px;
   margin-top: 2px;
 }
 .text-button {
@@ -160,33 +160,14 @@ button {
   background: transparent;
   color: #1a637f;
   font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
 }
 main {
-  max-width: 1060px;
+  max-width: 860px;
   margin: auto;
-  padding: 56px 24px 100px;
-}
-.intro {
-  max-width: 660px;
-  margin-bottom: 40px;
-}
-.kicker {
-  color: #3b8e8b;
-  font-size: 12px;
-  font-weight: 800;
-  letter-spacing: 0.14em;
-}
-h1 {
-  font-size: clamp(34px, 5vw, 54px);
-  line-height: 1.07;
-  letter-spacing: -0.045em;
-  margin: 10px 0 18px;
-  color: #13354b;
-}
-.intro > p:last-child {
-  font-size: 17px;
-  line-height: 1.65;
-  color: #617181;
+  padding: 24px 24px 80px;
 }
 h2 {
   font-size: 24px;
@@ -210,8 +191,82 @@ p {
   padding: 28px;
   margin-bottom: 22px;
 }
-.request-card {
-  max-width: 630px;
+.conversation {
+  min-height: 126px;
+  max-height: min(64vh, 680px);
+  background: white;
+  border: 1px solid #e1e7ec;
+  border-radius: 20px;
+  box-shadow: 0 12px 32px rgba(32, 55, 75, 0.04);
+}
+.conversation-viewport {
+  padding: 18px 24px;
+}
+.conversation [data-slot="message-avatar"],
+.conversation [data-slot="message-header"] {
+  font-size: 14px;
+}
+.conversation h2 {
+  font-size: 18px;
+}
+.conversation form {
+  margin-top: 16px;
+}
+.agent-working,
+.error-message,
+.label-with-icon {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.agent-working {
+  flex-wrap: wrap;
+}
+.error-message {
+  color: #a13030;
+}
+.partial-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  color: #8b5a10;
+  margin: 12px 0 0;
+}
+.composer {
+  max-width: 720px;
+  margin: 20px auto 0;
+}
+.request-fields {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+.request-fields label span {
+  color: #294355;
+  font-weight: 650;
+}
+.request-fields label span span {
+  color: #7a8995;
+  font-weight: 400;
+}
+.role-label {
+  margin-bottom: 8px;
+}
+.run-meta {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin: 16px 0;
+  color: #6e7d8b;
+  font-size: 14px;
+}
+.run-meta > span:first-child {
+  font-size: 14px;
+  min-height: 28px;
+}
+.activity {
+  margin: 14px 0 24px;
 }
 .card > p {
   color: #657584;
@@ -262,29 +317,11 @@ input:focus {
   opacity: 0.6;
   cursor: wait;
 }
-.run-header {
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-}
-.run-header h2 {
-  margin: 12px 0 0;
-}
-.run-header small,
 .attribution,
 .insight small,
 .card small {
   color: #738391;
-}
-.status-pill {
-  display: inline-block;
-  border-radius: 100px;
-  background: #e6f4f2;
-  color: #14736d;
-  font-size: 12px;
-  font-weight: 700;
-  padding: 5px 10px;
-  text-transform: capitalize;
+  font-size: 14px;
 }
 .approval-wrap {
   max-width: 680px;
@@ -304,10 +341,6 @@ input:focus {
 .plan-editor {
   margin-top: 18px;
 }
-.working {
-  color: #23736d;
-  font-weight: 600;
-}
 .report-heading {
   display: flex;
   justify-content: space-between;
@@ -324,6 +357,14 @@ input:focus {
   padding: 9px 13px;
   border-radius: 8px;
   color: #25495e;
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.actions button:hover,
+.text-button:hover {
+  color: #0e4e65;
+  border-color: #7aaab6;
 }
 .lead {
   font-size: 18px;
@@ -355,13 +396,43 @@ input:focus {
   margin: 0 0 5px;
   color: #273f50;
 }
+.evidence-item {
+  border-top: 1px solid #e8edf0;
+  padding: 12px 0;
+}
+.evidence-item summary {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  cursor: pointer;
+  color: #25495e;
+  font-weight: 650;
+}
+.evidence-item summary span,
+.evidence-item summary small {
+  display: block;
+}
+.evidence-item summary small {
+  font-weight: 400;
+  margin-top: 3px;
+}
+.evidence-details {
+  display: grid;
+  gap: 4px;
+  margin: 12px 0 0 28px;
+  color: #5f7180;
+  font-size: 14px;
+}
+.evidence-details a {
+  color: #16617b;
+  font-weight: 650;
+}
 .json-view {
   overflow: auto;
-  font-size: 13px;
+  font-size: 14px;
   line-height: 1.5;
 }
-.error,
-.error-card {
+.error {
   color: #a13030;
 }
 @media (max-width: 600px) {
@@ -385,5 +456,14 @@ input:focus {
   }
   .plan-grid strong {
     margin-bottom: 12px;
+  }
+  .request-fields {
+    grid-template-columns: 1fr;
+  }
+  .conversation-viewport {
+    padding: 16px;
+  }
+  .actions {
+    flex-wrap: wrap;
   }
 }
