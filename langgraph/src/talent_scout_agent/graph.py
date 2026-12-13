@@ -44,6 +44,7 @@ def merge_batches(existing: list[dict], incoming: list[dict]) -> list[dict]:
 class ScoutState(TypedDict, total=False):
     run_id: str
     owner_id: str
+    search_history: Annotated[list[dict], operator.add]
     interpretation: dict
     raw_request: dict
     relevance_decisions: list[dict]
@@ -291,8 +292,9 @@ def build_graph(
         if search_executor:
             postings, count = search_executor(state["search_plan"], remaining)
             errors = []
+            coverage = []
         else:
-            postings, count, errors = search_with_model(
+            postings, count, errors, coverage = search_with_model(
                 state["search_plan"],
                 remaining,
                 lambda budget: AdzunaClient(cache_get, cache_put, budget),
@@ -300,7 +302,12 @@ def build_graph(
         return {
             "postings": postings,
             "adzuna_request_count": state.get("adzuna_request_count", 0) + count,
-            "run_notes": errors,
+            "run_notes": errors
+            + [
+                f"Search: {item['title']} in {item['location']}, page {item['page']}, last {item['max_days_old']} days; returned {item['returned_count']}, provider matching count {item['provider_matching_count']} (not additive across searches)"
+                for item in coverage
+            ],
+            "search_history": coverage,
         }
 
     def evaluate_coverage(state: ScoutState) -> dict:
@@ -510,7 +517,12 @@ def build_graph(
             state.get("failed_batch_ids", []),
             interpretation,
             extractions,
-            state["search_plan"],
+            {
+                **state["search_plan"],
+                "search_history": state.get("search_history", []),
+                "broaden_attempt_count": state.get("broaden_attempt_count", 0),
+                "adzuna_request_count": state.get("adzuna_request_count", 0),
+            },
             state.get("relevance_decisions", []),
         )
         if brief_interpreter or (
@@ -588,7 +600,10 @@ def build_graph(
         lambda state: (
             "broaden_search"
             if len(state["relevant_posting_ids"])
-            < int(os.getenv("MINIMUM_RELEVANT_POSTINGS", "30"))
+            < min(
+                state["search_plan"].get("target_postings", 50),
+                int(os.getenv("MINIMUM_RELEVANT_POSTINGS", "30")),
+            )
             and state.get("broaden_attempt_count", 0)
             < int(os.getenv("MAX_BROADEN_ATTEMPTS", "2"))
             and state.get("adzuna_request_count", 0)

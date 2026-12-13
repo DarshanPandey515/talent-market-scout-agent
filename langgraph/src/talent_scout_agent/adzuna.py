@@ -17,7 +17,7 @@ class SearchInput(BaseModel):
     country_code: str = Field(
         pattern=r"^[a-z]{2}$", description="Approved Adzuna country code"
     )
-    page: int = Field(ge=1, le=2, description="Search page")
+    page: int = Field(ge=1, le=10, description="Search page")
     title: str = Field(min_length=1, max_length=100, description="Approved job title")
     location: str = Field(min_length=2, max_length=120, description="Approved location")
     max_days_old: int = Field(ge=1, le=90, description="Maximum posting age")
@@ -88,6 +88,7 @@ class AdzunaClient:
         self.cache_put = cache_put or (lambda key, response: None)
         self.max_requests = max_requests
         self.request_count = 0
+        self.coverage = []
         self.transport = transport
 
     def search(self, search: SearchInput) -> dict:
@@ -196,6 +197,17 @@ def make_search_tool(client: AdzunaClient, approved_plan: dict, collector: list[
         ):
             raise ValueError("Search is outside the approved plan")
         result = client.search(search)
+        client.coverage.append(
+            {
+                "title": title,
+                "location": location,
+                "country_code": country_code,
+                "page": page,
+                "max_days_old": max_days_old,
+                "provider_matching_count": result["count"],
+                "returned_count": len(result["postings"]),
+            }
+        )
         collector.extend(result["postings"])
         return {
             "count": result["count"],
