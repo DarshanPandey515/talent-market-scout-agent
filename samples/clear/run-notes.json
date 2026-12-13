@@ -1,7 +1,7 @@
 {
   "questions_and_answers": [],
-  "postings_retrieved": 50,
-  "postings_analysed": 50,
+  "postings_retrieved": 65,
+  "postings_analysed": 33,
   "failed_batches": [
     "0",
     "1",
@@ -9,23 +9,29 @@
     "3",
     "4",
     "5",
-    "6",
-    "7",
-    "8",
-    "9"
+    "6"
   ],
   "assumptions": [
+    "Assumption: search country IN inferred from Bangalore. Original submitted country is preserved in raw_request.",
     "Retrieved postings are a bounded sample, not the total number of open jobs.",
-    "Unknown seniority, arrangement and candidate eligibility are retained as unknown, not inferred from user preferences.",
+    "Role relevance and preference compatibility are independent. Unknown seniority, arrangement and candidate eligibility are not confirmed matches; retained analysis includes unknowns but excludes known conflicts.",
     "Salary percentiles describe disclosed range midpoints in one currency and period; predicted and unknown-provenance pay are excluded.",
     "No currency conversion is performed. Candidate supply and time-to-hire are not measured.",
     "Requested reporting currency INR has no comparable disclosed sample; no conversion or relabelling was performed."
   ],
   "search_changes": [
-    "Search: Data Analyst in Bangalore, page 1, last 30 days; returned 50, provider matching count 197 (not additive across searches)"
+    "Search: Data Analyst in Bangalore, page 1, last 30 days; returned 50, provider matching count 197 (not additive across searches)",
+    "Search: expanded age window to 60 days",
+    "Search: Data Analyst in Bangalore, page 1, last 60 days; returned 50, provider matching count 288 (not additive across searches)"
   ],
   "provider_errors": [
     "Error: search stopped after partial results (budget exhaustion)",
+    "Error: search model did not complete a query; used deterministic approved first-page fallback",
+    "Error: semantic relevance evaluation unavailable after budget exhaustion",
+    "Error: search stopped after partial results (budget exhaustion)",
+    "Error: search model did not complete a query; used deterministic approved first-page fallback",
+    "Error: semantic relevance evaluation unavailable after budget exhaustion",
+    "Error: semantic relevance evaluation unavailable after budget exhaustion",
     "Error: analysis batch 0 used deterministic skill extraction after budget exhaustion",
     "Error: analysis batch 1 used deterministic skill extraction after budget exhaustion",
     "Error: analysis batch 2 used deterministic skill extraction after budget exhaustion",
@@ -33,9 +39,6 @@
     "Error: analysis batch 4 used deterministic skill extraction after budget exhaustion",
     "Error: analysis batch 5 used deterministic skill extraction after budget exhaustion",
     "Error: analysis batch 6 used deterministic skill extraction after budget exhaustion",
-    "Error: analysis batch 7 used deterministic skill extraction after budget exhaustion",
-    "Error: analysis batch 8 used deterministic skill extraction after budget exhaustion",
-    "Error: analysis batch 9 used deterministic skill extraction after budget exhaustion",
     "Error: brief used validated deterministic fallback after budget exhaustion"
   ]
 }

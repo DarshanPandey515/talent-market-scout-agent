@@ -1,47 +1,56 @@
 # Talent market brief
 
-For Data Analyst in Bangalore: The retrieved sample contains 50 relevant jobs among 50 unique postings. Of these, 50 were posted within 30 days; 44 employers appear across the full sample. No comparable disclosed salary band is available.
+For Data Analyst in Bangalore: The retrieved sample contains 33 role-relevant postings among 65 unique postings; 33 remain for analysis after known preference conflicts are excluded. Of these, 26 were posted within 30 days; 28 employers appear in the retained relevant analysis sample. No comparable disclosed salary band is available.
 
 ## Hiring context
 
 - Role: Data Analyst
 - Location: Bangalore
-- Country code: Not specified
+- Country code: in
 - Seniority: Not specified
 - Work mode: Not specified
 - Remote scope: Not specified
 - Currency: INR
+- Actual search scope: Bangalore, in; country source: location_inference
 
 ## Market evidence
 
-- Relevant retrieved sample: 50 of 50 unique postings
-- Posted in 7 / 14 / 30 days: 18 / 35 / 50
-- Distinct employers across the sample: 44
-- Top employers: Eurofins GSC IT DC (3), Cisco (2), Euromonitor (2), Smiths Detection (2), Target (2), 3M (1), 7-Eleven Global Solution Center – India (1), Acme Services Private Limited (1), Aditi Tech Consulting Private Limited (1), Cushman & Wakefield (1)
-- Employer-disclosed pay: 5/50 (10.0%)
-- Comparable salary: Insufficient comparable salary data (n=0; 5 ambiguous, 0 predicted, 0 unknown provenance)
+- Retrieved unique postings: 65
+- Role-relevant postings before preference conflicts: 33
+- Retained analysis sample (unknown compatibility included): 33
+- Confirmed preference matches: 0
+- Preference conflicts among role-relevant postings: 0
+- Unknown preference compatibility among role-relevant postings: 0
+- Role-relevant postings with no preferences requested: 33
+- Recency calculated as of: 2026-12-13T19:08:38.246114+00:00
+- Posted in 7 / 14 / 30 days: 11 / 19 / 26
+- Distinct employers in the retained analysis sample: 28
+- Top employers: Cisco (2), Eurofins GSC IT DC (2), MiQ (2), Smiths Detection (2), Target (2), 7-Eleven Global Solution Center – India (1), Aditi Tech Consulting Private Limited (1), Aqilea (1), Danaher Corporation (1), Epsilon (1)
+- Employer-disclosed pay: 3/33 (9.1%)
+- Comparable salary: Insufficient comparable salary data (n=0; 3 ambiguous, 0 predicted, 0 unknown provenance)
 
 ## Insights
 
-- The retrieved sample contains 50 relevant postings; 50 were posted within 30 days. Confidence: high; evidence: 50 posting IDs (5983734064, 5969568911, 5989783492, 5987239980, 5972370915, 5982300432, 5964774530, 6000805227, 6002220974, 6001461608, 6002218969, 5972408749, 5979238099, 5995666089, 6000804540, 5996767200, 5987233012, 5988869393, 5996252513, 5997996462, 5991319463, 5986177203, 5970531286, 5994548741, 5973111570, 5990723811, 5987462482, 5964494066, 5983333533, 6000814523, 6000805333, 5975254354, 5964782207, 5988869388, 5993508417, 6001429083, 5967974292, 5996926719, 5993596793, 5972595057, 5970562569, 5987835937, 5986479610, 5989786317, 5993356835, 5996255177, 5988271203, 5984919007, 5985833675, 5965395340). Verified unique posting IDs and available dates; confidence applies to this sample, not market coverage.
-- sql is evidenced in 4 of 50 analysed relevant posting snippets. Confidence: low; evidence: 4 posting IDs (5983734064, 5993596793, 5996767200, 6000805227). Exact supporting text; 50/50 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.
-- power bi is evidenced in 2 of 50 analysed relevant posting snippets. Confidence: low; evidence: 2 posting IDs (5983734064, 5996767200). Exact supporting text; 50/50 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.
-- python is evidenced in 2 of 50 analysed relevant posting snippets. Confidence: low; evidence: 2 posting IDs (5993596793, 6000805227). Exact supporting text; 50/50 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.
+- The retained analysis sample contains 33 role-relevant postings without known preference conflicts; 26 were posted within 30 days. Unknown compatibility is not a confirmed preference match. Confidence: high; evidence: 33 posting IDs (5983734064, 5969568911, 5989783492, 5987239980, 5972370915, 5982300432, 5964774530, 6000805227, 6002220974, 6001461608, 6002218969, 5972408749, 5979238099, 5995666089, 6000804540, 5996767200, 5987233012, 5988869393, 5996252513, 5997996462, 5986177203, 5970531286, 5994548741, 5990723811, 5987462482, 6000814523, 5955041425, 5935580888, 5956638570, 5926639740, 5932384734, 5945911691, 5930114568). Verified unique posting IDs and available dates; confidence applies to this sample, not market coverage.
+- sql is evidenced in 4 of 33 analysed relevant posting snippets. Confidence: low; evidence: 4 posting IDs (5955041425, 5983734064, 5996767200, 6000805227). Exact supporting text; 33/33 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.
+- artificial intelligence is evidenced in 2 of 33 analysed relevant posting snippets. Confidence: low; evidence: 2 posting IDs (5987239980, 5988869393). Exact supporting text; 33/33 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.
+- power bi is evidenced in 2 of 33 analysed relevant posting snippets. Confidence: low; evidence: 2 posting IDs (5983734064, 5996767200). Exact supporting text; 33/33 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.
+- python is evidenced in 1 of 33 analysed relevant posting snippets. Confidence: low; evidence: 1 posting IDs (6000805227). Exact supporting text; 33/33 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.
 
 ## Recommendation
 
 - Suggested title: Data Analyst
-- Lead skills: sql, power bi, python
-- Salary band: Insufficient comparable salary data (n=0; 5 ambiguous, 0 predicted, 0 unknown provenance)
+- Lead skills (low confidence): sql, artificial intelligence, power bi, python
+- Salary band: Insufficient comparable salary data (n=0; 3 ambiguous, 0 predicted, 0 unknown provenance)
 - Rationale: Use the approved role Data Analyst; prioritize only the skills evidenced below for Bangalore. Obtain comparable employer-disclosed pay before recommending compensation.
-- Hiring outlook: Hard to fill. Provisional demand proxy: 50/50 recent postings and 44/50 distinct employers in this sample. Candidate supply, time-to-hire and market pay premiums are unmeasured; this is not a labour-market census.
-- Outlook evidence sufficient: yes
+- Hiring outlook: Competitive. Insufficient evidence for a comparative hiring outlook. Competitive is an unassessed schema placeholder, not a supported conclusion about hiring conditions. The retained analysis sample contains 33 postings across 28 employers, indicating platform-specific demand breadth. Adzuna reported 197, 288 matching advertisements for the recorded queries; these counts include unassessed results and must not be added across overlapping searches. Posting recency is descriptive of the selected date windows, not independent evidence of unusually high demand. No comparative demand benchmark, candidate-supply, or time-to-hire evidence is available.
+- Outlook evidence sufficient: no
 
 ## Run notes
 
-- Postings retrieved: 50
-- Postings analysed: 50
-- Degraded analysis batches: 0, 1, 2, 3, 4, 5, 6, 7, 8, 9
+- Postings retrieved: 65
+- Postings analysed: 33
+- Degraded analysis batches: 0, 1, 2, 3, 4, 5, 6
 
 ### Clarification history
 
@@ -50,11 +59,14 @@ For Data Analyst in Bangalore: The retrieved sample contains 50 relevant jobs am
 ### Search changes
 
 - Search: Data Analyst in Bangalore, page 1, last 30 days; returned 50, provider matching count 197 (not additive across searches)
+- Search: expanded age window to 60 days
+- Search: Data Analyst in Bangalore, page 1, last 60 days; returned 50, provider matching count 288 (not additive across searches)
 
 ### Assumptions and limitations
 
+- Assumption: search country IN inferred from Bangalore. Original submitted country is preserved in raw_request.
 - Retrieved postings are a bounded sample, not the total number of open jobs.
-- Unknown seniority, arrangement and candidate eligibility are retained as unknown, not inferred from user preferences.
+- Role relevance and preference compatibility are independent. Unknown seniority, arrangement and candidate eligibility are not confirmed matches; retained analysis includes unknowns but excludes known conflicts.
 - Salary percentiles describe disclosed range midpoints in one currency and period; predicted and unknown-provenance pay are excluded.
 - No currency conversion is performed. Candidate supply and time-to-hire are not measured.
 - Requested reporting currency INR has no comparable disclosed sample; no conversion or relabelling was performed.
@@ -62,6 +74,12 @@ For Data Analyst in Bangalore: The retrieved sample contains 50 relevant jobs am
 ### Processing failures
 
 - Error: search stopped after partial results (budget exhaustion)
+- Error: search model did not complete a query; used deterministic approved first-page fallback
+- Error: semantic relevance evaluation unavailable after budget exhaustion
+- Error: search stopped after partial results (budget exhaustion)
+- Error: search model did not complete a query; used deterministic approved first-page fallback
+- Error: semantic relevance evaluation unavailable after budget exhaustion
+- Error: semantic relevance evaluation unavailable after budget exhaustion
 - Error: analysis batch 0 used deterministic skill extraction after budget exhaustion
 - Error: analysis batch 1 used deterministic skill extraction after budget exhaustion
 - Error: analysis batch 2 used deterministic skill extraction after budget exhaustion
@@ -69,62 +87,379 @@ For Data Analyst in Bangalore: The retrieved sample contains 50 relevant jobs am
 - Error: analysis batch 4 used deterministic skill extraction after budget exhaustion
 - Error: analysis batch 5 used deterministic skill extraction after budget exhaustion
 - Error: analysis batch 6 used deterministic skill extraction after budget exhaustion
-- Error: analysis batch 7 used deterministic skill extraction after budget exhaustion
-- Error: analysis batch 8 used deterministic skill extraction after budget exhaustion
-- Error: analysis batch 9 used deterministic skill extraction after budget exhaustion
 - Error: brief used validated deterministic fallback after budget exhaustion
 
 ## Sources
 
-- 5983734064: Data Analyst (Smiths Detection) — https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=edbaa342
-- 5969568911: Data Analyst (Eurofins GSC IT DC) — https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=edbaa342
-- 5989783492: Data Analyst (India’s first online school) — https://www.adzuna.in/details/5989783492?utm_medium=api&utm_source=edbaa342
-- 5987239980: Data Analyst (ascendion) — https://www.adzuna.in/details/5987239980?utm_medium=api&utm_source=edbaa342
-- 5972370915: Data Analyst (Gururo) — https://www.adzuna.in/details/5972370915?utm_medium=api&utm_source=edbaa342
-- 5982300432: Data Analyst (IBM) — https://www.adzuna.in/details/5982300432?utm_medium=api&utm_source=edbaa342
-- 5964774530: Data Analyst (Fam) — https://www.adzuna.in/details/5964774530?utm_medium=api&utm_source=edbaa342
-- 6000805227: Data Analyst (Kyndryl) — https://www.adzuna.in/details/6000805227?utm_medium=api&utm_source=edbaa342
-- 6002220974: Data Analyst (Target) — https://www.adzuna.in/details/6002220974?utm_medium=api&utm_source=edbaa342
-- 6001461608: Data Analyst (Cisco) — https://www.adzuna.in/details/6001461608?utm_medium=api&utm_source=edbaa342
-- 6002218969: Data Analyst (Cisco) — https://www.adzuna.in/details/6002218969?utm_medium=api&utm_source=edbaa342
-- 5972408749: Data Analyst (Aditi Tech Consulting Private Limited) — https://www.adzuna.in/details/5972408749?utm_medium=api&utm_source=edbaa342
-- 5979238099: Data Analyst (Zimmer Biomet) — https://www.adzuna.in/details/5979238099?utm_medium=api&utm_source=edbaa342
-- 5995666089: Data Analyst (Danaher Corporation) — https://www.adzuna.in/details/5995666089?utm_medium=api&utm_source=edbaa342
-- 6000804540: Data Analyst (Insight Global) — https://www.adzuna.in/details/6000804540?utm_medium=api&utm_source=edbaa342
-- 5996767200: Senior Data Analyst (Smiths Detection) — https://www.adzuna.in/details/5996767200?utm_medium=api&utm_source=edbaa342
-- 5987233012: Sr. Data Analyst (Time Hack Consulting) — https://www.adzuna.in/details/5987233012?utm_medium=api&utm_source=edbaa342
-- 5988869393: Senior Data Analyst (Eurofins GSC IT DC) — https://www.adzuna.in/details/5988869393?utm_medium=api&utm_source=edbaa342
-- 5996252513: Data Analyst II (MiQ) — https://www.adzuna.in/details/5996252513?utm_medium=api&utm_source=edbaa342
-- 5997996462: Senior Data Analyst (Scripbox) — https://www.adzuna.in/details/5997996462?utm_medium=api&utm_source=edbaa342
-- 5991319463: Data Analyst- Finance (Paytm) — https://www.adzuna.in/details/5991319463?utm_medium=api&utm_source=edbaa342
-- 5986177203: (Senior) Data Analyst (Euromonitor) — https://www.adzuna.in/details/5986177203?utm_medium=api&utm_source=edbaa342
-- 5970531286: Senior Data Analyst (Noora Health) — https://www.adzuna.in/details/5970531286?utm_medium=api&utm_source=edbaa342
-- 5994548741: Senior Data Analyst (7-Eleven Global Solution Center – India) — https://www.adzuna.in/details/5994548741?utm_medium=api&utm_source=edbaa342
-- 5973111570: AI Data Analyst (Rockwell Automation) — https://www.adzuna.in/details/5973111570?utm_medium=api&utm_source=edbaa342
-- 5990723811: Senior Data Analyst (Epsilon) — https://www.adzuna.in/details/5990723811?utm_medium=api&utm_source=edbaa342
-- 5987462482: Senior Data Analyst (Target) — https://www.adzuna.in/details/5987462482?utm_medium=api&utm_source=edbaa342
-- 5964494066: Clinical Data Analyst (HyrHub) — https://www.adzuna.in/details/5964494066?utm_medium=api&utm_source=edbaa342
-- 5983333533: DATA ANALYST L3 (Wipro) — https://www.adzuna.in/details/5983333533?utm_medium=api&utm_source=edbaa342
-- 6000814523: Sr. Data Analyst (Stanley Black and Decker) — https://www.adzuna.in/details/6000814523?utm_medium=api&utm_source=edbaa342
-- 6000805333: Clinical Data Analyst II (Labcorp) — https://www.adzuna.in/details/6000805333?utm_medium=api&utm_source=edbaa342
-- 5975254354: Blockchain Reference Data Analyst (Lukka) — https://www.adzuna.in/details/5975254354?utm_medium=api&utm_source=edbaa342
-- 5964782207: Finance and Strategy Data Analyst (Stripe) — https://www.adzuna.in/details/5964782207?utm_medium=api&utm_source=edbaa342
-- 5988869388: BI/Data Analyst - Power Platform (Eurofins GSC IT DC) — https://www.adzuna.in/details/5988869388?utm_medium=api&utm_source=edbaa342
-- 5993508417: Data Analyst-IDI-CSR COE (Sattva Consulting) — https://www.adzuna.in/details/5993508417?utm_medium=api&utm_source=edbaa342
-- 6001429083: Senior Analyst/Associate - Data Analyst (Future Standard) — https://www.adzuna.in/details/6001429083?utm_medium=api&utm_source=edbaa342
-- 5967974292: Business Analyst Data Analyst JobID JC0015828 (WLEN WorldJobs LLP) — https://www.adzuna.in/details/5967974292?utm_medium=api&utm_source=edbaa342
-- 5996926719: Lead, Digital Governance and IT Data Analyst (Schneider Electric) — https://www.adzuna.in/details/5996926719?utm_medium=api&utm_source=edbaa342
-- 5993596793: Data Operation Analyst (Acme Services Private Limited) — https://www.adzuna.in/details/5993596793?utm_medium=api&utm_source=edbaa342
-- 5972595057: Data Analyst and Auditor Support - Environment Health and Safety (3M) — https://www.adzuna.in/details/5972595057?utm_medium=api&utm_source=edbaa342
-- 5970562569: Data Science Analyst (eBay) — https://www.adzuna.in/details/5970562569?utm_medium=api&utm_source=edbaa342
-- 5987835937: Data Management Analyst (Weekday AI) — https://www.adzuna.in/details/5987835937?utm_medium=api&utm_source=edbaa342
-- 5986479610: Data Visualization - Analyst (JPMorganChase) — https://www.adzuna.in/details/5986479610?utm_medium=api&utm_source=edbaa342
-- 5989786317: Data Management Analyst (Weekday) — https://www.adzuna.in/details/5989786317?utm_medium=api&utm_source=edbaa342
-- 5993356835: Senior Data Analyst, Ingredients (6 Months Fixed Contract) (Euromonitor) — https://www.adzuna.in/details/5993356835?utm_medium=api&utm_source=edbaa342
-- 5996255177: Salesforce Data & Reporting Analyst (Cushman & Wakefield) — https://www.adzuna.in/details/5996255177?utm_medium=api&utm_source=edbaa342
-- 5988271203: Senior Data Governance Analyst (Finastra Technology) — https://www.adzuna.in/details/5988271203?utm_medium=api&utm_source=edbaa342
-- 5984919007: Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President (State Street) — https://www.adzuna.in/details/5984919007?utm_medium=api&utm_source=edbaa342
-- 5985833675: Data Science Analyst - Cigna Healthcare (The Cigna Group) — https://www.adzuna.in/details/5985833675?utm_medium=api&utm_source=edbaa342
-- 5965395340: Sr. Data Research Analyst II (RELX INC) — https://www.adzuna.in/details/5965395340?utm_medium=api&utm_source=edbaa342
+- 5983734064: Data Analyst (Smiths Detection) — posted 2026-12-01T07:05:49+00:00 — https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=edbaa342
+  - sql: 's for data refresh as per required frequencies. SQL & Data Handling Write and optimize SQL queries for data extraction, transformation, and validation Perform d'
+  - power bi: 'Job Description Duties: Power BI Development Develop interactive, user-friendly dashboards and reports in Power BI Build effective data models using DAX and Pow'
+- 5969568911: Data Analyst (Eurofins GSC IT DC) — posted 2026-11-18T06:48:50+00:00 — https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=edbaa342
+- 5989783492: Data Analyst (India’s first online school) — posted 2026-12-04T22:07:50+00:00 — https://www.adzuna.in/details/5989783492?utm_medium=api&utm_source=edbaa342
+- 5987239980: Data Analyst (ascendion) — posted 2026-12-03T09:43:44+00:00 — https://www.adzuna.in/details/5987239980?utm_medium=api&utm_source=edbaa342
+  - artificial intelligence: 'About Ascendion Ascendion is a leader in AI-Native platform driven software engineering company that underwrites outcomes, helping businesses innovate faster, s'
+- 5972370915: Data Analyst (Gururo) — posted 2026-11-20T09:33:51+00:00 — https://www.adzuna.in/details/5972370915?utm_medium=api&utm_source=edbaa342
+- 5982300432: Data Analyst (IBM) — posted 2026-11-29T09:41:51+00:00 — https://www.adzuna.in/details/5982300432?utm_medium=api&utm_source=edbaa342
+- 5964774530: Data Analyst (Fam) — posted 2026-11-13T22:20:16+00:00 — https://www.adzuna.in/details/5964774530?utm_medium=api&utm_source=edbaa342
+- 6000805227: Data Analyst (Kyndryl) — posted 2026-12-12T12:46:17+00:00 — https://www.adzuna.in/details/6000805227?utm_medium=api&utm_source=edbaa342
+  - python: 'nerating actionable insights using SQL, PL/SQL, Python, SAS, PySpark, and cloud-based data platforms. What will you do * Participate in functional requirements '
+  - sql: 'flows, and generating actionable insights using SQL, PL/SQL, Python, SAS, PySpark, and cloud-based data platforms. What will you do * Participate in functional '
+- 6002220974: Data Analyst (Target) — posted 2026-12-13T12:48:43+00:00 — https://www.adzuna.in/details/6002220974?utm_medium=api&utm_source=edbaa342
+- 6001461608: Data Analyst (Cisco) — posted 2026-12-12T22:34:04+00:00 — https://www.adzuna.in/details/6001461608?utm_medium=api&utm_source=edbaa342
+- 6002218969: Data Analyst (Cisco) — posted 2026-12-13T12:45:28+00:00 — https://www.adzuna.in/details/6002218969?utm_medium=api&utm_source=edbaa342
+- 5972408749: Data Analyst (Aditi Tech Consulting Private Limited) — posted 2026-11-20T09:41:04+00:00 — https://www.adzuna.in/details/5972408749?utm_medium=api&utm_source=edbaa342
+- 5979238099: Data Analyst (Zimmer Biomet) — posted 2026-11-26T12:42:37+00:00 — https://www.adzuna.in/details/5979238099?utm_medium=api&utm_source=edbaa342
+- 5995666089: Data Analyst (Danaher Corporation) — posted 2026-12-09T12:44:10+00:00 — https://www.adzuna.in/details/5995666089?utm_medium=api&utm_source=edbaa342
+- 6000804540: Data Analyst (Insight Global) — posted 2026-12-12T12:46:12+00:00 — https://www.adzuna.in/details/6000804540?utm_medium=api&utm_source=edbaa342
+- 5996767200: Senior Data Analyst (Smiths Detection) — posted 2026-12-10T07:20:23+00:00 — https://www.adzuna.in/details/5996767200?utm_medium=api&utm_source=edbaa342
+  - sql: 'decision-making. The role requires expertise in SQL, Power BI, data modelling,analytics, and data engineering concepts. Duties: Power BI & Reporting Design, dev'
+  - power bi: 'ion-making. The role requires expertise in SQL, Power BI, data modelling,analytics, and data engineering concepts. Duties: Power BI & Reporting Design, develop,'
+- 5987233012: Sr. Data Analyst (Time Hack Consulting) — posted 2026-12-03T09:40:21+00:00 — https://www.adzuna.in/details/5987233012?utm_medium=api&utm_source=edbaa342
+- 5988869393: Senior Data Analyst (Eurofins GSC IT DC) — posted 2026-12-04T07:24:41+00:00 — https://www.adzuna.in/details/5988869393?utm_medium=api&utm_source=edbaa342
+  - artificial intelligence: 'Job Description Data, Analytics, AI & Digital Solutions Specialist Experience: 7–10 Years Core Expertise: Data Analytics, Business Intelligence, AI, Application'
+- 5996252513: Data Analyst II (MiQ) — posted 2026-12-09T22:13:58+00:00 — https://www.adzuna.in/details/5996252513?utm_medium=api&utm_source=edbaa342
+- 5997996462: Senior Data Analyst (Scripbox) — posted 2026-12-10T20:50:04+00:00 — https://www.adzuna.in/details/5997996462?utm_medium=api&utm_source=edbaa342
+- 5986177203: (Senior) Data Analyst (Euromonitor) — posted 2026-12-02T18:18:10+00:00 — https://www.adzuna.in/details/5986177203?utm_medium=api&utm_source=edbaa342
+- 5970531286: Senior Data Analyst (Noora Health) — posted 2026-11-18T22:11:44+00:00 — https://www.adzuna.in/details/5970531286?utm_medium=api&utm_source=edbaa342
+- 5994548741: Senior Data Analyst (7-Eleven Global Solution Center – India) — posted 2026-12-08T18:22:15+00:00 — https://www.adzuna.in/details/5994548741?utm_medium=api&utm_source=edbaa342
+- 5990723811: Senior Data Analyst (Epsilon) — posted 2026-12-05T12:41:12+00:00 — https://www.adzuna.in/details/5990723811?utm_medium=api&utm_source=edbaa342
+- 5987462482: Senior Data Analyst (Target) — posted 2026-12-03T12:43:48+00:00 — https://www.adzuna.in/details/5987462482?utm_medium=api&utm_source=edbaa342
+- 6000814523: Sr. Data Analyst (Stanley Black and Decker) — posted 2026-12-12T12:47:34+00:00 — https://www.adzuna.in/details/6000814523?utm_medium=api&utm_source=edbaa342
+- 5955041425: Data Analyst (Rentomojo) — posted 2026-11-06T08:53:55+00:00 — https://www.adzuna.in/details/5955041425?utm_medium=api&utm_source=edbaa342
+  - sql: 'isions, this is your seat. Key Responsibilities SQL and Data Infrastructure Desig…'
+- 5935580888: Data Analyst (GE Vernova) — posted 2026-10-20T22:06:33+00:00 — https://www.adzuna.in/details/5935580888?utm_medium=api&utm_source=edbaa342
+- 5956638570: Senior Data Analyst (Aqilea) — posted 2026-11-07T13:39:09+00:00 — https://www.adzuna.in/details/5956638570?utm_medium=api&utm_source=edbaa342
+- 5926639740: Data Analyst Intern (Innovexis) — posted 2026-10-14T07:35:09+00:00 — https://www.adzuna.in/details/5926639740?utm_medium=api&utm_source=edbaa342
+- 5932384734: Senior Data Analyst (MiQ) — posted 2026-10-17T21:35:24+00:00 — https://www.adzuna.in/details/5932384734?utm_medium=api&utm_source=edbaa342
+- 5945911691: Principal Data Analyst (Ethos Life) — posted 2026-10-29T21:29:28+00:00 — https://www.adzuna.in/details/5945911691?utm_medium=api&utm_source=edbaa342
+- 5930114568: Senior Data Analyst II (RELX INC) — posted 2026-10-16T11:32:08+00:00 — https://www.adzuna.in/details/5930114568?utm_medium=api&utm_source=edbaa342
+
+## Relevance decisions
+
+- 5983734064: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5969568911: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5989783492: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5987239980: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5972370915: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5982300432: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5964774530: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 6000805227: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 6002220974: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 6001461608: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 6002218969: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5972408749: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5979238099: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5995666089: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 6000804540: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5996767200: Senior Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Senior Data Analyst'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5987233012: Sr. Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Sr. Data Analyst'
+  - seniority: not_requested; evidence: Sr
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5988869393: Senior Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Senior Data Analyst'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5996252513: Data Analyst II; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst II'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5997996462: Senior Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Senior Data Analyst'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5991319463: Data Analyst- Finance; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Data Analyst- Finance'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5986177203: (Senior) Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: '(Senior) Data Analyst'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5970531286: Senior Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Senior Data Analyst'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5994548741: Senior Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Senior Data Analyst'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5973111570: AI Data Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'AI Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5990723811: Senior Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Senior Data Analyst'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5987462482: Senior Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Senior Data Analyst'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5964494066: Clinical Data Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Clinical Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5983333533: DATA ANALYST L3; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'DATA ANALYST L3'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 6000814523: Sr. Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Sr. Data Analyst'
+  - seniority: not_requested; evidence: Sr
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 6000805333: Clinical Data Analyst II; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Clinical Data Analyst II'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5975254354: Blockchain Reference Data Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Blockchain Reference Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5964782207: Finance and Strategy Data Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Finance and Strategy Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5988869388: BI/Data Analyst - Power Platform; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'BI/Data Analyst - Power Platform'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5993508417: Data Analyst-IDI-CSR COE; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Data Analyst-IDI-CSR COE'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 6001429083: Senior Analyst/Associate - Data Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Senior Analyst/Associate - Data Analyst'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5967974292: Business Analyst Data Analyst JobID JC0015828; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Business Analyst Data Analyst JobID JC0015828'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5996926719: Lead, Digital Governance and IT Data Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Lead, Digital Governance and IT Data Analyst'
+  - seniority: not_requested; evidence: Lead
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5993596793: Data Operation Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Data Operation Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5972595057: Data Analyst and Auditor Support - Environment Health and Safety; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Data Analyst and Auditor Support - Environment Health and Safety'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: On-site
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5970562569: Data Science Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Data Science Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5987835937: Data Management Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Data Management Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5986479610: Data Visualization - Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Data Visualization - Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5989786317: Data Management Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Data Management Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5993356835: Senior Data Analyst, Ingredients (6 Months Fixed Contract); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Senior Data Analyst, Ingredients (6 Months Fixed Contract)'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5996255177: Salesforce Data & Reporting Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Salesforce Data & Reporting Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5988271203: Senior Data Governance Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Senior Data Governance Analyst'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5984919007: Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President'
+  - seniority: not_requested; evidence: Vice President
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5985833675: Data Science Analyst - Cigna Healthcare; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Data Science Analyst - Cigna Healthcare'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5965395340: Sr. Data Research Analyst II; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Sr. Data Research Analyst II'
+  - seniority: not_requested; evidence: Sr
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5955041425: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5935580888: Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5931827287: Marketing Data Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Marketing Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5956638570: Senior Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Senior Data Analyst'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5926639740: Data Analyst Intern; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Data Analyst Intern'
+  - seniority: not_requested; evidence: Intern
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5939439819: Sustainability Data Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Sustainability Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5932384734: Senior Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Senior Data Analyst'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5945911691: Principal Data Analyst; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Principal Data Analyst'
+  - seniority: not_requested; evidence: Principal
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5927721438: AI Data Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'AI Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5957706366: Techno-Functional Data Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Techno-Functional Data Analyst'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5930114568: Senior Data Analyst II; role relevant: True; retained for analysis: True; matched variant: Data Analyst; rule: approved_title_variant; Title matches approved variant 'Data Analyst' after alias normalization
+  - title evidence: 'Senior Data Analyst II'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5963084588: Senior Clinical Data Analyst; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Senior Clinical Data Analyst'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5963463980: Data Analyst -Technical Lead; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Data Analyst -Technical Lead'
+  - seniority: not_requested; evidence: Lead
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5953983084: Data Analyst / Business Intelligence Developer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Data Analyst / Business Intelligence Developer'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: Hybrid
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5931482054: Data Analyst – Financial Services Domain; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Data Analyst – Financial Services Domain'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
 
 Source: Adzuna Search API. Descriptions may be snippets.

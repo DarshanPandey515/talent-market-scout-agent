@@ -1,9 +1,9 @@
 {
-  "summary": "For Data Analyst in Bangalore: The retrieved sample contains 50 relevant jobs among 50 unique postings. Of these, 50 were posted within 30 days; 44 employers appear across the full sample. No comparable disclosed salary band is available.",
+  "summary": "For Data Analyst in Bangalore: The retrieved sample contains 33 role-relevant postings among 65 unique postings; 33 remain for analysis after known preference conflicts are excluded. Of these, 26 were posted within 30 days; 28 employers appear in the retained relevant analysis sample. No comparable disclosed salary band is available.",
   "request_context": {
     "role": "Data Analyst",
     "location": "Bangalore",
-    "country_code": "",
+    "country_code": "in",
     "seniority": "",
     "work_mode": "",
     "currency": "INR",
@@ -16,12 +16,17 @@
   },
   "search_context": {
     "title_variants": [
-      "Data Analyst"
+      "Data Analyst",
+      "Business Data Analyst",
+      "Data Analytics Specialist",
+      "Data Insights Analyst",
+      "Data Analytics Engineer"
     ],
     "location": "Bangalore",
     "country_code": "in",
-    "max_days_old": 30,
+    "max_days_old": 60,
     "results_per_page": 50,
+    "country_source": "location_inference",
     "rationale": "Search equivalent approved titles; retain unknown posting preferences as unknown",
     "target_postings": 30,
     "seniority": "",
@@ -39,281 +44,2900 @@
         "max_days_old": 30,
         "provider_matching_count": 197,
         "returned_count": 50
+      },
+      {
+        "title": "Data Analyst",
+        "location": "Bangalore",
+        "country_code": "in",
+        "page": 1,
+        "max_days_old": 60,
+        "provider_matching_count": 288,
+        "returned_count": 50
       }
     ],
-    "broaden_attempt_count": 0,
-    "adzuna_request_count": 1,
+    "broaden_attempt_count": 1,
+    "adzuna_request_count": 2,
     "relevance_decisions": [
       {
         "posting_id": "5983734064",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5969568911",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5989783492",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5987239980",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5972370915",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5982300432",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5964774530",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "6000805227",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "6002220974",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "6001461608",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "6002218969",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5972408749",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5979238099",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5995666089",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "6000804540",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5996767200",
+        "posting_title": "Senior Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5987233012",
+        "posting_title": "Sr. Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Sr"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Sr. Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5988869393",
+        "posting_title": "Senior Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5996252513",
+        "posting_title": "Data Analyst II",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst II"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5997996462",
+        "posting_title": "Senior Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5991319463",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Data Analyst- Finance",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst- Finance"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5986177203",
+        "posting_title": "(Senior) Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "(Senior) Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5970531286",
+        "posting_title": "Senior Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5994548741",
+        "posting_title": "Senior Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5973111570",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "AI Data Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5990723811",
+        "posting_title": "Senior Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5987462482",
+        "posting_title": "Senior Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5964494066",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Clinical Data Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Clinical Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5983333533",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "DATA ANALYST L3",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "DATA ANALYST L3"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "6000814523",
+        "posting_title": "Sr. Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Sr"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Sr. Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "6000805333",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Clinical Data Analyst II",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Clinical Data Analyst II"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5975254354",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Blockchain Reference Data Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Blockchain Reference Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5964782207",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Finance and Strategy Data Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Finance and Strategy Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5988869388",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "BI/Data Analyst - Power Platform",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "BI/Data Analyst - Power Platform"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5993508417",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Data Analyst-IDI-CSR COE",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst-IDI-CSR COE"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "6001429083",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Senior Analyst/Associate - Data Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Analyst/Associate - Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5967974292",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Business Analyst Data Analyst JobID JC0015828",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Business Analyst Data Analyst JobID JC0015828"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5996926719",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Lead, Digital Governance and IT Data Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "lead",
+            "field": "title",
+            "evidence": "Lead"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Lead, Digital Governance and IT Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5993596793",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Data Operation Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Operation Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5972595057",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Data Analyst and Auditor Support - Environment Health and Safety",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "onsite",
+            "field": "description",
+            "evidence": "On-site"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst and Auditor Support - Environment Health and Safety"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5970562569",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Data Science Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Science Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5987835937",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Data Management Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Management Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5986479610",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Data Visualization - Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Visualization - Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5989786317",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Data Management Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Management Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5993356835",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Senior Data Analyst, Ingredients (6 Months Fixed Contract)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Data Analyst, Ingredients (6 Months Fixed Contract)"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5996255177",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Salesforce Data & Reporting Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Salesforce Data & Reporting Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5988271203",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Senior Data Governance Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Data Governance Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5984919007",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "executive",
+            "field": "title",
+            "evidence": "Vice President"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5985833675",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Data Science Analyst - Cigna Healthcare",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Science Analyst - Cigna Healthcare"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       },
       {
         "posting_id": "5965395340",
+        "posting_title": "Sr. Data Research Analyst II",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Sr"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Sr. Data Research Analyst II"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
+      },
+      {
+        "posting_id": "5955041425",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
+      },
+      {
+        "posting_id": "5935580888",
+        "posting_title": "Data Analyst",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
+      },
+      {
+        "posting_id": "5931827287",
+        "posting_title": "Marketing Data Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Marketing Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
+      },
+      {
+        "posting_id": "5956638570",
+        "posting_title": "Senior Data Analyst",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
+      },
+      {
+        "posting_id": "5926639740",
+        "posting_title": "Data Analyst Intern",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "entry",
+            "field": "title",
+            "evidence": "Intern"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst Intern"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
+      },
+      {
+        "posting_id": "5939439819",
+        "posting_title": "Sustainability Data Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Sustainability Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
+      },
+      {
+        "posting_id": "5932384734",
+        "posting_title": "Senior Data Analyst",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
+      },
+      {
+        "posting_id": "5945911691",
+        "posting_title": "Principal Data Analyst",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "principal",
+            "field": "title",
+            "evidence": "Principal"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Principal Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
+      },
+      {
+        "posting_id": "5927721438",
+        "posting_title": "AI Data Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
+      },
+      {
+        "posting_id": "5957706366",
+        "posting_title": "Techno-Functional Data Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Techno-Functional Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
+      },
+      {
+        "posting_id": "5930114568",
+        "posting_title": "Senior Data Analyst II",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Data Analyst",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Data Analyst' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Data Analyst II"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
+      },
+      {
+        "posting_id": "5963084588",
+        "posting_title": "Senior Clinical Data Analyst",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Clinical Data Analyst"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
+      },
+      {
+        "posting_id": "5963463980",
+        "posting_title": "Data Analyst -Technical Lead",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "lead",
+            "field": "title",
+            "evidence": "Lead"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst -Technical Lead"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
+      },
+      {
+        "posting_id": "5953983084",
+        "posting_title": "Data Analyst / Business Intelligence Developer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "hybrid",
+            "field": "description",
+            "evidence": "Hybrid"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst / Business Intelligence Developer"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
+      },
+      {
+        "posting_id": "5931482054",
+        "posting_title": "Data Analyst – Financial Services Domain",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Analyst – Financial Services Domain"
+        },
+        "compared_titles": [
+          "Data Analyst",
+          "Business Data Analyst",
+          "Data Analytics Specialist",
+          "Data Insights Analyst",
+          "Data Analytics Engineer"
+        ]
       }
     ]
   },
   "metrics": {
-    "retrieved_count": 50,
-    "relevant_count": 50,
-    "recent_7_count": 18,
-    "recent_14_count": 35,
-    "recent_30_count": 50,
-    "distinct_employer_count": 44,
+    "retrieved_count": 65,
+    "relevant_count": 33,
+    "recent_7_count": 11,
+    "recent_14_count": 19,
+    "recent_30_count": 26,
+    "distinct_employer_count": 28,
     "top_employers": [
-      [
-        "Eurofins GSC IT DC",
-        3
-      ],
       [
         "Cisco",
         2
       ],
       [
-        "Euromonitor",
+        "Eurofins GSC IT DC",
+        2
+      ],
+      [
+        "MiQ",
         2
       ],
       [
@@ -325,15 +2949,7 @@
         2
       ],
       [
-        "3M",
-        1
-      ],
-      [
         "7-Eleven Global Solution Center – India",
-        1
-      ],
-      [
-        "Acme Services Private Limited",
         1
       ],
       [
@@ -341,7 +2957,15 @@
         1
       ],
       [
-        "Cushman & Wakefield",
+        "Aqilea",
+        1
+      ],
+      [
+        "Danaher Corporation",
+        1
+      ],
+      [
+        "Epsilon",
         1
       ]
     ],
@@ -351,20 +2975,30 @@
         4
       ],
       [
+        "artificial intelligence",
+        2
+      ],
+      [
         "power bi",
         2
       ],
       [
         "python",
-        2
+        1
       ]
     ],
     "salary_sample_size": 0,
-    "salary_disclosed_count": 5,
+    "salary_disclosed_count": 3,
     "salary_unknown_count": 0,
-    "pay_disclosure_share": 0.1,
-    "analysed_count": 50,
-    "salary_ambiguous_count": 5,
+    "pay_disclosure_share": 0.0909,
+    "analysed_count": 33,
+    "role_relevant_count": 33,
+    "confirmed_preference_match_count": 0,
+    "preference_conflict_count": 0,
+    "unknown_preference_count": 0,
+    "preferences_not_requested_count": 33,
+    "analysis_as_of": "2026-12-13T19:08:38.246114+00:00",
+    "salary_ambiguous_count": 3,
     "salary_predicted_count": 0,
     "salary_median": null,
     "salary_p25": null,
@@ -377,309 +3011,288 @@
       "id": "5983734064",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=edbaa342",
-      "company": "Smiths Detection"
+      "company": "Smiths Detection",
+      "created": "2026-12-01T07:05:49+00:00",
+      "skill_evidence": {
+        "sql": "s for data refresh as per required frequencies. SQL & Data Handling Write and optimize SQL queries for data extraction, transformation, and validation Perform d",
+        "power bi": "Job Description Duties: Power BI Development Develop interactive, user-friendly dashboards and reports in Power BI Build effective data models using DAX and Pow"
+      }
     },
     {
       "id": "5969568911",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=edbaa342",
-      "company": "Eurofins GSC IT DC"
+      "company": "Eurofins GSC IT DC",
+      "created": "2026-11-18T06:48:50+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5989783492",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/5989783492?utm_medium=api&utm_source=edbaa342",
-      "company": "India’s first online school"
+      "company": "India’s first online school",
+      "created": "2026-12-04T22:07:50+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5987239980",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/5987239980?utm_medium=api&utm_source=edbaa342",
-      "company": "ascendion"
+      "company": "ascendion",
+      "created": "2026-12-03T09:43:44+00:00",
+      "skill_evidence": {
+        "artificial intelligence": "About Ascendion Ascendion is a leader in AI-Native platform driven software engineering company that underwrites outcomes, helping businesses innovate faster, s"
+      }
     },
     {
       "id": "5972370915",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/5972370915?utm_medium=api&utm_source=edbaa342",
-      "company": "Gururo"
+      "company": "Gururo",
+      "created": "2026-11-20T09:33:51+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5982300432",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/5982300432?utm_medium=api&utm_source=edbaa342",
-      "company": "IBM"
+      "company": "IBM",
+      "created": "2026-11-29T09:41:51+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5964774530",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/5964774530?utm_medium=api&utm_source=edbaa342",
-      "company": "Fam"
+      "company": "Fam",
+      "created": "2026-11-13T22:20:16+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "6000805227",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/6000805227?utm_medium=api&utm_source=edbaa342",
-      "company": "Kyndryl"
+      "company": "Kyndryl",
+      "created": "2026-12-12T12:46:17+00:00",
+      "skill_evidence": {
+        "python": "nerating actionable insights using SQL, PL/SQL, Python, SAS, PySpark, and cloud-based data platforms. What will you do * Participate in functional requirements ",
+        "sql": "flows, and generating actionable insights using SQL, PL/SQL, Python, SAS, PySpark, and cloud-based data platforms. What will you do * Participate in functional "
+      }
     },
     {
       "id": "6002220974",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/6002220974?utm_medium=api&utm_source=edbaa342",
-      "company": "Target"
+      "company": "Target",
+      "created": "2026-12-13T12:48:43+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "6001461608",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/6001461608?utm_medium=api&utm_source=edbaa342",
-      "company": "Cisco"
+      "company": "Cisco",
+      "created": "2026-12-12T22:34:04+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "6002218969",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/6002218969?utm_medium=api&utm_source=edbaa342",
-      "company": "Cisco"
+      "company": "Cisco",
+      "created": "2026-12-13T12:45:28+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5972408749",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/5972408749?utm_medium=api&utm_source=edbaa342",
-      "company": "Aditi Tech Consulting Private Limited"
+      "company": "Aditi Tech Consulting Private Limited",
+      "created": "2026-11-20T09:41:04+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5979238099",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/5979238099?utm_medium=api&utm_source=edbaa342",
-      "company": "Zimmer Biomet"
+      "company": "Zimmer Biomet",
+      "created": "2026-11-26T12:42:37+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5995666089",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/5995666089?utm_medium=api&utm_source=edbaa342",
-      "company": "Danaher Corporation"
+      "company": "Danaher Corporation",
+      "created": "2026-12-09T12:44:10+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "6000804540",
       "title": "Data Analyst",
       "url": "https://www.adzuna.in/details/6000804540?utm_medium=api&utm_source=edbaa342",
-      "company": "Insight Global"
+      "company": "Insight Global",
+      "created": "2026-12-12T12:46:12+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5996767200",
       "title": "Senior Data Analyst",
       "url": "https://www.adzuna.in/details/5996767200?utm_medium=api&utm_source=edbaa342",
-      "company": "Smiths Detection"
+      "company": "Smiths Detection",
+      "created": "2026-12-10T07:20:23+00:00",
+      "skill_evidence": {
+        "sql": "decision-making. The role requires expertise in SQL, Power BI, data modelling,analytics, and data engineering concepts. Duties: Power BI & Reporting Design, dev",
+        "power bi": "ion-making. The role requires expertise in SQL, Power BI, data modelling,analytics, and data engineering concepts. Duties: Power BI & Reporting Design, develop,"
+      }
     },
     {
       "id": "5987233012",
       "title": "Sr. Data Analyst",
       "url": "https://www.adzuna.in/details/5987233012?utm_medium=api&utm_source=edbaa342",
-      "company": "Time Hack Consulting"
+      "company": "Time Hack Consulting",
+      "created": "2026-12-03T09:40:21+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5988869393",
       "title": "Senior Data Analyst",
       "url": "https://www.adzuna.in/details/5988869393?utm_medium=api&utm_source=edbaa342",
-      "company": "Eurofins GSC IT DC"
+      "company": "Eurofins GSC IT DC",
+      "created": "2026-12-04T07:24:41+00:00",
+      "skill_evidence": {
+        "artificial intelligence": "Job Description Data, Analytics, AI & Digital Solutions Specialist Experience: 7–10 Years Core Expertise: Data Analytics, Business Intelligence, AI, Application"
+      }
     },
     {
       "id": "5996252513",
       "title": "Data Analyst II",
       "url": "https://www.adzuna.in/details/5996252513?utm_medium=api&utm_source=edbaa342",
-      "company": "MiQ"
+      "company": "MiQ",
+      "created": "2026-12-09T22:13:58+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5997996462",
       "title": "Senior Data Analyst",
       "url": "https://www.adzuna.in/details/5997996462?utm_medium=api&utm_source=edbaa342",
-      "company": "Scripbox"
-    },
-    {
-      "id": "5991319463",
-      "title": "Data Analyst- Finance",
-      "url": "https://www.adzuna.in/details/5991319463?utm_medium=api&utm_source=edbaa342",
-      "company": "Paytm"
+      "company": "Scripbox",
+      "created": "2026-12-10T20:50:04+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5986177203",
       "title": "(Senior) Data Analyst",
       "url": "https://www.adzuna.in/details/5986177203?utm_medium=api&utm_source=edbaa342",
-      "company": "Euromonitor"
+      "company": "Euromonitor",
+      "created": "2026-12-02T18:18:10+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5970531286",
       "title": "Senior Data Analyst",
       "url": "https://www.adzuna.in/details/5970531286?utm_medium=api&utm_source=edbaa342",
-      "company": "Noora Health"
+      "company": "Noora Health",
+      "created": "2026-11-18T22:11:44+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5994548741",
       "title": "Senior Data Analyst",
       "url": "https://www.adzuna.in/details/5994548741?utm_medium=api&utm_source=edbaa342",
-      "company": "7-Eleven Global Solution Center – India"
-    },
-    {
-      "id": "5973111570",
-      "title": "AI Data Analyst",
-      "url": "https://www.adzuna.in/details/5973111570?utm_medium=api&utm_source=edbaa342",
-      "company": "Rockwell Automation"
+      "company": "7-Eleven Global Solution Center – India",
+      "created": "2026-12-08T18:22:15+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5990723811",
       "title": "Senior Data Analyst",
       "url": "https://www.adzuna.in/details/5990723811?utm_medium=api&utm_source=edbaa342",
-      "company": "Epsilon"
+      "company": "Epsilon",
+      "created": "2026-12-05T12:41:12+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5987462482",
       "title": "Senior Data Analyst",
       "url": "https://www.adzuna.in/details/5987462482?utm_medium=api&utm_source=edbaa342",
-      "company": "Target"
-    },
-    {
-      "id": "5964494066",
-      "title": "Clinical Data Analyst",
-      "url": "https://www.adzuna.in/details/5964494066?utm_medium=api&utm_source=edbaa342",
-      "company": "HyrHub"
-    },
-    {
-      "id": "5983333533",
-      "title": "DATA ANALYST L3",
-      "url": "https://www.adzuna.in/details/5983333533?utm_medium=api&utm_source=edbaa342",
-      "company": "Wipro"
+      "company": "Target",
+      "created": "2026-12-03T12:43:48+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "6000814523",
       "title": "Sr. Data Analyst",
       "url": "https://www.adzuna.in/details/6000814523?utm_medium=api&utm_source=edbaa342",
-      "company": "Stanley Black and Decker"
+      "company": "Stanley Black and Decker",
+      "created": "2026-12-12T12:47:34+00:00",
+      "skill_evidence": {}
     },
     {
-      "id": "6000805333",
-      "title": "Clinical Data Analyst II",
-      "url": "https://www.adzuna.in/details/6000805333?utm_medium=api&utm_source=edbaa342",
-      "company": "Labcorp"
+      "id": "5955041425",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/5955041425?utm_medium=api&utm_source=edbaa342",
+      "company": "Rentomojo",
+      "created": "2026-11-06T08:53:55+00:00",
+      "skill_evidence": {
+        "sql": "isions, this is your seat. Key Responsibilities SQL and Data Infrastructure Desig…"
+      }
     },
     {
-      "id": "5975254354",
-      "title": "Blockchain Reference Data Analyst",
-      "url": "https://www.adzuna.in/details/5975254354?utm_medium=api&utm_source=edbaa342",
-      "company": "Lukka"
+      "id": "5935580888",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/5935580888?utm_medium=api&utm_source=edbaa342",
+      "company": "GE Vernova",
+      "created": "2026-10-20T22:06:33+00:00",
+      "skill_evidence": {}
     },
     {
-      "id": "5964782207",
-      "title": "Finance and Strategy Data Analyst",
-      "url": "https://www.adzuna.in/details/5964782207?utm_medium=api&utm_source=edbaa342",
-      "company": "Stripe"
+      "id": "5956638570",
+      "title": "Senior Data Analyst",
+      "url": "https://www.adzuna.in/details/5956638570?utm_medium=api&utm_source=edbaa342",
+      "company": "Aqilea",
+      "created": "2026-11-07T13:39:09+00:00",
+      "skill_evidence": {}
     },
     {
-      "id": "5988869388",
-      "title": "BI/Data Analyst - Power Platform",
-      "url": "https://www.adzuna.in/details/5988869388?utm_medium=api&utm_source=edbaa342",
-      "company": "Eurofins GSC IT DC"
+      "id": "5926639740",
+      "title": "Data Analyst Intern",
+      "url": "https://www.adzuna.in/details/5926639740?utm_medium=api&utm_source=edbaa342",
+      "company": "Innovexis",
+      "created": "2026-10-14T07:35:09+00:00",
+      "skill_evidence": {}
     },
     {
-      "id": "5993508417",
-      "title": "Data Analyst-IDI-CSR COE",
-      "url": "https://www.adzuna.in/details/5993508417?utm_medium=api&utm_source=edbaa342",
-      "company": "Sattva Consulting"
+      "id": "5932384734",
+      "title": "Senior Data Analyst",
+      "url": "https://www.adzuna.in/details/5932384734?utm_medium=api&utm_source=edbaa342",
+      "company": "MiQ",
+      "created": "2026-10-17T21:35:24+00:00",
+      "skill_evidence": {}
     },
     {
-      "id": "6001429083",
-      "title": "Senior Analyst/Associate - Data Analyst",
-      "url": "https://www.adzuna.in/details/6001429083?utm_medium=api&utm_source=edbaa342",
-      "company": "Future Standard"
+      "id": "5945911691",
+      "title": "Principal Data Analyst",
+      "url": "https://www.adzuna.in/details/5945911691?utm_medium=api&utm_source=edbaa342",
+      "company": "Ethos Life",
+      "created": "2026-10-29T21:29:28+00:00",
+      "skill_evidence": {}
     },
     {
-      "id": "5967974292",
-      "title": "Business Analyst Data Analyst JobID JC0015828",
-      "url": "https://www.adzuna.in/details/5967974292?utm_medium=api&utm_source=edbaa342",
-      "company": "WLEN WorldJobs LLP"
-    },
-    {
-      "id": "5996926719",
-      "title": "Lead, Digital Governance and IT Data Analyst",
-      "url": "https://www.adzuna.in/details/5996926719?utm_medium=api&utm_source=edbaa342",
-      "company": "Schneider Electric"
-    },
-    {
-      "id": "5993596793",
-      "title": "Data Operation Analyst",
-      "url": "https://www.adzuna.in/details/5993596793?utm_medium=api&utm_source=edbaa342",
-      "company": "Acme Services Private Limited"
-    },
-    {
-      "id": "5972595057",
-      "title": "Data Analyst and Auditor Support - Environment Health and Safety",
-      "url": "https://www.adzuna.in/details/5972595057?utm_medium=api&utm_source=edbaa342",
-      "company": "3M"
-    },
-    {
-      "id": "5970562569",
-      "title": "Data Science Analyst",
-      "url": "https://www.adzuna.in/details/5970562569?utm_medium=api&utm_source=edbaa342",
-      "company": "eBay"
-    },
-    {
-      "id": "5987835937",
-      "title": "Data Management Analyst",
-      "url": "https://www.adzuna.in/details/5987835937?utm_medium=api&utm_source=edbaa342",
-      "company": "Weekday AI"
-    },
-    {
-      "id": "5986479610",
-      "title": "Data Visualization - Analyst",
-      "url": "https://www.adzuna.in/details/5986479610?utm_medium=api&utm_source=edbaa342",
-      "company": "JPMorganChase"
-    },
-    {
-      "id": "5989786317",
-      "title": "Data Management Analyst",
-      "url": "https://www.adzuna.in/details/5989786317?utm_medium=api&utm_source=edbaa342",
-      "company": "Weekday"
-    },
-    {
-      "id": "5993356835",
-      "title": "Senior Data Analyst, Ingredients (6 Months Fixed Contract)",
-      "url": "https://www.adzuna.in/details/5993356835?utm_medium=api&utm_source=edbaa342",
-      "company": "Euromonitor"
-    },
-    {
-      "id": "5996255177",
-      "title": "Salesforce Data & Reporting Analyst",
-      "url": "https://www.adzuna.in/details/5996255177?utm_medium=api&utm_source=edbaa342",
-      "company": "Cushman & Wakefield"
-    },
-    {
-      "id": "5988271203",
-      "title": "Senior Data Governance Analyst",
-      "url": "https://www.adzuna.in/details/5988271203?utm_medium=api&utm_source=edbaa342",
-      "company": "Finastra Technology"
-    },
-    {
-      "id": "5984919007",
-      "title": "Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President",
-      "url": "https://www.adzuna.in/details/5984919007?utm_medium=api&utm_source=edbaa342",
-      "company": "State Street"
-    },
-    {
-      "id": "5985833675",
-      "title": "Data Science Analyst - Cigna Healthcare",
-      "url": "https://www.adzuna.in/details/5985833675?utm_medium=api&utm_source=edbaa342",
-      "company": "The Cigna Group"
-    },
-    {
-      "id": "5965395340",
-      "title": "Sr. Data Research Analyst II",
-      "url": "https://www.adzuna.in/details/5965395340?utm_medium=api&utm_source=edbaa342",
-      "company": "RELX INC"
+      "id": "5930114568",
+      "title": "Senior Data Analyst II",
+      "url": "https://www.adzuna.in/details/5930114568?utm_medium=api&utm_source=edbaa342",
+      "company": "RELX INC",
+      "created": "2026-10-16T11:32:08+00:00",
+      "skill_evidence": {}
     }
   ],
   "recommendation_reason": "Use the approved role Data Analyst; prioritize only the skills evidenced below for Bangalore. Obtain comparable employer-disclosed pay before recommending compensation.",
   "insights": [
     {
-      "statement": "The retrieved sample contains 50 relevant postings; 50 were posted within 30 days.",
+      "statement": "The retained analysis sample contains 33 role-relevant postings without known preference conflicts; 26 were posted within 30 days. Unknown compatibility is not a confirmed preference match.",
       "confidence": "high",
-      "evidence_count": 50,
+      "evidence_count": 33,
       "evidence_posting_ids": [
         "5983734064",
         "5969568911",
@@ -701,70 +3314,116 @@
         "5988869393",
         "5996252513",
         "5997996462",
-        "5991319463",
         "5986177203",
         "5970531286",
         "5994548741",
-        "5973111570",
         "5990723811",
         "5987462482",
-        "5964494066",
-        "5983333533",
         "6000814523",
-        "6000805333",
-        "5975254354",
-        "5964782207",
-        "5988869388",
-        "5993508417",
-        "6001429083",
-        "5967974292",
-        "5996926719",
-        "5993596793",
-        "5972595057",
-        "5970562569",
-        "5987835937",
-        "5986479610",
-        "5989786317",
-        "5993356835",
-        "5996255177",
-        "5988271203",
-        "5984919007",
-        "5985833675",
-        "5965395340"
+        "5955041425",
+        "5935580888",
+        "5956638570",
+        "5926639740",
+        "5932384734",
+        "5945911691",
+        "5930114568"
       ],
-      "confidence_reason": "Verified unique posting IDs and available dates; confidence applies to this sample, not market coverage."
+      "confidence_reason": "Verified unique posting IDs and available dates; confidence applies to this sample, not market coverage.",
+      "evidence_excerpts": []
     },
     {
-      "statement": "sql is evidenced in 4 of 50 analysed relevant posting snippets.",
+      "statement": "sql is evidenced in 4 of 33 analysed relevant posting snippets.",
       "confidence": "low",
       "evidence_count": 4,
       "evidence_posting_ids": [
+        "5955041425",
         "5983734064",
-        "5993596793",
         "5996767200",
         "6000805227"
       ],
-      "confidence_reason": "Exact supporting text; 50/50 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims."
+      "confidence_reason": "Exact supporting text; 33/33 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.",
+      "evidence_excerpts": [
+        {
+          "posting_id": "5955041425",
+          "skill": "sql",
+          "quote": "isions, this is your seat. Key Responsibilities SQL and Data Infrastructure Desig…"
+        },
+        {
+          "posting_id": "5983734064",
+          "skill": "sql",
+          "quote": "s for data refresh as per required frequencies. SQL & Data Handling Write and optimize SQL queries for data extraction, transformation, and validation Perform d"
+        },
+        {
+          "posting_id": "5996767200",
+          "skill": "sql",
+          "quote": "decision-making. The role requires expertise in SQL, Power BI, data modelling,analytics, and data engineering concepts. Duties: Power BI & Reporting Design, dev"
+        },
+        {
+          "posting_id": "6000805227",
+          "skill": "sql",
+          "quote": "flows, and generating actionable insights using SQL, PL/SQL, Python, SAS, PySpark, and cloud-based data platforms. What will you do * Participate in functional "
+        }
+      ]
     },
     {
-      "statement": "power bi is evidenced in 2 of 50 analysed relevant posting snippets.",
+      "statement": "artificial intelligence is evidenced in 2 of 33 analysed relevant posting snippets.",
+      "confidence": "low",
+      "evidence_count": 2,
+      "evidence_posting_ids": [
+        "5987239980",
+        "5988869393"
+      ],
+      "confidence_reason": "Exact supporting text; 33/33 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.",
+      "evidence_excerpts": [
+        {
+          "posting_id": "5987239980",
+          "skill": "artificial intelligence",
+          "quote": "About Ascendion Ascendion is a leader in AI-Native platform driven software engineering company that underwrites outcomes, helping businesses innovate faster, s"
+        },
+        {
+          "posting_id": "5988869393",
+          "skill": "artificial intelligence",
+          "quote": "Job Description Data, Analytics, AI & Digital Solutions Specialist Experience: 7–10 Years Core Expertise: Data Analytics, Business Intelligence, AI, Application"
+        }
+      ]
+    },
+    {
+      "statement": "power bi is evidenced in 2 of 33 analysed relevant posting snippets.",
       "confidence": "low",
       "evidence_count": 2,
       "evidence_posting_ids": [
         "5983734064",
         "5996767200"
       ],
-      "confidence_reason": "Exact supporting text; 50/50 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims."
+      "confidence_reason": "Exact supporting text; 33/33 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.",
+      "evidence_excerpts": [
+        {
+          "posting_id": "5983734064",
+          "skill": "power bi",
+          "quote": "Job Description Duties: Power BI Development Develop interactive, user-friendly dashboards and reports in Power BI Build effective data models using DAX and Pow"
+        },
+        {
+          "posting_id": "5996767200",
+          "skill": "power bi",
+          "quote": "ion-making. The role requires expertise in SQL, Power BI, data modelling,analytics, and data engineering concepts. Duties: Power BI & Reporting Design, develop,"
+        }
+      ]
     },
     {
-      "statement": "python is evidenced in 2 of 50 analysed relevant posting snippets.",
+      "statement": "python is evidenced in 1 of 33 analysed relevant posting snippets.",
       "confidence": "low",
-      "evidence_count": 2,
+      "evidence_count": 1,
       "evidence_posting_ids": [
-        "5993596793",
         "6000805227"
       ],
-      "confidence_reason": "Exact supporting text; 50/50 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims."
+      "confidence_reason": "Exact supporting text; 33/33 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.",
+      "evidence_excerpts": [
+        {
+          "posting_id": "6000805227",
+          "skill": "python",
+          "quote": "nerating actionable insights using SQL, PL/SQL, Python, SAS, PySpark, and cloud-based data platforms. What will you do * Participate in functional requirements "
+        }
+      ]
     }
   ],
   "recommendations": {
@@ -779,19 +3438,21 @@
     },
     "lead_skills": [
       "sql",
+      "artificial intelligence",
       "power bi",
       "python"
-    ]
+    ],
+    "lead_skills_confidence": "low"
   },
   "hiring_outlook": {
-    "label": "Hard to fill",
-    "reason": "Provisional demand proxy: 50/50 recent postings and 44/50 distinct employers in this sample. Candidate supply, time-to-hire and market pay premiums are unmeasured; this is not a labour-market census.",
-    "evidence_sufficient": true
+    "label": "Competitive",
+    "reason": "Insufficient evidence for a comparative hiring outlook. Competitive is an unassessed schema placeholder, not a supported conclusion about hiring conditions. The retained analysis sample contains 33 postings across 28 employers, indicating platform-specific demand breadth. Adzuna reported 197, 288 matching advertisements for the recorded queries; these counts include unassessed results and must not be added across overlapping searches. Posting recency is descriptive of the selected date windows, not independent evidence of unusually high demand. No comparative demand benchmark, candidate-supply, or time-to-hire evidence is available.",
+    "evidence_sufficient": false
   },
   "run_notes": {
     "questions_and_answers": [],
-    "postings_retrieved": 50,
-    "postings_analysed": 50,
+    "postings_retrieved": 65,
+    "postings_analysed": 33,
     "failed_batches": [
       "0",
       "1",
@@ -799,23 +3460,29 @@
       "3",
       "4",
       "5",
-      "6",
-      "7",
-      "8",
-      "9"
+      "6"
     ],
     "assumptions": [
+      "Assumption: search country IN inferred from Bangalore. Original submitted country is preserved in raw_request.",
       "Retrieved postings are a bounded sample, not the total number of open jobs.",
-      "Unknown seniority, arrangement and candidate eligibility are retained as unknown, not inferred from user preferences.",
+      "Role relevance and preference compatibility are independent. Unknown seniority, arrangement and candidate eligibility are not confirmed matches; retained analysis includes unknowns but excludes known conflicts.",
       "Salary percentiles describe disclosed range midpoints in one currency and period; predicted and unknown-provenance pay are excluded.",
       "No currency conversion is performed. Candidate supply and time-to-hire are not measured.",
       "Requested reporting currency INR has no comparable disclosed sample; no conversion or relabelling was performed."
     ],
     "search_changes": [
-      "Search: Data Analyst in Bangalore, page 1, last 30 days; returned 50, provider matching count 197 (not additive across searches)"
+      "Search: Data Analyst in Bangalore, page 1, last 30 days; returned 50, provider matching count 197 (not additive across searches)",
+      "Search: expanded age window to 60 days",
+      "Search: Data Analyst in Bangalore, page 1, last 60 days; returned 50, provider matching count 288 (not additive across searches)"
     ],
     "provider_errors": [
       "Error: search stopped after partial results (budget exhaustion)",
+      "Error: search model did not complete a query; used deterministic approved first-page fallback",
+      "Error: semantic relevance evaluation unavailable after budget exhaustion",
+      "Error: search stopped after partial results (budget exhaustion)",
+      "Error: search model did not complete a query; used deterministic approved first-page fallback",
+      "Error: semantic relevance evaluation unavailable after budget exhaustion",
+      "Error: semantic relevance evaluation unavailable after budget exhaustion",
       "Error: analysis batch 0 used deterministic skill extraction after budget exhaustion",
       "Error: analysis batch 1 used deterministic skill extraction after budget exhaustion",
       "Error: analysis batch 2 used deterministic skill extraction after budget exhaustion",
@@ -823,9 +3490,6 @@
       "Error: analysis batch 4 used deterministic skill extraction after budget exhaustion",
       "Error: analysis batch 5 used deterministic skill extraction after budget exhaustion",
       "Error: analysis batch 6 used deterministic skill extraction after budget exhaustion",
-      "Error: analysis batch 7 used deterministic skill extraction after budget exhaustion",
-      "Error: analysis batch 8 used deterministic skill extraction after budget exhaustion",
-      "Error: analysis batch 9 used deterministic skill extraction after budget exhaustion",
       "Error: brief used validated deterministic fallback after budget exhaustion"
     ]
   }
