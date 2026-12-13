@@ -119,7 +119,7 @@ class Recommendations(BaseModel):
 
 
 class BriefInterpretation(BaseModel):
-    summary_fact_ids: list[int] = Field(min_length=1, max_length=3)
+    summary_fact_ids: list[int] = Field(min_length=2, max_length=3)
     suggested_title: str
     lead_skills: list[str] = Field(max_length=5)
     recommendation_fact_ids: list[int] = Field(min_length=1, max_length=3)

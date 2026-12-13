@@ -281,6 +281,8 @@ def apply_interpretation(
     indexes = selection.summary_fact_ids + selection.recommendation_fact_ids
     if any(index < 0 or index >= len(facts) for index in indexes):
         raise ValueError("Interpretation references an unknown fact")
+    if any(index >= len(brief.insights) + 2 for index in selection.summary_fact_ids):
+        raise ValueError("Summary must select two or three measured fact sentences")
     if len(set(selection.summary_fact_ids)) != len(selection.summary_fact_ids):
         raise ValueError("Duplicate summary fact")
     if selection.suggested_title not in allowed_titles:
