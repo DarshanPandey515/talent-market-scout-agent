@@ -161,3 +161,23 @@ def test_role_and_preference_denominators_are_disjoint():
     assert metrics.unknown_preference_count == 1
     assert metrics.preference_conflict_count == 1
     assert metrics.preferences_not_requested_count == 0
+
+
+def test_arrangement_title_evidence_and_canonical_entry_level():
+    plan = {
+        "title_variants": ["AI Engineer"],
+        "seniority": "entry",
+        "work_mode": "remote",
+    }
+    confirmed = evaluate_posting(job("AI Engineer (Remote)", seniority="entry"), plan)
+    assert confirmed["preference_compatibility"]["seniority"]["status"] == "match"
+    assert (
+        confirmed["preference_compatibility"]["work_arrangement"]["status"] == "match"
+    )
+    negative = evaluate_posting(
+        job("AI Engineer", description="No remote position is available."), plan
+    )
+    assert (
+        negative["preference_compatibility"]["work_arrangement"]["status"] == "conflict"
+    )
+    assert not negative["relevant"]

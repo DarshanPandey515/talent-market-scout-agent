@@ -32,9 +32,9 @@ def request_context(request: dict) -> dict:
         data["raw_request"] = {
             key: value for key, value in request.items() if key != "raw_request"
         }
-    for level in ("junior", "senior", "lead", "principal", "staff", "mid"):
-        if not data["seniority"] and level in words(data["role"]).split():
-            data["seniority"] = level
+    level, _ = seniority_level(data["role"])
+    if not data["seniority"] and level:
+        data["seniority"] = level
     if not data["work_mode"] and re.search(r"\bremote\b", data["role"], re.IGNORECASE):
         data["work_mode"] = "remote"
     return data
@@ -57,6 +57,8 @@ SENIORITY_PATTERNS = (
 
 
 def seniority_level(text: str) -> tuple[str | None, str]:
+    if text.strip().lower() in {level for level, _ in SENIORITY_PATTERNS}:
+        return text.strip().lower(), text
     for level, pattern in SENIORITY_PATTERNS:
         match = re.search(pattern, text, re.IGNORECASE)
         if match:
@@ -104,13 +106,15 @@ def compatibility(posting, plan: dict) -> dict:
             for value, pattern in (
                 (
                     "not_remote",
-                    r"\bnot (?:a |fully )?remote(?: role| position| job)?\b",
+                    r"\b(?:not|no) (?:a |fully )?remote(?: role| position| job)?\b",
                 ),
                 ("hybrid", r"\bhybrid\b"),
                 ("onsite", r"\bon[- ]site\b"),
                 (
                     "remote",
-                    r"\b(?:fully remote|100% remote|remote (?:position|role|job))\b",
+                    r"\b(?:fully remote|100% remote|remote (?:position|role|job))\b"
+                    if source_field == "description"
+                    else r"(?:\(\s*remote\s*\)|[-–—|]\s*remote\b|\bremote\s*$|^remote\s+(?!sensing\b|control\b|desktop\b))",
                 ),
             ):
                 match = re.search(pattern, text, re.IGNORECASE)
