@@ -14,7 +14,7 @@ Title aliases resolve deterministic equivalence first; unresolved role matches u
 
 ## Failure modes
 
-Snippets omit requirements, remote advertisement location does not prove candidate eligibility, retrieval is a bounded sample, and salary periods are often missing. No salary band or conversion is fabricated. Model failures use disclosed conservative fallbacks and stage time bounds. Confidence is per insight, so skill failures do not downgrade independent counts. The required hiring outlook uses a documented provisional demand heuristic; candidate supply and time-to-hire remain unmeasured. Empty samples explicitly mark insufficient evidence rather than claiming favourable conditions.
+Snippets omit requirements, remote advertisement location does not prove candidate eligibility, retrieval is a bounded sample, and salary periods are often missing. No salary band or conversion is fabricated. Model failures use disclosed conservative fallbacks and stage time bounds. Confidence is per insight, so skill failures do not downgrade independent counts. The required hiring-outlook label is an explicitly unassessed placeholder: date-filtered recency and employer breadth do not establish comparative hiring difficulty, and candidate supply and time-to-hire remain unmeasured. Empty samples explicitly mark insufficient evidence rather than claiming favourable conditions.
 
 ## Next steps
 

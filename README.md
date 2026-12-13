@@ -59,11 +59,11 @@ uv run ruff check langgraph backend
 cd frontend && npm test && npm run format:check && npm run build
 ```
 
-The automated tests use synthetic postings and do not call Adzuna or a model provider. Two live API runs completed on December 13, 2026 using Neon, Adzuna, and Groq. Their briefs are in `samples/clear/` and `samples/ambiguous/`. The first production deployment should run `manage.py check --deploy` with production settings and verify the hosting proxy's request timeout.
+The automated tests use synthetic postings and do not call Adzuna or a model provider. Three live graph runs completed on December 14, 2026 using Adzuna and the configured model providers with isolated in-memory checkpoints. Their briefs are in `samples/clear/`, `samples/ambiguous/`, and `samples/ai-fresher/`; API persistence and ownership are verified separately. Model degradation and evidence limitations are disclosed in each report. The first production deployment should run `manage.py check --deploy` with production settings and verify the hosting proxy's request timeout.
 
 ## API
 
-- `POST /api/runs/` accepts `role`, `location`, and optional two-letter `country_code`.
+- `POST /api/runs/` accepts `role`, `location`, and optional `country_code` (two letters), `seniority`, `work_mode`, `remote_scope`, and `currency`.
 - `GET /api/runs/{id}/` returns the current status, pending question or plan, and final result when completed.
 - `POST /api/runs/{id}/resume/` accepts clarification fields or `{"action":"approve"}` / `{"action":"edit","plan":{...}}`.
 
