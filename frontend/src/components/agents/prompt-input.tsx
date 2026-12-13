@@ -15,7 +15,7 @@ import {
   useState,
 } from "react";
 import { ClipResizeFrame } from "@/components/agents/clip-resize-frame";
-import { Button } from "@/components/motion/button";
+import { PressButton as Button } from "@/components/ui/press-button";
 import {
   DropdownMenu,
   DropdownMenuContent,
@@ -72,7 +72,7 @@ export interface PromptCommand {
 }
 export interface PromptInputProps extends Omit<
   TextareaHTMLAttributes<HTMLTextAreaElement>,
-  "value" | "defaultValue" | "onChange" | "onSubmit" | "children"
+  "value" | "defaultValue" | "onChange" | "onSubmit" | "children" | "content"
 > {
   value?: string;
   defaultValue?: string;
@@ -91,6 +91,8 @@ export interface PromptInputProps extends Omit<
   minRows?: number;
   maxRows?: number;
   leadingAction?: ReactNode;
+  content?: ReactNode;
+  submitControl?: ReactNode;
   labels?: Partial<PromptInputMessages>;
   className?: string;
 }
@@ -112,6 +114,8 @@ export function PromptInput({
   minRows = 2,
   maxRows = 8,
   leadingAction,
+  content,
+  submitControl,
   labels,
   className,
   disabled,
@@ -351,27 +355,29 @@ export function PromptInput({
           </motion.div>
         ) : null}
       </AnimatePresence>
-      <textarea
-        ref={textareaRef}
-        value={currentValue}
-        disabled={disabled}
-        placeholder={placeholder ?? t("placeholder")}
-        aria-label={ariaLabel ?? t("label")}
-        rows={minRows}
-        {...textareaProps}
-        aria-autocomplete={commands.length ? "list" : undefined}
-        aria-controls={slashOpen ? listId : undefined}
-        aria-activedescendant={
-          activeCommand ? optionId(activeCommand.value) : undefined
-        }
-        onChange={(event) => {
-          setValue(event.target.value);
-          setCaret(event.target.selectionStart);
-        }}
-        onSelect={(event) => setCaret(event.currentTarget.selectionStart)}
-        onKeyDown={handleKeyDown}
-        className="scrollbar-hide block w-full resize-none overflow-y-auto bg-transparent px-2 pt-1.5 text-sm leading-6 text-foreground outline-none placeholder:text-muted-foreground/55"
-      />
+      {content ?? (
+        <textarea
+          ref={textareaRef}
+          value={currentValue}
+          disabled={disabled}
+          placeholder={placeholder ?? t("placeholder")}
+          aria-label={ariaLabel ?? t("label")}
+          rows={minRows}
+          {...textareaProps}
+          aria-autocomplete={commands.length ? "list" : undefined}
+          aria-controls={slashOpen ? listId : undefined}
+          aria-activedescendant={
+            activeCommand ? optionId(activeCommand.value) : undefined
+          }
+          onChange={(event) => {
+            setValue(event.target.value);
+            setCaret(event.target.selectionStart);
+          }}
+          onSelect={(event) => setCaret(event.currentTarget.selectionStart)}
+          onKeyDown={handleKeyDown}
+          className="scrollbar-hide block w-full resize-none overflow-y-auto bg-transparent px-2 pt-1.5 text-sm leading-6 text-foreground outline-none placeholder:text-muted-foreground/55"
+        />
+      )}
 
       <div className="mt-1 flex min-h-8 items-center gap-1">
         {actions.length ? (
@@ -485,92 +491,111 @@ export function PromptInput({
         ) : null}
 
         <span className="relative ml-auto flex">
-          <Tooltip content={loading ? t("stop") : t("send")} side="top">
-            <Button
-              type={loading ? "button" : "submit"}
-              size="icon"
-              disabled={loading ? !onStop : !canSubmit}
-              aria-label={loading ? t("stop") : t("send")}
-              onClick={loading ? onStop : undefined}
-              className={cn(
-                "size-8 rounded-full",
-                !loading &&
-                  !canSubmit &&
-                  "bg-foreground/[0.06] text-muted-foreground disabled:opacity-100",
-              )}
-            >
-              <AnimatePresence initial={false} mode="popLayout">
-                <motion.span
-                  key={loading ? "stop" : "send"}
-                  initial={
-                    reduce
-                      ? { opacity: 1 }
-                      : { opacity: 0, y: 3, scale: 0.8, filter: "blur(2px)" }
-                  }
-                  animate={{ opacity: 1, y: 0, scale: 1, filter: "blur(0px)" }}
-                  exit={
-                    reduce
-                      ? { opacity: 0 }
-                      : { opacity: 0, y: -3, scale: 0.8, filter: "blur(2px)" }
-                  }
-                  transition={reduce ? { duration: 0 } : SPRING_SWAP}
-                  className="grid place-items-center"
-                >
-                  {loading ? (
-                    <Square className="size-3 fill-current" />
-                  ) : (
-                    <ArrowUp className="size-4" />
+          {submitControl ?? (
+            <>
+              <Tooltip content={loading ? t("stop") : t("send")} side="top">
+                <Button
+                  type={loading ? "button" : "submit"}
+                  size="icon"
+                  disabled={loading ? !onStop : !canSubmit}
+                  aria-label={loading ? t("stop") : t("send")}
+                  onClick={loading ? onStop : undefined}
+                  className={cn(
+                    "size-8 rounded-full",
+                    !loading &&
+                      !canSubmit &&
+                      "bg-foreground/[0.06] text-muted-foreground disabled:opacity-100",
                   )}
-                </motion.span>
-              </AnimatePresence>
-            </Button>
-          </Tooltip>
+                >
+                  <AnimatePresence initial={false} mode="popLayout">
+                    <motion.span
+                      key={loading ? "stop" : "send"}
+                      initial={
+                        reduce
+                          ? { opacity: 1 }
+                          : {
+                              opacity: 0,
+                              y: 3,
+                              scale: 0.8,
+                              filter: "blur(2px)",
+                            }
+                      }
+                      animate={{
+                        opacity: 1,
+                        y: 0,
+                        scale: 1,
+                        filter: "blur(0px)",
+                      }}
+                      exit={
+                        reduce
+                          ? { opacity: 0 }
+                          : {
+                              opacity: 0,
+                              y: -3,
+                              scale: 0.8,
+                              filter: "blur(2px)",
+                            }
+                      }
+                      transition={reduce ? { duration: 0 } : SPRING_SWAP}
+                      className="grid place-items-center"
+                    >
+                      {loading ? (
+                        <Square className="size-3 fill-current" />
+                      ) : (
+                        <ArrowUp className="size-4" />
+                      )}
+                    </motion.span>
+                  </AnimatePresence>
+                </Button>
+              </Tooltip>
 
-          <AnimatePresence>
-            {loading ? (
-              <motion.svg
-                key="working"
-                aria-hidden="true"
-                viewBox="0 0 40 40"
-                initial={{ opacity: 0, scale: reduce ? 1 : 0.9 }}
-                animate={{ opacity: 1, scale: 1, rotate: reduce ? 0 : 360 }}
-                exit={{
-                  opacity: 0,
-                  transition: { duration: 0.15, ease: EASE_OUT },
-                }}
-                transition={{
-                  opacity: { duration: 0.2, ease: EASE_OUT },
-                  scale: { duration: 0.2, ease: EASE_OUT },
-                  rotate: {
-                    duration: 1,
-                    ease: "linear",
-                    repeat: Number.POSITIVE_INFINITY,
-                  },
-                }}
-                className="pointer-events-none absolute -inset-1 size-10 text-primary"
-              >
-                <circle
-                  cx="20"
-                  cy="20"
-                  r="19"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeOpacity={0.15}
-                  strokeWidth="1.5"
-                />
-                <circle
-                  cx="20"
-                  cy="20"
-                  r="19"
-                  fill="none"
-                  stroke="currentColor"
-                  strokeWidth="1.5"
-                  strokeLinecap="round"
-                  strokeDasharray="30 90"
-                />
-              </motion.svg>
-            ) : null}
-          </AnimatePresence>
+              <AnimatePresence>
+                {loading ? (
+                  <motion.svg
+                    key="working"
+                    aria-hidden="true"
+                    viewBox="0 0 40 40"
+                    initial={{ opacity: 0, scale: reduce ? 1 : 0.9 }}
+                    animate={{ opacity: 1, scale: 1, rotate: reduce ? 0 : 360 }}
+                    exit={{
+                      opacity: 0,
+                      transition: { duration: 0.15, ease: EASE_OUT },
+                    }}
+                    transition={{
+                      opacity: { duration: 0.2, ease: EASE_OUT },
+                      scale: { duration: 0.2, ease: EASE_OUT },
+                      rotate: {
+                        duration: 1,
+                        ease: "linear",
+                        repeat: Number.POSITIVE_INFINITY,
+                      },
+                    }}
+                    className="pointer-events-none absolute -inset-1 size-10 text-primary"
+                  >
+                    <circle
+                      cx="20"
+                      cy="20"
+                      r="19"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeOpacity={0.15}
+                      strokeWidth="1.5"
+                    />
+                    <circle
+                      cx="20"
+                      cy="20"
+                      r="19"
+                      fill="none"
+                      stroke="currentColor"
+                      strokeWidth="1.5"
+                      strokeLinecap="round"
+                      strokeDasharray="30 90"
+                    />
+                  </motion.svg>
+                ) : null}
+              </AnimatePresence>
+            </>
+          )}
         </span>
       </div>
     </form>
