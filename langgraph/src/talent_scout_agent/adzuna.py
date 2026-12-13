@@ -1,5 +1,6 @@
 import hashlib
 import json
+import math
 import os
 import time
 from collections.abc import Callable
@@ -36,6 +37,16 @@ def parse_prediction_flag(value) -> bool | None:
     return None
 
 
+def salary_amount(value) -> float | None:
+    if isinstance(value, bool):
+        return None
+    try:
+        amount = float(value)
+        return amount if math.isfinite(amount) and amount >= 0 else None
+    except (TypeError, ValueError):
+        return None
+
+
 def normalize_posting(raw: dict, country_code: str) -> JobPosting:
     currencies = {
         "in": "INR",
@@ -50,7 +61,7 @@ def normalize_posting(raw: dict, country_code: str) -> JobPosting:
     created = raw.get("created")
     try:
         created_at = datetime.fromisoformat(created) if created else None
-    except ValueError:
+    except (ValueError, TypeError):
         created_at = None
     return JobPosting(
         id=str(raw["id"]),
@@ -59,8 +70,8 @@ def normalize_posting(raw: dict, country_code: str) -> JobPosting:
         location=(raw.get("location") or {}).get("display_name") or "Unknown",
         description=raw.get("description") or "",
         created=created_at,
-        salary_min=raw.get("salary_min"),
-        salary_max=raw.get("salary_max"),
+        salary_min=salary_amount(raw.get("salary_min")),
+        salary_max=salary_amount(raw.get("salary_max")),
         salary_is_predicted=parse_prediction_flag(raw.get("salary_is_predicted")),
         salary_currency=(
             str(raw.get("salary_currency")).upper()

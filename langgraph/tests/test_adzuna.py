@@ -143,3 +143,22 @@ def test_old_normalized_cache_cannot_reintroduce_salary_bug(monkeypatch):
     assert result["postings"][0]["salary_is_predicted"] is False
     assert result["postings"][0]["salary_currency"] == "USD"
     assert client.request_count == 1
+
+
+def test_malformed_salary_does_not_destroy_valid_posting_evidence():
+    from talent_scout_agent.adzuna import normalize_posting
+
+    for value in [-1, "unknown", "NaN", float("inf"), True]:
+        posting = normalize_posting(
+            {
+                "id": "1",
+                "salary_min": value,
+                "salary_max": "200",
+                "salary_is_predicted": "0",
+            },
+            "in",
+        )
+        assert posting.id == "1"
+        assert posting.salary_min is None
+        assert posting.salary_max == 200
+        assert posting.salary_is_predicted is False
