@@ -7,7 +7,8 @@
     "dev": "vite --host 0.0.0.0",
     "build": "tsc -b && vite build",
     "format": "prettier --write src package.json index.html",
-    "format:check": "prettier --check src package.json index.html"
+    "format:check": "prettier --check src package.json index.html",
+    "test": "node src/lib/sse.test.mjs"
   },
   "dependencies": {
     "@floating-ui/dom": "^1.8.0",
