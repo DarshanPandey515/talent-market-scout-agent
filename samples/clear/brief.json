@@ -1,13 +1,688 @@
 {
-  "summary": "The search found 50 relevant jobs among 50 retrieved postings. 48 relevant jobs were posted in the past 30 days by 44 distinct employers. Comparable salary data was unavailable for this sample.",
+  "summary": "For Data Analyst in Bangalore: The retrieved sample contains 50 relevant jobs among 50 unique postings. Of these, 50 were posted within 30 days; 44 employers appear across the full sample. No comparable disclosed salary band is available.",
+  "request_context": {
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "country_code": "",
+    "seniority": "",
+    "work_mode": "",
+    "currency": "INR",
+    "remote_scope": "",
+    "raw_request": {
+      "role": "Data Analyst",
+      "location": "Bangalore",
+      "currency": "INR"
+    }
+  },
+  "search_context": {
+    "title_variants": [
+      "Data Analyst"
+    ],
+    "location": "Bangalore",
+    "country_code": "in",
+    "max_days_old": 30,
+    "results_per_page": 50,
+    "rationale": "Search equivalent approved titles; retain unknown posting preferences as unknown",
+    "target_postings": 30,
+    "seniority": "",
+    "work_mode": "",
+    "currency": "INR",
+    "remote_scope": "",
+    "inclusions": [],
+    "exclusions": [],
+    "search_history": [
+      {
+        "title": "Data Analyst",
+        "location": "Bangalore",
+        "country_code": "in",
+        "page": 1,
+        "max_days_old": 30,
+        "provider_matching_count": 197,
+        "returned_count": 50
+      }
+    ],
+    "broaden_attempt_count": 0,
+    "adzuna_request_count": 1,
+    "relevance_decisions": [
+      {
+        "posting_id": "5983734064",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5969568911",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5989783492",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5987239980",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5972370915",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5982300432",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5964774530",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "6000805227",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "6002220974",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "6001461608",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "6002218969",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5972408749",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5979238099",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5995666089",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "6000804540",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5996767200",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5987233012",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5988869393",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5996252513",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5997996462",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5991319463",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5986177203",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5970531286",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5994548741",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5973111570",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5990723811",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5987462482",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5964494066",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5983333533",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "6000814523",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "6000805333",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5975254354",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5964782207",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5988869388",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5993508417",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "6001429083",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5967974292",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5996926719",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5993596793",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5972595057",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5970562569",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5987835937",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5986479610",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5989786317",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5993356835",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5996255177",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5988271203",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5984919007",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5985833675",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      },
+      {
+        "posting_id": "5965395340",
+        "relevant": true,
+        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+      }
+    ]
+  },
+  "metrics": {
+    "retrieved_count": 50,
+    "relevant_count": 50,
+    "recent_7_count": 18,
+    "recent_14_count": 35,
+    "recent_30_count": 50,
+    "distinct_employer_count": 44,
+    "top_employers": [
+      [
+        "Eurofins GSC IT DC",
+        3
+      ],
+      [
+        "Cisco",
+        2
+      ],
+      [
+        "Euromonitor",
+        2
+      ],
+      [
+        "Smiths Detection",
+        2
+      ],
+      [
+        "Target",
+        2
+      ],
+      [
+        "3M",
+        1
+      ],
+      [
+        "7-Eleven Global Solution Center – India",
+        1
+      ],
+      [
+        "Acme Services Private Limited",
+        1
+      ],
+      [
+        "Aditi Tech Consulting Private Limited",
+        1
+      ],
+      [
+        "Cushman & Wakefield",
+        1
+      ]
+    ],
+    "top_skills": [
+      [
+        "sql",
+        4
+      ],
+      [
+        "power bi",
+        2
+      ],
+      [
+        "python",
+        2
+      ]
+    ],
+    "salary_sample_size": 0,
+    "salary_disclosed_count": 5,
+    "salary_unknown_count": 0,
+    "pay_disclosure_share": 0.1,
+    "analysed_count": 50,
+    "salary_ambiguous_count": 5,
+    "salary_predicted_count": 0,
+    "salary_median": null,
+    "salary_p25": null,
+    "salary_p75": null,
+    "salary_currency": null,
+    "salary_period": null
+  },
+  "sources": [
+    {
+      "id": "5983734064",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/5983734064?utm_medium=api&utm_source=edbaa342",
+      "company": "Smiths Detection"
+    },
+    {
+      "id": "5969568911",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/5969568911?utm_medium=api&utm_source=edbaa342",
+      "company": "Eurofins GSC IT DC"
+    },
+    {
+      "id": "5989783492",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/5989783492?utm_medium=api&utm_source=edbaa342",
+      "company": "India’s first online school"
+    },
+    {
+      "id": "5987239980",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/5987239980?utm_medium=api&utm_source=edbaa342",
+      "company": "ascendion"
+    },
+    {
+      "id": "5972370915",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/5972370915?utm_medium=api&utm_source=edbaa342",
+      "company": "Gururo"
+    },
+    {
+      "id": "5982300432",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/5982300432?utm_medium=api&utm_source=edbaa342",
+      "company": "IBM"
+    },
+    {
+      "id": "5964774530",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/5964774530?utm_medium=api&utm_source=edbaa342",
+      "company": "Fam"
+    },
+    {
+      "id": "6000805227",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/6000805227?utm_medium=api&utm_source=edbaa342",
+      "company": "Kyndryl"
+    },
+    {
+      "id": "6002220974",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/6002220974?utm_medium=api&utm_source=edbaa342",
+      "company": "Target"
+    },
+    {
+      "id": "6001461608",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/6001461608?utm_medium=api&utm_source=edbaa342",
+      "company": "Cisco"
+    },
+    {
+      "id": "6002218969",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/6002218969?utm_medium=api&utm_source=edbaa342",
+      "company": "Cisco"
+    },
+    {
+      "id": "5972408749",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/5972408749?utm_medium=api&utm_source=edbaa342",
+      "company": "Aditi Tech Consulting Private Limited"
+    },
+    {
+      "id": "5979238099",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/5979238099?utm_medium=api&utm_source=edbaa342",
+      "company": "Zimmer Biomet"
+    },
+    {
+      "id": "5995666089",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/5995666089?utm_medium=api&utm_source=edbaa342",
+      "company": "Danaher Corporation"
+    },
+    {
+      "id": "6000804540",
+      "title": "Data Analyst",
+      "url": "https://www.adzuna.in/details/6000804540?utm_medium=api&utm_source=edbaa342",
+      "company": "Insight Global"
+    },
+    {
+      "id": "5996767200",
+      "title": "Senior Data Analyst",
+      "url": "https://www.adzuna.in/details/5996767200?utm_medium=api&utm_source=edbaa342",
+      "company": "Smiths Detection"
+    },
+    {
+      "id": "5987233012",
+      "title": "Sr. Data Analyst",
+      "url": "https://www.adzuna.in/details/5987233012?utm_medium=api&utm_source=edbaa342",
+      "company": "Time Hack Consulting"
+    },
+    {
+      "id": "5988869393",
+      "title": "Senior Data Analyst",
+      "url": "https://www.adzuna.in/details/5988869393?utm_medium=api&utm_source=edbaa342",
+      "company": "Eurofins GSC IT DC"
+    },
+    {
+      "id": "5996252513",
+      "title": "Data Analyst II",
+      "url": "https://www.adzuna.in/details/5996252513?utm_medium=api&utm_source=edbaa342",
+      "company": "MiQ"
+    },
+    {
+      "id": "5997996462",
+      "title": "Senior Data Analyst",
+      "url": "https://www.adzuna.in/details/5997996462?utm_medium=api&utm_source=edbaa342",
+      "company": "Scripbox"
+    },
+    {
+      "id": "5991319463",
+      "title": "Data Analyst- Finance",
+      "url": "https://www.adzuna.in/details/5991319463?utm_medium=api&utm_source=edbaa342",
+      "company": "Paytm"
+    },
+    {
+      "id": "5986177203",
+      "title": "(Senior) Data Analyst",
+      "url": "https://www.adzuna.in/details/5986177203?utm_medium=api&utm_source=edbaa342",
+      "company": "Euromonitor"
+    },
+    {
+      "id": "5970531286",
+      "title": "Senior Data Analyst",
+      "url": "https://www.adzuna.in/details/5970531286?utm_medium=api&utm_source=edbaa342",
+      "company": "Noora Health"
+    },
+    {
+      "id": "5994548741",
+      "title": "Senior Data Analyst",
+      "url": "https://www.adzuna.in/details/5994548741?utm_medium=api&utm_source=edbaa342",
+      "company": "7-Eleven Global Solution Center – India"
+    },
+    {
+      "id": "5973111570",
+      "title": "AI Data Analyst",
+      "url": "https://www.adzuna.in/details/5973111570?utm_medium=api&utm_source=edbaa342",
+      "company": "Rockwell Automation"
+    },
+    {
+      "id": "5990723811",
+      "title": "Senior Data Analyst",
+      "url": "https://www.adzuna.in/details/5990723811?utm_medium=api&utm_source=edbaa342",
+      "company": "Epsilon"
+    },
+    {
+      "id": "5987462482",
+      "title": "Senior Data Analyst",
+      "url": "https://www.adzuna.in/details/5987462482?utm_medium=api&utm_source=edbaa342",
+      "company": "Target"
+    },
+    {
+      "id": "5964494066",
+      "title": "Clinical Data Analyst",
+      "url": "https://www.adzuna.in/details/5964494066?utm_medium=api&utm_source=edbaa342",
+      "company": "HyrHub"
+    },
+    {
+      "id": "5983333533",
+      "title": "DATA ANALYST L3",
+      "url": "https://www.adzuna.in/details/5983333533?utm_medium=api&utm_source=edbaa342",
+      "company": "Wipro"
+    },
+    {
+      "id": "6000814523",
+      "title": "Sr. Data Analyst",
+      "url": "https://www.adzuna.in/details/6000814523?utm_medium=api&utm_source=edbaa342",
+      "company": "Stanley Black and Decker"
+    },
+    {
+      "id": "6000805333",
+      "title": "Clinical Data Analyst II",
+      "url": "https://www.adzuna.in/details/6000805333?utm_medium=api&utm_source=edbaa342",
+      "company": "Labcorp"
+    },
+    {
+      "id": "5975254354",
+      "title": "Blockchain Reference Data Analyst",
+      "url": "https://www.adzuna.in/details/5975254354?utm_medium=api&utm_source=edbaa342",
+      "company": "Lukka"
+    },
+    {
+      "id": "5964782207",
+      "title": "Finance and Strategy Data Analyst",
+      "url": "https://www.adzuna.in/details/5964782207?utm_medium=api&utm_source=edbaa342",
+      "company": "Stripe"
+    },
+    {
+      "id": "5988869388",
+      "title": "BI/Data Analyst - Power Platform",
+      "url": "https://www.adzuna.in/details/5988869388?utm_medium=api&utm_source=edbaa342",
+      "company": "Eurofins GSC IT DC"
+    },
+    {
+      "id": "5993508417",
+      "title": "Data Analyst-IDI-CSR COE",
+      "url": "https://www.adzuna.in/details/5993508417?utm_medium=api&utm_source=edbaa342",
+      "company": "Sattva Consulting"
+    },
+    {
+      "id": "6001429083",
+      "title": "Senior Analyst/Associate - Data Analyst",
+      "url": "https://www.adzuna.in/details/6001429083?utm_medium=api&utm_source=edbaa342",
+      "company": "Future Standard"
+    },
+    {
+      "id": "5967974292",
+      "title": "Business Analyst Data Analyst JobID JC0015828",
+      "url": "https://www.adzuna.in/details/5967974292?utm_medium=api&utm_source=edbaa342",
+      "company": "WLEN WorldJobs LLP"
+    },
+    {
+      "id": "5996926719",
+      "title": "Lead, Digital Governance and IT Data Analyst",
+      "url": "https://www.adzuna.in/details/5996926719?utm_medium=api&utm_source=edbaa342",
+      "company": "Schneider Electric"
+    },
+    {
+      "id": "5993596793",
+      "title": "Data Operation Analyst",
+      "url": "https://www.adzuna.in/details/5993596793?utm_medium=api&utm_source=edbaa342",
+      "company": "Acme Services Private Limited"
+    },
+    {
+      "id": "5972595057",
+      "title": "Data Analyst and Auditor Support - Environment Health and Safety",
+      "url": "https://www.adzuna.in/details/5972595057?utm_medium=api&utm_source=edbaa342",
+      "company": "3M"
+    },
+    {
+      "id": "5970562569",
+      "title": "Data Science Analyst",
+      "url": "https://www.adzuna.in/details/5970562569?utm_medium=api&utm_source=edbaa342",
+      "company": "eBay"
+    },
+    {
+      "id": "5987835937",
+      "title": "Data Management Analyst",
+      "url": "https://www.adzuna.in/details/5987835937?utm_medium=api&utm_source=edbaa342",
+      "company": "Weekday AI"
+    },
+    {
+      "id": "5986479610",
+      "title": "Data Visualization - Analyst",
+      "url": "https://www.adzuna.in/details/5986479610?utm_medium=api&utm_source=edbaa342",
+      "company": "JPMorganChase"
+    },
+    {
+      "id": "5989786317",
+      "title": "Data Management Analyst",
+      "url": "https://www.adzuna.in/details/5989786317?utm_medium=api&utm_source=edbaa342",
+      "company": "Weekday"
+    },
+    {
+      "id": "5993356835",
+      "title": "Senior Data Analyst, Ingredients (6 Months Fixed Contract)",
+      "url": "https://www.adzuna.in/details/5993356835?utm_medium=api&utm_source=edbaa342",
+      "company": "Euromonitor"
+    },
+    {
+      "id": "5996255177",
+      "title": "Salesforce Data & Reporting Analyst",
+      "url": "https://www.adzuna.in/details/5996255177?utm_medium=api&utm_source=edbaa342",
+      "company": "Cushman & Wakefield"
+    },
+    {
+      "id": "5988271203",
+      "title": "Senior Data Governance Analyst",
+      "url": "https://www.adzuna.in/details/5988271203?utm_medium=api&utm_source=edbaa342",
+      "company": "Finastra Technology"
+    },
+    {
+      "id": "5984919007",
+      "title": "Product Development Data Analyst and Client Reporting Specialist, Assistant Vice President",
+      "url": "https://www.adzuna.in/details/5984919007?utm_medium=api&utm_source=edbaa342",
+      "company": "State Street"
+    },
+    {
+      "id": "5985833675",
+      "title": "Data Science Analyst - Cigna Healthcare",
+      "url": "https://www.adzuna.in/details/5985833675?utm_medium=api&utm_source=edbaa342",
+      "company": "The Cigna Group"
+    },
+    {
+      "id": "5965395340",
+      "title": "Sr. Data Research Analyst II",
+      "url": "https://www.adzuna.in/details/5965395340?utm_medium=api&utm_source=edbaa342",
+      "company": "RELX INC"
+    }
+  ],
+  "recommendation_reason": "Use the approved role Data Analyst; prioritize only the skills evidenced below for Bangalore. Obtain comparable employer-disclosed pay before recommending compensation.",
   "insights": [
     {
-      "statement": "50 relevant jobs were found; 48 were posted within 30 days.",
-      "confidence": "low",
+      "statement": "The retrieved sample contains 50 relevant postings; 50 were posted within 30 days.",
+      "confidence": "high",
       "evidence_count": 50,
       "evidence_posting_ids": [
-        "5969568911",
         "5983734064",
+        "5969568911",
         "5989783492",
         "5987239980",
         "5972370915",
@@ -56,18 +731,40 @@
         "5984919007",
         "5985833675",
         "5965395340"
-      ]
+      ],
+      "confidence_reason": "Verified unique posting IDs and available dates; confidence applies to this sample, not market coverage."
     },
     {
-      "statement": "sql appears in 4 analysed posting snippets.",
+      "statement": "sql is evidenced in 4 of 50 analysed relevant posting snippets.",
       "confidence": "low",
       "evidence_count": 4,
       "evidence_posting_ids": [
         "5983734064",
-        "6000805227",
+        "5993596793",
         "5996767200",
-        "5993596793"
-      ]
+        "6000805227"
+      ],
+      "confidence_reason": "Exact supporting text; 50/50 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims."
+    },
+    {
+      "statement": "power bi is evidenced in 2 of 50 analysed relevant posting snippets.",
+      "confidence": "low",
+      "evidence_count": 2,
+      "evidence_posting_ids": [
+        "5983734064",
+        "5996767200"
+      ],
+      "confidence_reason": "Exact supporting text; 50/50 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims."
+    },
+    {
+      "statement": "python is evidenced in 2 of 50 analysed relevant posting snippets.",
+      "confidence": "low",
+      "evidence_count": 2,
+      "evidence_posting_ids": [
+        "5993596793",
+        "6000805227"
+      ],
+      "confidence_reason": "Exact supporting text; 50/50 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims."
     }
   ],
   "recommendations": {
@@ -88,21 +785,48 @@
   },
   "hiring_outlook": {
     "label": "Hard to fill",
-    "reason": "Demand-side indicator from 50 relevant postings across 44 employers; candidate supply is not measured."
+    "reason": "Provisional demand proxy: 50/50 recent postings and 44/50 distinct employers in this sample. Candidate supply, time-to-hire and market pay premiums are unmeasured; this is not a labour-market census.",
+    "evidence_sufficient": true
   },
   "run_notes": {
     "questions_and_answers": [],
     "postings_retrieved": 50,
     "postings_analysed": 50,
     "failed_batches": [
+      "0",
+      "1",
       "2",
-      "4"
+      "3",
+      "4",
+      "5",
+      "6",
+      "7",
+      "8",
+      "9"
     ],
-    "assumptions": [],
-    "search_changes": [],
+    "assumptions": [
+      "Retrieved postings are a bounded sample, not the total number of open jobs.",
+      "Unknown seniority, arrangement and candidate eligibility are retained as unknown, not inferred from user preferences.",
+      "Salary percentiles describe disclosed range midpoints in one currency and period; predicted and unknown-provenance pay are excluded.",
+      "No currency conversion is performed. Candidate supply and time-to-hire are not measured.",
+      "Requested reporting currency INR has no comparable disclosed sample; no conversion or relabelling was performed."
+    ],
+    "search_changes": [
+      "Search: Data Analyst in Bangalore, page 1, last 30 days; returned 50, provider matching count 197 (not additive across searches)"
+    ],
     "provider_errors": [
-      "Error: analysis batch 2 used deterministic skill extraction after RuntimeError",
-      "Error: analysis batch 4 used deterministic skill extraction after RuntimeError"
+      "Error: search stopped after partial results (budget exhaustion)",
+      "Error: analysis batch 0 used deterministic skill extraction after budget exhaustion",
+      "Error: analysis batch 1 used deterministic skill extraction after budget exhaustion",
+      "Error: analysis batch 2 used deterministic skill extraction after budget exhaustion",
+      "Error: analysis batch 3 used deterministic skill extraction after budget exhaustion",
+      "Error: analysis batch 4 used deterministic skill extraction after budget exhaustion",
+      "Error: analysis batch 5 used deterministic skill extraction after budget exhaustion",
+      "Error: analysis batch 6 used deterministic skill extraction after budget exhaustion",
+      "Error: analysis batch 7 used deterministic skill extraction after budget exhaustion",
+      "Error: analysis batch 8 used deterministic skill extraction after budget exhaustion",
+      "Error: analysis batch 9 used deterministic skill extraction after budget exhaustion",
+      "Error: brief used validated deterministic fallback after budget exhaustion"
     ]
   }
 }
