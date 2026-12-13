@@ -1,0 +1,108 @@
+{
+  "summary": "The search found 50 relevant jobs among 50 retrieved postings. 48 relevant jobs were posted in the past 30 days by 44 distinct employers. Comparable salary data was unavailable for this sample.",
+  "insights": [
+    {
+      "statement": "50 relevant jobs were found; 48 were posted within 30 days.",
+      "confidence": "low",
+      "evidence_count": 50,
+      "evidence_posting_ids": [
+        "5969568911",
+        "5983734064",
+        "5989783492",
+        "5987239980",
+        "5972370915",
+        "5982300432",
+        "5964774530",
+        "6000805227",
+        "6002220974",
+        "6001461608",
+        "6002218969",
+        "5972408749",
+        "5979238099",
+        "5995666089",
+        "6000804540",
+        "5996767200",
+        "5987233012",
+        "5988869393",
+        "5996252513",
+        "5997996462",
+        "5991319463",
+        "5986177203",
+        "5970531286",
+        "5994548741",
+        "5973111570",
+        "5990723811",
+        "5987462482",
+        "5964494066",
+        "5983333533",
+        "6000814523",
+        "6000805333",
+        "5975254354",
+        "5964782207",
+        "5988869388",
+        "5993508417",
+        "6001429083",
+        "5967974292",
+        "5996926719",
+        "5993596793",
+        "5972595057",
+        "5970562569",
+        "5987835937",
+        "5986479610",
+        "5989786317",
+        "5993356835",
+        "5996255177",
+        "5988271203",
+        "5984919007",
+        "5985833675",
+        "5965395340"
+      ]
+    },
+    {
+      "statement": "sql appears in 4 analysed posting snippets.",
+      "confidence": "low",
+      "evidence_count": 4,
+      "evidence_posting_ids": [
+        "5983734064",
+        "6000805227",
+        "5996767200",
+        "5993596793"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Data Analyst",
+    "salary_band": {
+      "low": null,
+      "high": null,
+      "median": null,
+      "currency": null,
+      "period": null,
+      "sample_size": 0
+    },
+    "lead_skills": [
+      "sql",
+      "power bi",
+      "python"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Hard to fill",
+    "reason": "Demand-side indicator from 50 relevant postings across 44 employers; candidate supply is not measured."
+  },
+  "run_notes": {
+    "questions_and_answers": [],
+    "postings_retrieved": 50,
+    "postings_analysed": 50,
+    "failed_batches": [
+      "2",
+      "4"
+    ],
+    "assumptions": [],
+    "search_changes": [],
+    "provider_errors": [
+      "Error: analysis batch 2 used deterministic skill extraction after RuntimeError",
+      "Error: analysis batch 4 used deterministic skill extraction after RuntimeError"
+    ]
+  }
+}
