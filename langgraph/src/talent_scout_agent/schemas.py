@@ -26,6 +26,7 @@ class SearchPlan(BaseModel):
     country_code: str = Field(pattern=r"^[a-z]{2}$")
     max_days_old: int = Field(default=30, ge=1, le=90)
     results_per_page: int = Field(default=50, ge=1, le=50)
+    country_source: str = ""
     rationale: str = ""
     target_postings: int = Field(default=50, ge=1, le=500)
     seniority: str = Field(default="", max_length=60)

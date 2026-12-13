@@ -262,7 +262,15 @@ def build_graph(
         )
         if not request.role.strip() or not request.location.strip() or not country:
             raise ValueError("Role, location and country are required to search")
+        country_source = (
+            "provided"
+            if request.country_code
+            else "location_inference"
+            if country_for_location(request.location)
+            else "saved_preference"
+        )
         plan = SearchPlan(
+            country_source=country_source,
             title_variants=state.get("interpretation", {}).get(
                 "title_variants", title_variants(request.role)
             ),
@@ -277,7 +285,19 @@ def build_graph(
             currency=request.currency,
             remote_scope=request.remote_scope,
         )
-        return {"search_plan": plan.model_dump()}
+        return {
+            "search_plan": plan.model_dump(),
+            "hiring_request": {**request.model_dump(), "country_code": country},
+            "run_notes": [
+                f"Assumption: search country {country.upper()} inferred from {request.location}. Original submitted country is preserved in raw_request."
+            ]
+            if country_source == "location_inference"
+            else [
+                f"Assumption: search country {country.upper()} uses saved preference."
+            ]
+            if country_source == "saved_preference"
+            else [],
+        }
 
     def approve_plan(state: ScoutState) -> dict:
         response = interrupt(

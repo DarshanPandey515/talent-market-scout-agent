@@ -207,3 +207,15 @@ def test_clarified_role_is_not_added_to_original_exclusions():
         request,
     )
     assert result["exclusions"] == ["ML Engineer"]
+
+
+def test_inferred_country_is_explained_without_rewriting_original_request():
+    graph = build_graph(InMemorySaver(), search_executor=lambda plan, budget: ([], 1))
+    cfg = {"configurable": {"thread_id": str(uuid4())}}
+    raw = {"role": "Data Analyst", "location": "Bangalore"}
+    pending = graph.invoke({"hiring_request": raw, "postings": []}, cfg)
+    assert pending["hiring_request"]["country_code"] == "in"
+    assert pending["hiring_request"]["raw_request"] == raw
+    assert pending["search_plan"]["country_source"] == "location_inference"
+    result = graph.invoke(Command(resume={"action": "approve"}), cfg)
+    assert "inferred from Bangalore" in result["brief_markdown"]
