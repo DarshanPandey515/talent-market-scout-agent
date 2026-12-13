@@ -62,7 +62,11 @@ def normalize_posting(raw: dict, country_code: str) -> JobPosting:
         salary_min=raw.get("salary_min"),
         salary_max=raw.get("salary_max"),
         salary_is_predicted=parse_prediction_flag(raw.get("salary_is_predicted")),
-        salary_currency=currencies.get(country_code),
+        salary_currency=(
+            str(raw.get("salary_currency")).upper()
+            if raw.get("salary_currency")
+            else currencies.get(country_code)
+        ),
         salary_period=raw.get("salary_period")
         if raw.get("salary_period") in {"hour", "day", "month", "year"}
         else None,
@@ -94,7 +98,9 @@ class AdzunaClient:
     def search(self, search: SearchInput) -> dict:
         parameters = search.model_dump()
         cache_key = hashlib.sha256(
-            json.dumps(parameters, sort_keys=True).encode()
+            json.dumps(
+                {"normalization_version": 2, "search": parameters}, sort_keys=True
+            ).encode()
         ).hexdigest()
         cached = self.cache_get(cache_key)
         if cached is not None:

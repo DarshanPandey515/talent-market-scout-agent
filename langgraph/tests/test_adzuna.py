@@ -106,3 +106,40 @@ def test_failed_search_model_uses_only_approved_fallback(monkeypatch):
                 "results_per_page": 50,
             }
         )
+
+
+def test_old_normalized_cache_cannot_reintroduce_salary_bug(monkeypatch):
+    import hashlib
+    import json
+
+    monkeypatch.setenv("ADZUNA_APP_ID", "test-id")
+    monkeypatch.setenv("ADZUNA_APP_KEY", "test-key")
+    old_key = hashlib.sha256(
+        json.dumps(SEARCH.model_dump(), sort_keys=True).encode()
+    ).hexdigest()
+    cache = {
+        old_key: {"count": 1, "postings": [{"id": "old", "salary_is_predicted": True}]}
+    }
+    client = AdzunaClient(
+        cache.get,
+        cache.__setitem__,
+        transport=httpx.MockTransport(
+            lambda request: httpx.Response(
+                200,
+                json={
+                    "count": 1,
+                    "results": [
+                        {
+                            "id": "new",
+                            "salary_is_predicted": "0",
+                            "salary_currency": "usd",
+                        }
+                    ],
+                },
+            )
+        ),
+    )
+    result = client.search(SEARCH)
+    assert result["postings"][0]["salary_is_predicted"] is False
+    assert result["postings"][0]["salary_currency"] == "USD"
+    assert client.request_count == 1
