@@ -1,0 +1,106 @@
+{
+  "summary": "The search found 47 relevant jobs among 50 retrieved postings. 47 relevant jobs were posted in the past 30 days by 19 distinct employers. Comparable salary data was unavailable for this sample.",
+  "insights": [
+    {
+      "statement": "47 relevant jobs were found; 47 were posted within 30 days.",
+      "confidence": "low",
+      "evidence_count": 47,
+      "evidence_posting_ids": [
+        "5996272986",
+        "5996272974",
+        "5996272924",
+        "5996272946",
+        "5975947797",
+        "5978285826",
+        "5978094675",
+        "5981751202",
+        "5989969751",
+        "5989970167",
+        "5998828794",
+        "5994772344",
+        "5994772531",
+        "5994771972",
+        "5996233668",
+        "5996233695",
+        "5996234394",
+        "5994422570",
+        "5996234281",
+        "5998542776",
+        "5998828680",
+        "5977578645",
+        "6002099189",
+        "5992672821",
+        "5989969575",
+        "6000488072",
+        "5965013914",
+        "5972180668",
+        "5991432659",
+        "5998727785",
+        "5996789173",
+        "5989976910",
+        "5994772126",
+        "5994772110",
+        "5994772122",
+        "5988225894",
+        "5982115249",
+        "5977579997",
+        "5978619355",
+        "6002259707",
+        "5973258212",
+        "5989975507",
+        "5989973410",
+        "5989975869",
+        "5977571764",
+        "5998415936",
+        "5998545403"
+      ]
+    },
+    {
+      "statement": "python appears in 2 analysed posting snippets.",
+      "confidence": "low",
+      "evidence_count": 2,
+      "evidence_posting_ids": [
+        "5989975507",
+        "5989975869"
+      ]
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "Software Engineer",
+    "salary_band": {
+      "low": null,
+      "high": null,
+      "median": null,
+      "currency": null,
+      "period": null,
+      "sample_size": 0
+    },
+    "lead_skills": [
+      "python",
+      "react",
+      "aws",
+      "typescript"
+    ]
+  },
+  "hiring_outlook": {
+    "label": "Hard to fill",
+    "reason": "Demand-side indicator from 47 relevant postings across 19 employers; candidate supply is not measured."
+  },
+  "run_notes": {
+    "questions_and_answers": [
+      "Answer: role=Software Engineer"
+    ],
+    "postings_retrieved": 50,
+    "postings_analysed": 47,
+    "failed_batches": [
+      "1",
+      "3"
+    ],
+    "assumptions": [],
+    "search_changes": [],
+    "provider_errors": [
+      "Error: analysis batch 1 used deterministic skill extraction after RuntimeError",
+      "Error: analysis batch 3 used deterministic skill extraction after RuntimeError"
+    ]
+  }
+}

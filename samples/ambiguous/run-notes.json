@@ -1,0 +1,5 @@
+[
+  "Answer: role=Software Engineer",
+  "Error: analysis batch 1 used deterministic skill extraction after RuntimeError",
+  "Error: analysis batch 3 used deterministic skill extraction after RuntimeError"
+]
