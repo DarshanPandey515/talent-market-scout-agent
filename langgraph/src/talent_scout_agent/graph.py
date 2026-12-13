@@ -465,7 +465,7 @@ def build_graph(
                 "description": posting.get("description", ""),
             }
             length = len(shortened["id"]) + len(shortened["description"])
-            if current and (len(current) >= 10 or characters + length > 8000):
+            if current and (len(current) >= 5 or characters + length > 8000):
                 batches.append(current)
                 current = []
                 characters = 0
@@ -501,7 +501,7 @@ def build_graph(
                         ]
                     )
                 )
-                result = run_structured(prompt, BatchAnalysis, max_seconds=20)
+                result = run_structured(prompt, BatchAnalysis, max_seconds=12)
             result = BatchAnalysis.model_validate(result)
             expected = {posting.id for posting in postings}
             actual = [extraction.posting_id for extraction in result.extractions]

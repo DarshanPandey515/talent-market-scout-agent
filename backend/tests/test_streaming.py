@@ -246,6 +246,6 @@ def test_stream_tracks_parallel_analysis_tasks(client, monkeypatch):
     ]
     started = {item["task_id"] for item in batches if item["status"] == "running"}
     finished = {item["task_id"] for item in batches if item["status"] == "completed"}
-    assert len(started) == 3
+    assert len(started) == 5
     assert started == finished
     assert completed[-1][1]["status"] == "COMPLETED"
