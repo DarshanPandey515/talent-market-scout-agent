@@ -95,13 +95,23 @@ def search_with_model(plan: dict, remaining_requests: int, client_factory):
     try:
         run_structured(prompt, str, tools=[tool], max_seconds=12)
     except RuntimeError as error:
-        if not collector:
-            raise
         errors.append(
             f"Error: search stopped after partial results ({failure_category(error)})"
         )
-    if not client.request_count and not collector:
-        raise RuntimeError("Search agent did not call Adzuna")
+    if not client.coverage:
+        errors.append(
+            "Error: search model did not complete a query; used deterministic approved first-page fallback"
+        )
+        search_tool.invoke(
+            {
+                "country_code": plan["country_code"],
+                "page": 1,
+                "title": plan["title_variants"][0],
+                "location": plan["location"],
+                "max_days_old": plan["max_days_old"],
+                "results_per_page": plan["results_per_page"],
+            }
+        )
     return collector, client.request_count, errors, client.coverage
 
 

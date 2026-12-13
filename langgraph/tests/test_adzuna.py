@@ -63,3 +63,46 @@ def test_retry_counts_against_request_budget(monkeypatch):
     assert client.request_count == len(attempts) == 2
     with pytest.raises(RuntimeError, match="budget exhausted"):
         client.search(SEARCH)
+
+
+def test_failed_search_model_uses_only_approved_fallback(monkeypatch):
+    from talent_scout_agent import providers
+    from talent_scout_agent.adzuna import make_search_tool
+
+    monkeypatch.setenv("ADZUNA_APP_ID", "test-id")
+    monkeypatch.setenv("ADZUNA_APP_KEY", "test-key")
+    monkeypatch.setattr(
+        providers,
+        "run_structured",
+        lambda *args, **kwargs: (_ for _ in ()).throw(RuntimeError("provider timeout")),
+    )
+    seen = []
+
+    def handle(request):
+        seen.append(request)
+        return httpx.Response(200, json={"count": 0, "results": []})
+
+    plan = {
+        "title_variants": ["ML Engineer"],
+        "location": "Bangalore",
+        "country_code": "in",
+        "max_days_old": 30,
+        "results_per_page": 50,
+    }
+    client = AdzunaClient(max_requests=1, transport=httpx.MockTransport(handle))
+    result = providers.search_with_model(plan, 1, lambda budget: client)
+    assert result[0] == [] and result[1] == 1
+    assert "fallback" in result[2][-1]
+    assert result[3][0]["provider_matching_count"] == 0
+    assert seen[0].url.params["what"] == "ML Engineer"
+    with pytest.raises(ValueError):
+        make_search_tool(client, plan, []).invoke(
+            {
+                "country_code": "us",
+                "page": 1,
+                "title": "ML Engineer",
+                "location": "Bangalore",
+                "max_days_old": 30,
+                "results_per_page": 50,
+            }
+        )
