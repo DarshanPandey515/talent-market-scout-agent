@@ -56,7 +56,7 @@ SCOUT_TEST_SQLITE=1 uv run pytest
 SCOUT_TEST_SQLITE=1 uv run --package talent-scout-backend python backend/manage.py check
 uv run ruff format langgraph backend
 uv run ruff check langgraph backend
-cd frontend && npm run format:check && npm run build
+cd frontend && npm test && npm run format:check && npm run build
 ```
 
 The automated tests use synthetic postings and do not call Adzuna or a model provider. Two live API runs completed on December 13, 2026 using Neon, Adzuna, and Groq. Their briefs are in `samples/clear/` and `samples/ambiguous/`. The first production deployment should run `manage.py check --deploy` with production settings and verify the hosting proxy's request timeout.
@@ -69,11 +69,15 @@ The automated tests use synthetic postings and do not call Adzuna or a model pro
 
 Run IDs do not grant access on their own: the server checks the session owner on reads and resumes. A duplicate resume returns HTTP 409.
 
+Both POST endpoints accept `Accept: text/event-stream` for live activity. The stream sends `run` (initial snapshot), `activity` (a persisted task update), then `result` (a pause or validated result) or `error` (a failed run). Activity includes a sequence, task ID, stage, status, message, timestamp, and available counts; raw graph state is not sent. JSON remains the default response format. GET includes the saved activity so a refreshed browser can recover the run. A disconnected client checks GET and never automatically repeats a POST.
+
+Apply the included Django migration before starting the updated backend. Streaming execution still occupies one worker and uses the existing execution deadline. Closing an active execution stream records a failed run while retaining its graph checkpoint.
+
 ## Structure
 
 - `langgraph/`: installable `talent_scout_agent` package with LangGraph state, Adzuna tool, model execution, analytics, and brief validation.
 - `backend/`: Django/DRF run lifecycle, checkpoint setup, ORM records, and API.
-- `frontend/`: React interface with a beUI approval card.
+- `frontend/`: beUI Chat App workspace with live activity, plan approval, evidence, and EasyUI PressButton actions. Agentation is loaded only by the development server.
 - `docs/writeup.md`: architecture and known limitations.
 
 ## Limitations and attribution
