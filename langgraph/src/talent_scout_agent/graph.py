@@ -610,6 +610,7 @@ def build_graph(
             state.get("relevant_posting_ids", []),
             extractions,
             preferred_currency=state["search_plan"].get("currency", ""),
+            relevance_decisions=state.get("relevance_decisions", []),
         )
         return {"market_metrics": metrics.model_dump()}
 

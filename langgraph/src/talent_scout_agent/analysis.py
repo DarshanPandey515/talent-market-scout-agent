@@ -7,6 +7,7 @@ from .context import words
 from .schemas import JobPosting, MarketMetrics, PostingExtraction
 
 SKILL_ALIASES = {
+    "artificial intelligence": (r"\b(?:ai|artificial intelligence)\b",),
     "python": (r"\bpython\b",),
     "sql": (r"\bsql\b",),
     "postgresql": (r"\bpostgres(?:ql)?\b", r"\bpsql\b"),
@@ -54,6 +55,17 @@ def supported_skill(skill: str, text: str) -> bool:
     return False
 
 
+def skill_excerpt(skill: str, text: str) -> str:
+    patterns = SKILL_ALIASES.get(skill, (r"(?<!\w)" + re.escape(skill) + r"(?!\w)",))
+    for pattern in patterns:
+        match = re.search(pattern, text, re.IGNORECASE)
+        if match:
+            start = max(0, match.start() - 48)
+            end = min(len(text), max(match.end(), start + 160))
+            return text[start:end]
+    return ""
+
+
 def validate_extraction(
     extraction: PostingExtraction, posting: JobPosting
 ) -> PostingExtraction:
@@ -63,6 +75,8 @@ def validate_extraction(
     }
     for original in extraction.skills:
         skill = normalize_skill(original)
+        if not skill:
+            raise ValueError("Skill name must not be empty")
         if words(skill) in {
             words(posting.title),
             words(posting.company),
@@ -79,7 +93,7 @@ def validate_extraction(
             raise ValueError("Skill evidence does not support the extracted skill")
         if not supported_skill(skill, posting.description):
             raise ValueError("Skill requirement is negated")
-        evidence[skill] = quote
+        evidence[skill] = skill_excerpt(skill, posting.description)
     return extraction.model_copy(
         update={"skills": list(evidence), "skill_evidence": evidence}
     )
@@ -92,7 +106,9 @@ def extract_skills(posting: JobPosting) -> PostingExtraction:
     return PostingExtraction(
         posting_id=posting.id,
         skills=skills,
-        skill_evidence={name: posting.description for name in skills},
+        skill_evidence={
+            name: skill_excerpt(name, posting.description) for name in skills
+        },
     )
 
 
@@ -119,20 +135,28 @@ def compute_metrics(
     extractions: list[PostingExtraction],
     now: datetime | None = None,
     preferred_currency: str = "",
+    relevance_decisions: list[dict] | None = None,
 ) -> MarketMetrics:
     now = now or datetime.now(UTC)
+    role_decisions = [
+        item for item in relevance_decisions or [] if item.get("role_relevant")
+    ]
+    preference_counts = Counter(
+        item["preference_compatibility"]["status"] for item in role_decisions
+    )
     relevant = [posting for posting in postings if posting.id in set(relevant_ids)]
     employers = Counter(
         posting.company
         for posting in relevant
         if posting.company and posting.company != "Unknown"
     )
-    skills = Counter(
-        skill
-        for extraction in extractions
-        if extraction.posting_id in set(relevant_ids)
-        for skill in set(extraction.skills)
-    )
+    skills_by_posting = {}
+    for extraction in extractions:
+        if extraction.posting_id in set(relevant_ids):
+            skills_by_posting.setdefault(extraction.posting_id, set()).update(
+                normalize_skill(value) for value in extraction.skills if value.strip()
+            )
+    skills = Counter(skill for values in skills_by_posting.values() for skill in values)
     salary_values = []
     ambiguous_count = 0
     predicted_count = 0
@@ -182,6 +206,16 @@ def compute_metrics(
         )
 
     return MarketMetrics(
+        role_relevant_count=len(role_decisions)
+        if relevance_decisions is not None
+        else len(relevant),
+        confirmed_preference_match_count=preference_counts["match"],
+        preference_conflict_count=preference_counts["conflict"],
+        unknown_preference_count=preference_counts["unknown"],
+        preferences_not_requested_count=preference_counts["not_requested"]
+        if relevance_decisions is not None
+        else len(relevant),
+        analysis_as_of=now.isoformat(),
         retrieved_count=len(postings),
         relevant_count=len(relevant),
         recent_7_count=recent(7),

@@ -87,6 +87,12 @@ class MarketMetrics(BaseModel):
     salary_unknown_count: int = 0
     pay_disclosure_share: float = 0
     analysed_count: int = 0
+    role_relevant_count: int = 0
+    confirmed_preference_match_count: int = 0
+    preference_conflict_count: int = 0
+    unknown_preference_count: int = 0
+    preferences_not_requested_count: int = 0
+    analysis_as_of: str = ""
     salary_ambiguous_count: int
     salary_predicted_count: int
     salary_median: float | None
@@ -102,6 +108,7 @@ class Insight(BaseModel):
     evidence_count: int
     evidence_posting_ids: list[str]
     confidence_reason: str = ""
+    evidence_excerpts: list[dict] = Field(default_factory=list)
 
 
 class SalaryBand(BaseModel):
@@ -117,6 +124,7 @@ class Recommendations(BaseModel):
     suggested_title: str
     salary_band: SalaryBand
     lead_skills: list[str]
+    lead_skills_confidence: Literal["high", "medium", "low"] = "low"
 
 
 class BriefInterpretation(BaseModel):
