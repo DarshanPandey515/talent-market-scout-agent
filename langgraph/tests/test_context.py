@@ -61,3 +61,78 @@ def test_plan_edits_change_effective_context_not_original_input():
     assert result["hiring_request"]["seniority"] == "senior"
     assert result["hiring_request"]["raw_request"] == raw
     assert result["market_brief"]["request_context"]["currency"] == "INR"
+
+
+def test_clear_request_does_not_require_optional_details():
+    graph = build_graph(
+        InMemorySaver(),
+        search_executor=lambda plan, budget: ([], 1),
+        request_interpreter=lambda request: {
+            "role": "Data Analyst",
+            "title_variants": ["Data Analyst"],
+            "questions": ["What seniority? (role)"],
+        },
+    )
+    result = graph.invoke(
+        {
+            "hiring_request": {"role": "Data Analyst", "location": "Bangalore"},
+            "postings": [],
+        },
+        {"configurable": {"thread_id": str(uuid4())}},
+    )
+    assert result["__interrupt__"][0].value["kind"] == "plan_approval"
+
+
+def test_interpreted_exclusions_and_semantic_evidence():
+    graph = build_graph(
+        InMemorySaver(),
+        search_executor=lambda plan, budget: (
+            [
+                {
+                    "id": "1",
+                    "title": "LLM Developer",
+                    "company": "A",
+                    "location": "Bangalore",
+                    "description": "Build generative AI systems with PyTorch",
+                }
+            ],
+            1,
+        ),
+        request_interpreter=lambda request: {
+            "role": "GenAI Engineer",
+            "title_variants": ["Generative AI Engineer"],
+            "exclusions": ["ML Engineer"],
+        },
+        relevance_evaluator=lambda postings, plan: {
+            "decisions": [
+                {
+                    "posting_id": "1",
+                    "relevant": True,
+                    "reason": "Equivalent generative AI role",
+                    "evidence": "Build generative AI systems",
+                }
+            ]
+        },
+        batch_analyzer=lambda batch_id, postings: {
+            "batch_id": batch_id,
+            "extractions": [
+                {
+                    "posting_id": "1",
+                    "skills": ["PyTorch"],
+                    "skill_evidence": {"PyTorch": "PyTorch"},
+                }
+            ],
+        },
+    )
+    cfg = {"configurable": {"thread_id": str(uuid4())}}
+    result = graph.invoke(
+        {
+            "hiring_request": {"role": "GenAI Engineer", "location": "Bangalore"},
+            "postings": [],
+        },
+        cfg,
+    )
+    assert result["search_plan"]["exclusions"] == ["ML Engineer"]
+    result = graph.invoke(Command(resume={"action": "approve"}), cfg)
+    assert result["relevant_posting_ids"] == ["1"]
+    assert result["market_brief"]["recommendations"]["lead_skills"] == ["pytorch"]

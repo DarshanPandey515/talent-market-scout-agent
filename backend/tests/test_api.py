@@ -97,3 +97,42 @@ def test_clarification_and_invalid_plan_edit_stay_waiting(client, monkeypatch):
     )
     assert invalid.status_code == 400
     assert client.get(run_url).json()["status"] == "WAITING_FOR_INPUT"
+
+
+@pytest.mark.django_db
+def test_original_preferences_survive_get_clarification_and_plan_edit(
+    client, monkeypatch
+):
+    graph = build_graph(InMemorySaver(), search_executor=lambda plan, budget: ([], 1))
+    monkeypatch.setattr(views, "get_graph", lambda: graph)
+    original = {
+        "role": "ML Engineer",
+        "location": "Bangalore",
+        "seniority": "senior",
+        "work_mode": "remote",
+        "currency": "inr",
+    }
+    created = client.post(
+        "/api/runs/", original, content_type="application/json"
+    ).json()
+    url = f"/api/runs/{created['id']}/"
+    assert created["request"]["raw_request"] == original
+    assert created["request"]["currency"] == "INR"
+    pending = client.post(
+        url + "resume/",
+        {"remote_scope": "candidate_location"},
+        content_type="application/json",
+    ).json()
+    assert pending["pending_interrupt"]["plan"]["seniority"] == "senior"
+    plan = {**pending["pending_interrupt"]["plan"], "currency": "USD"}
+    completed = client.post(
+        url + "resume/",
+        {"action": "edit", "plan": plan},
+        content_type="application/json",
+    ).json()
+    assert completed["status"] == "COMPLETED"
+    restored = client.get(url).json()
+    assert restored["request"]["raw_request"] == original
+    assert restored["result_json"]["request_context"]["currency"] == "USD"
+    assert "Question:" in restored["result_markdown"]
+    assert "candidate_location" in restored["result_markdown"]
