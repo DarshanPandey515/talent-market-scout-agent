@@ -363,7 +363,10 @@ export function App() {
                         ...[
                           ["Seniority", approval.seniority],
                           ["Work arrangement", approval.work_mode],
-                          ["Remote market", approval.remote_scope],
+                          [
+                            "Remote market",
+                            approval.remote_scope?.replaceAll("_", " "),
+                          ],
                           ["Reporting currency", approval.currency],
                           ["Include", approval.inclusions?.join(", ")],
                           ["Exclude", approval.exclusions?.join(", ")],
@@ -378,6 +381,17 @@ export function App() {
                           id: "age",
                           label: "Posting age",
                           value: `Last ${approval.max_days_old} days`,
+                        },
+                        {
+                          id: "target",
+                          label: "Target relevant postings",
+                          value: approval.target_postings ?? 50,
+                        },
+                        {
+                          id: "broadening",
+                          label: "If evidence is sparse",
+                          value:
+                            "Up to two searches with older postings (up to 90 days); retain your criteria",
                         },
                         {
                           id: "limit",
