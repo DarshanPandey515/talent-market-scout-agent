@@ -1,0 +1,11 @@
+# Technical write-up
+
+Talent Market Scout uses a typed LangGraph `StateGraph` to own the run. Django creates an owner-bound run record and invokes the graph with a stable UUID thread ID. A Postgres checkpointer saves graph state before either human pause. The frontend resumes that thread after clarification or plan approval, and a conditional database update prevents duplicate resumes. Django stores the final validated brief and normalized posting references for later inspection.
+
+The graph first checks whether role, location, and country can be established without invention. It drafts a bounded search plan and pauses for approval. The PydanticAI search agent calls a thin adapter around a LangChain Core `@tool`, which is the single Adzuna implementation. Adzuna requests use a run-level outbound budget, validated query arguments, a short retry policy, and a PostgreSQL response cache. Coverage evaluation can extend the date window twice before analysis continues with the evidence available.
+
+Relevant postings are sent to bounded analysis batches. The model extracts skills from snippets into a Pydantic schema; code checks posting IDs and textual support for every extracted skill. A failed batch uses explicit skill matching and records the fallback. Python computes counts, recency, employer and skill frequency, salary percentiles, and the summary sentence. The report schema, evidence IDs, and numeric fields are validated before Markdown is rendered from the same object. Provider selection follows Groq, OpenRouter, then Gemini when configured.
+
+Django and DRF were chosen over the assessment's suggested FastAPI stack to provide one ORM-backed run lifecycle alongside persistent checkpoints. This is a deliberate framework deviation. Neon is the intended single persistence platform. The design has no queue, Redis, or extraction cache because the assessment path is bounded and synchronous.
+
+The main limitations are explicit: Adzuna descriptions may be snippets; salary fields lack a reliable period in many responses, so those rows cannot enter a comparable salary band; and postings measure demand rather than candidate supply. Confidence labels are simple sample-size heuristics. Two live sample runs are included. A production deployment must still verify the selected host's proxy timeout and public request path.
