@@ -210,9 +210,15 @@ def build_graph(
             "interpretation": {},
             "clarification_round_count": state.get("clarification_round_count", 0) + 1,
             "run_notes": [
-                f"Answer: {key}={value}"
-                for key, value in answers.items()
-                if key in HiringRequest.model_fields
+                *(
+                    f"Question: {question}"
+                    for question in state["clarification_questions"]
+                ),
+                *[
+                    f"Answer: {key}={value}"
+                    for key, value in answers.items()
+                    if key in HiringRequest.model_fields and key != "raw_request"
+                ],
             ],
         }
 
@@ -492,6 +498,8 @@ def build_graph(
             state.get("failed_batch_ids", []),
             interpretation,
             extractions,
+            state["search_plan"],
+            state.get("relevance_decisions", []),
         )
         return {"market_brief": brief.model_dump()}
 
