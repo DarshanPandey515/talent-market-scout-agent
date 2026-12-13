@@ -4,7 +4,7 @@ from .schemas import HiringRequest
 
 TITLE_ALIASES = {
     "ml": "machine learning",
-    "genai": "generative ai",
+    "genai": "generative artificial intelligence",
     "ai": "artificial intelligence",
     "swe": "software engineer",
     "sr": "senior",

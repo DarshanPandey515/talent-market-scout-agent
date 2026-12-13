@@ -17,6 +17,8 @@ def test_aliases_preferences_and_unknown_evidence():
         "seniority": "senior",
     }
     assert relevance(p, plan)[0]
+    genai = p.model_copy(update={"title": "Generative AI Engineer"})
+    assert relevance(genai, {"title_variants": title_variants("GenAI Engineer")})[0]
     assert p.work_mode is None
     assert not relevance(p.model_copy(update={"seniority": "junior"}), plan)[0]
     assert not relevance(p, {**plan, "exclusions": ["machine learning"]})[0]
