@@ -279,6 +279,23 @@ def build_graph(
                 raise ValueError("Search plan country code conflicts with the location")
             return {
                 "search_plan": plan.model_dump(),
+                "hiring_request": HiringRequest.model_validate(
+                    {
+                        **state["hiring_request"],
+                        "role": plan.title_variants[0],
+                        **{
+                            key: getattr(plan, key)
+                            for key in (
+                                "location",
+                                "country_code",
+                                "seniority",
+                                "work_mode",
+                                "currency",
+                                "remote_scope",
+                            )
+                        },
+                    }
+                ).model_dump(),
                 "run_notes": ["Search: plan edited and approved by user"],
             }
         raise ValueError("Expected approve or edit action")

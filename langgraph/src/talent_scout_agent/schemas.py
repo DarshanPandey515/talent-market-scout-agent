@@ -8,7 +8,7 @@ class HiringRequest(BaseModel):
     role: str = Field(default="", max_length=100)
     location: str = Field(default="", max_length=120)
     country_code: str = Field(default="", pattern=r"^$|^[a-z]{2}$")
-    seniority: str = ""
+    seniority: str = Field(default="", max_length=60)
     work_mode: Literal["", "any", "remote", "hybrid", "onsite"] = ""
     currency: str = Field(default="", pattern=r"^$|^[A-Z]{3}$")
     remote_scope: Literal["", "candidate_location", "employer_location", "global"] = ""
@@ -28,10 +28,10 @@ class SearchPlan(BaseModel):
     results_per_page: int = Field(default=50, ge=1, le=50)
     rationale: str = ""
     target_postings: int = Field(default=50, ge=1, le=500)
-    seniority: str = ""
-    work_mode: str = ""
-    currency: str = ""
-    remote_scope: str = ""
+    seniority: str = Field(default="", max_length=60)
+    work_mode: Literal["", "any", "remote", "hybrid", "onsite"] = ""
+    currency: str = Field(default="", pattern=r"^$|^[A-Z]{3}$")
+    remote_scope: Literal["", "candidate_location", "employer_location", "global"] = ""
     inclusions: list[str] = Field(default_factory=list)
     exclusions: list[str] = Field(default_factory=list)
 

@@ -48,3 +48,16 @@ def test_remote_clarification_and_context_survive_resume():
     result = graph.invoke(Command(resume={"action": "approve"}), config)
     assert result["hiring_request"]["remote_scope"] == "candidate_location"
     assert result["raw_request"] == raw
+
+
+def test_plan_edits_change_effective_context_not_original_input():
+    graph = build_graph(InMemorySaver(), search_executor=lambda plan, budget: ([], 1))
+    config = {"configurable": {"thread_id": str(uuid4())}}
+    raw = {"role": "Data Analyst", "location": "Bangalore", "currency": "USD"}
+    result = graph.invoke({"hiring_request": raw, "postings": []}, config)
+    plan = {**result["search_plan"], "currency": "INR", "seniority": "senior"}
+    result = graph.invoke(Command(resume={"action": "edit", "plan": plan}), config)
+    assert result["hiring_request"]["currency"] == "INR"
+    assert result["hiring_request"]["seniority"] == "senior"
+    assert result["hiring_request"]["raw_request"] == raw
+    assert result["market_brief"]["request_context"]["currency"] == "INR"
