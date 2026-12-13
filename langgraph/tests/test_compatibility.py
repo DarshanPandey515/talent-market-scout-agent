@@ -131,3 +131,33 @@ def test_semantic_model_cannot_override_explicit_seniority_conflict(monkeypatch)
     assert pending["__interrupt__"][0].value["kind"] == "plan_approval"
     result = graph.invoke(Command(resume={"action": "approve"}), cfg)
     assert result["relevant_posting_ids"] == []
+
+
+def test_role_and_preference_denominators_are_disjoint():
+    from talent_scout_agent.analysis import compute_metrics
+
+    plan = {
+        "title_variants": ["AI Engineer"],
+        "seniority": "Fresher",
+        "work_mode": "remote",
+        "remote_scope": "global",
+        "country_code": "in",
+    }
+    postings = [
+        job(
+            "AI Engineering Intern",
+            description="Fully remote, work from anywhere in the world",
+        ),
+        job("AI Engineer"),
+        job("Director AI Engineer"),
+        job("Civil Engineer"),
+    ]
+    decisions = [evaluate_posting(posting, plan) for posting in postings]
+    ids = [item["posting_id"] for item in decisions if item["relevant"]]
+    metrics = compute_metrics(postings, ids, [], relevance_decisions=decisions)
+    assert metrics.role_relevant_count == 3
+    assert metrics.relevant_count == 2
+    assert metrics.confirmed_preference_match_count == 1
+    assert metrics.unknown_preference_count == 1
+    assert metrics.preference_conflict_count == 1
+    assert metrics.preferences_not_requested_count == 0

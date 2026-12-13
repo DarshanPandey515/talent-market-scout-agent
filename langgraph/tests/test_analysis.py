@@ -154,3 +154,22 @@ def test_role_and_employer_labels_are_not_recommended_as_skills():
                 ),
                 posting,
             )
+
+
+def test_skill_aliases_count_once_per_posting_across_extractions():
+    from talent_scout_agent.schemas import PostingExtraction
+
+    posting = JobPosting(
+        id="ai",
+        title="AI Engineer",
+        company="A",
+        location="India",
+        description="AI and artificial intelligence, Python",
+    )
+    extractions = [
+        PostingExtraction(posting_id="ai", skills=["AI", "Artificial Intelligence"]),
+        PostingExtraction(posting_id="ai", skills=["artificial intelligence"]),
+    ]
+    metrics = compute_metrics([posting], ["ai"], extractions)
+    assert metrics.top_skills == [("artificial intelligence", 1)]
+    assert metrics.analysed_count == 1
