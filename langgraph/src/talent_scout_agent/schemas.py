@@ -163,6 +163,7 @@ class MarketBrief(BaseModel):
 
 
 class RelevanceDecision(BaseModel):
+    relation: Literal["equivalent", "adjacent", "unrelated"] = "equivalent"
     posting_id: str
     relevant: bool
     reason: str
