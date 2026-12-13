@@ -122,6 +122,8 @@ button {
 }
 .app-shell {
   min-height: 100vh;
+  border: 0;
+  border-radius: 0;
 }
 .topbar {
   display: flex;
@@ -164,9 +166,10 @@ button {
   align-items: center;
   gap: 6px;
 }
-main {
+.workspace-content {
   max-width: 860px;
-  margin: auto;
+  width: 100%;
+  margin: 0 auto;
   padding: 24px 24px 80px;
 }
 h2 {
@@ -436,7 +439,7 @@ input:focus {
   color: #a13030;
 }
 @media (max-width: 600px) {
-  main {
+  .workspace-content {
     padding-top: 36px;
   }
   .card {
