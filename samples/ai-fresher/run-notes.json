@@ -1,0 +1,38 @@
+{
+  "questions_and_answers": [],
+  "postings_retrieved": 62,
+  "postings_analysed": 1,
+  "failed_batches": [
+    "0"
+  ],
+  "assumptions": [
+    "Assumption: search country IN inferred from Bangalore. Original submitted country is preserved in raw_request.",
+    "Retrieved postings are a bounded sample, not the total number of open jobs.",
+    "Role relevance and preference compatibility are independent. Unknown seniority, arrangement and candidate eligibility are not confirmed matches; retained analysis includes unknowns but excludes known conflicts.",
+    "Salary percentiles describe disclosed range midpoints in one currency and period; predicted and unknown-provenance pay are excluded.",
+    "No currency conversion is performed. Candidate supply and time-to-hire are not measured.",
+    "Requested reporting currency USD has no comparable disclosed sample; no conversion or relabelling was performed.",
+    "Remote market requested: global. Actual queries are limited to Bangalore, IN on Adzuna; this is not a global remote search. Advertisement location does not prove candidate eligibility; only explicit compatibility evidence confirms preferences.",
+    "Target of 30 relevant postings was not reached; analysis uses available evidence."
+  ],
+  "search_changes": [
+    "Search: Artificial Intelligence Engineer in Bangalore, page 1, last 30 days; returned 32, provider matching count 32 (not additive across searches)",
+    "Search: expanded age window to 60 days",
+    "Search: Artificial Intelligence Engineer in Bangalore, page 1, last 60 days; returned 49, provider matching count 49 (not additive across searches)",
+    "Search: expanded age window to 90 days",
+    "Search: Artificial Intelligence Engineer in Bangalore, page 1, last 90 days; returned 50, provider matching count 64 (not additive across searches)"
+  ],
+  "provider_errors": [
+    "Error: search stopped after partial results (timeout)",
+    "Error: search model did not complete a query; used deterministic approved first-page fallback",
+    "Error: semantic relevance evaluation unavailable after budget exhaustion",
+    "Error: search stopped after partial results (timeout)",
+    "Error: search model did not complete a query; used deterministic approved first-page fallback",
+    "Error: semantic relevance evaluation unavailable after budget exhaustion",
+    "Error: search stopped after partial results (timeout)",
+    "Error: search model did not complete a query; used deterministic approved first-page fallback",
+    "Error: semantic relevance evaluation unavailable after budget exhaustion",
+    "Error: analysis batch 0 used deterministic skill extraction after timeout",
+    "Error: brief used validated deterministic fallback after budget exhaustion"
+  ]
+}

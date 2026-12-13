@@ -1,0 +1,405 @@
+# Talent market brief
+
+For AI Engineer in Bangalore: The retrieved sample contains 4 role-relevant postings among 62 unique postings; 1 remain for analysis after known preference conflicts are excluded. Of these, 1 were posted within 30 days; 1 employers appear in the retained relevant analysis sample. No comparable disclosed salary band is available.
+
+## Hiring context
+
+- Role: AI Engineer
+- Location: Bangalore
+- Country code: in
+- Seniority: Fresher
+- Work mode: remote
+- Remote scope: global
+- Currency: USD
+- Actual search scope: Bangalore, in; country source: location_inference
+
+## Market evidence
+
+- Retrieved unique postings: 62
+- Role-relevant postings before preference conflicts: 4
+- Retained analysis sample (unknown compatibility included): 1
+- Confirmed preference matches: 0
+- Preference conflicts among role-relevant postings: 3
+- Unknown preference compatibility among role-relevant postings: 1
+- Role-relevant postings with no preferences requested: 0
+- Recency calculated as of: 2026-12-13T19:13:39.985927+00:00
+- Posted in 7 / 14 / 30 days: 1 / 1 / 1
+- Distinct employers in the retained analysis sample: 1
+- Top employers: ThermoFisher Scientific (1)
+- Employer-disclosed pay: 0/1 (0.0%)
+- Comparable salary: Insufficient comparable salary data (n=0; 0 ambiguous, 0 predicted, 0 unknown provenance)
+
+## Insights
+
+- The retained analysis sample contains 1 role-relevant postings without known preference conflicts; 1 were posted within 30 days. Unknown compatibility is not a confirmed preference match. Confidence: low; evidence: 1 posting IDs (6002221085). Verified unique posting IDs and available dates; confidence applies to this sample, not market coverage.
+
+## Recommendation
+
+- Suggested title: AI Engineer
+- Lead skills (low confidence): Insufficient evidence
+- Salary band: Insufficient comparable salary data (n=0; 0 ambiguous, 0 predicted, 0 unknown provenance)
+- Rationale: Use the approved role AI Engineer; prioritize only the skills evidenced below for Bangalore. Obtain comparable employer-disclosed pay before recommending compensation.
+- Hiring outlook: Competitive. Insufficient evidence for a comparative hiring outlook. Competitive is an unassessed schema placeholder, not a supported conclusion about hiring conditions. The retained analysis sample contains 1 postings across 1 employers, indicating platform-specific demand breadth. Adzuna reported 32, 49, 64 matching advertisements for the recorded queries; these counts include unassessed results and must not be added across overlapping searches. Posting recency is descriptive of the selected date windows, not independent evidence of unusually high demand. No comparative demand benchmark, candidate-supply, or time-to-hire evidence is available.
+- Outlook evidence sufficient: no
+
+## Run notes
+
+- Postings retrieved: 62
+- Postings analysed: 1
+- Degraded analysis batches: 0
+
+### Clarification history
+
+- None
+
+### Search changes
+
+- Search: Artificial Intelligence Engineer in Bangalore, page 1, last 30 days; returned 32, provider matching count 32 (not additive across searches)
+- Search: expanded age window to 60 days
+- Search: Artificial Intelligence Engineer in Bangalore, page 1, last 60 days; returned 49, provider matching count 49 (not additive across searches)
+- Search: expanded age window to 90 days
+- Search: Artificial Intelligence Engineer in Bangalore, page 1, last 90 days; returned 50, provider matching count 64 (not additive across searches)
+
+### Assumptions and limitations
+
+- Assumption: search country IN inferred from Bangalore. Original submitted country is preserved in raw_request.
+- Retrieved postings are a bounded sample, not the total number of open jobs.
+- Role relevance and preference compatibility are independent. Unknown seniority, arrangement and candidate eligibility are not confirmed matches; retained analysis includes unknowns but excludes known conflicts.
+- Salary percentiles describe disclosed range midpoints in one currency and period; predicted and unknown-provenance pay are excluded.
+- No currency conversion is performed. Candidate supply and time-to-hire are not measured.
+- Requested reporting currency USD has no comparable disclosed sample; no conversion or relabelling was performed.
+- Remote market requested: global. Actual queries are limited to Bangalore, IN on Adzuna; this is not a global remote search. Advertisement location does not prove candidate eligibility; only explicit compatibility evidence confirms preferences.
+- Target of 30 relevant postings was not reached; analysis uses available evidence.
+
+### Processing failures
+
+- Error: search stopped after partial results (timeout)
+- Error: search model did not complete a query; used deterministic approved first-page fallback
+- Error: semantic relevance evaluation unavailable after budget exhaustion
+- Error: search stopped after partial results (timeout)
+- Error: search model did not complete a query; used deterministic approved first-page fallback
+- Error: semantic relevance evaluation unavailable after budget exhaustion
+- Error: search stopped after partial results (timeout)
+- Error: search model did not complete a query; used deterministic approved first-page fallback
+- Error: semantic relevance evaluation unavailable after budget exhaustion
+- Error: analysis batch 0 used deterministic skill extraction after timeout
+- Error: brief used validated deterministic fallback after budget exhaustion
+
+## Sources
+
+- 6002221085: AI Engineer (ThermoFisher Scientific) — posted 2026-12-13T12:49:03+00:00 — https://www.adzuna.in/details/6002221085?utm_medium=api&utm_source=edbaa342
+
+## Relevance decisions
+
+- 5970900840: Lead Artificial Intelligence Engineer ID87377; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Lead Artificial Intelligence Engineer ID87377'
+  - seniority: conflict; evidence: Lead
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5970270880: Manager, Engineering; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Manager, Engineering'
+  - seniority: conflict; evidence: Manager
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5972598227: Design Verification Engineer II; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Design Verification Engineer II'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5983879624: Performance Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Performance Engineer'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5980460754: Research AI Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Research AI Engineer'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5988267282: Manager - AI/ML Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Manager - AI/ML Engineer'
+  - seniority: conflict; evidence: Manager
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5994798099: Associate Director - AI/ML Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Associate Director - AI/ML Engineer'
+  - seniority: conflict; evidence: Director
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5987459768: AI Lead Developer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'AI Lead Developer'
+  - seniority: conflict; evidence: Lead
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5979863810: Lead Analyst-Analytics; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Lead Analyst-Analytics'
+  - seniority: conflict; evidence: Lead
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5980903467: Senior Software Engineer - Backend; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Senior Software Engineer - Backend'
+  - seniority: conflict; evidence: Senior
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5983879621: Dialogueflow; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Dialogueflow'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5980461083: Staff AI Application Engineer; role relevant: True; retained for analysis: False; matched variant: AI Application Engineer; rule: approved_title_variant; Title matches approved variant 'AI Application Engineer' after alias normalization; explicit preference conflict
+  - title evidence: 'Staff AI Application Engineer'
+  - seniority: conflict; evidence: Staff
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5992559996: AI Context Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'AI Context Engineer'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5980907000: Applied AI ML Lead - Vice President; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Applied AI ML Lead - Vice President'
+  - seniority: conflict; evidence: Vice President
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5973082238: Lead Software Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Lead Software Engineer'
+  - seniority: conflict; evidence: Lead
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5983875979: Lead Engineer - Machine Learning; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Lead Engineer - Machine Learning'
+  - seniority: conflict; evidence: Lead
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5967007439: Lead Quality Engineer - R01573517; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Lead Quality Engineer - R01573517'
+  - seniority: conflict; evidence: Lead
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 6001181670: Lead Software Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Lead Software Engineer'
+  - seniority: conflict; evidence: Lead
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 6002221085: AI Engineer; role relevant: True; retained for analysis: True; matched variant: Artificial Intelligence Engineer; rule: approved_title_variant; Title matches approved variant 'Artificial Intelligence Engineer' after alias normalization; preference compatibility is unknown, not confirmed
+  - title evidence: 'AI Engineer'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 6002221084: Staff AI Engineer; role relevant: True; retained for analysis: False; matched variant: Artificial Intelligence Engineer; rule: approved_title_variant; Title matches approved variant 'Artificial Intelligence Engineer' after alias normalization; explicit preference conflict
+  - title evidence: 'Staff AI Engineer'
+  - seniority: conflict; evidence: Staff
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5983456374: Lead AI Engineer - Generative AI & Agentic AI: Cogentiq; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Lead AI Engineer - Generative AI & Agentic AI: Cogentiq'
+  - seniority: conflict; evidence: Lead
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5994257963: Operation Research Analyst, Supply Chain; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Operation Research Analyst, Supply Chain'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5997875053: GenAI Engineer â Agentic AI (Algorithm, Product & Engineering); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'GenAI Engineer â\x80\x93 Agentic AI (Algorithm, Product & Engineering)'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: conflict; evidence: Hybrid
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5986469192: CX Operational Transformation-Workflow Engineer - Manager; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'CX Operational Transformation-Workflow Engineer - Manager'
+  - seniority: conflict; evidence: Manager
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5980910349: Staff Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Staff Engineer'
+  - seniority: conflict; evidence: Staff
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5965394108: Director AI; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Director AI'
+  - seniority: conflict; evidence: Director
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5977323916: Senior Platform Software Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Senior Platform Software Engineer'
+  - seniority: conflict; evidence: Senior
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5991345707: Sales Operations Manager; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Sales Operations Manager'
+  - seniority: conflict; evidence: Manager
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5978013705: Senior Platform Software Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Senior Platform Software Engineer'
+  - seniority: conflict; evidence: Senior
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5970547631: Lead Engineer, Agentic AI Engineering; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Lead Engineer, Agentic AI Engineering'
+  - seniority: conflict; evidence: Lead
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5979858447: Sr. Staff Technical Product Manager - AI/ML; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Sr. Staff Technical Product Manager - AI/ML'
+  - seniority: conflict; evidence: Manager
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5979234408: Staff Technical Product Manager - AI/ML; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Staff Technical Product Manager - AI/ML'
+  - seniority: conflict; evidence: Manager
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5940363032: Senior AI Engineer; role relevant: True; retained for analysis: False; matched variant: Artificial Intelligence Engineer; rule: approved_title_variant; Title matches approved variant 'Artificial Intelligence Engineer' after alias normalization; explicit preference conflict
+  - title evidence: 'Senior AI Engineer'
+  - seniority: conflict; evidence: Senior
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5960291981: Sr. Software Engineer, AI Trust and Innovation; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Sr. Software Engineer, AI Trust and Innovation'
+  - seniority: conflict; evidence: Sr
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5938152519: AI Model Optimization Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'AI Model Optimization Engineer'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5962707186: Sr. Software Engineer, AI Trust and Innovation; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Sr. Software Engineer, AI Trust and Innovation'
+  - seniority: conflict; evidence: Sr
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5961886811: AI Architect; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'AI Architect'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5931778153: Sr Applications Administrator; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Sr Applications Administrator'
+  - seniority: conflict; evidence: Sr
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5962480341: Project Lead – AI Robotics Systems; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Project Lead – AI Robotics Systems'
+  - seniority: conflict; evidence: Lead
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5963464427: Director AI; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Director AI'
+  - seniority: conflict; evidence: Director
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5953180343: Compressor Airfoils Technical Leader; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Compressor Airfoils Technical Leader'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5953943297: Compressor Airfoils Technical Leader; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Compressor Airfoils Technical Leader'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5939418728: Associate Director - SCM; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Associate Director - SCM'
+  - seniority: conflict; evidence: Director
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5927749449: Director - RGM Consulting; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Director - RGM Consulting'
+  - seniority: conflict; evidence: Director
+  - work_arrangement: conflict; evidence: Hybrid
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5928585311: Manager Computer Vision & Artificial Intelligence; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Manager Computer Vision & Artificial Intelligence'
+  - seniority: conflict; evidence: Manager
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5955407031: ML Engineer - Simulation (Universal Robots, Bangalore - India); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'ML Engineer - Simulation (Universal Robots, Bangalore - India)'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5963462851: Vice President, IT Infrastructure & Operations; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Vice President, IT Infrastructure & Operations'
+  - seniority: conflict; evidence: Vice President
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5933456076: AI Architect; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'AI Architect'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5931525437: AI Architect; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'AI Architect'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5905460621: Sr. Technical Product Manager, Trust CX Innovations; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Sr. Technical Product Manager, Trust CX Innovations'
+  - seniority: conflict; evidence: Manager
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5911186932: Sr. Technical Product Manager, Trust CX Innovations; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Sr. Technical Product Manager, Trust CX Innovations'
+  - seniority: conflict; evidence: Manager
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5889108508: Software Development Engineer II; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Software Development Engineer II'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5916864147: AI Product Builder; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'AI Product Builder'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5893849119: Software Development Engineer, AI Business Automation, AI Business Automation, Prime Video; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Software Development Engineer, AI Business Automation, AI Business Automation, Prime Video'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5891403693: Software Development Engineer II; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Software Development Engineer II'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5887963033: AVPI-Senior Gen AI Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'AVPI-Senior Gen AI Engineer'
+  - seniority: conflict; evidence: Senior
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5896366337: Software Development Engineer, AI Business Automation, AI Business Automation, Prime Video; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Software Development Engineer, AI Business Automation, AI Business Automation, Prime Video'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5911187781: Principal Software Engineer-AI Infrastructure; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Principal Software Engineer-AI Infrastructure'
+  - seniority: conflict; evidence: Principal
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5903531359: GT Senior Digital Web Developer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'GT Senior Digital Web Developer'
+  - seniority: conflict; evidence: Senior
+  - work_arrangement: conflict; evidence: hybrid
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5895058557: Python AI Developer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Python AI Developer'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5922381219: Compressor Structures Technical Leader; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Compressor Structures Technical Leader'
+  - seniority: unknown; evidence: not disclosed
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+- 5900357100: Engineering Manager - Machine Vision Algorithms; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; explicit preference conflict
+  - title evidence: 'Engineering Manager - Machine Vision Algorithms'
+  - seniority: conflict; evidence: Manager
+  - work_arrangement: unknown; evidence: not disclosed
+  - candidate_eligibility: unknown; evidence: not disclosed
+
+Source: Adzuna Search API. Descriptions may be snippets.

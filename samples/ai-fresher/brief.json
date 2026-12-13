@@ -1,0 +1,2915 @@
+{
+  "summary": "For AI Engineer in Bangalore: The retrieved sample contains 4 role-relevant postings among 62 unique postings; 1 remain for analysis after known preference conflicts are excluded. Of these, 1 were posted within 30 days; 1 employers appear in the retained relevant analysis sample. No comparable disclosed salary band is available.",
+  "request_context": {
+    "role": "AI Engineer",
+    "location": "Bangalore",
+    "country_code": "in",
+    "seniority": "Fresher",
+    "work_mode": "remote",
+    "currency": "USD",
+    "remote_scope": "global",
+    "raw_request": {
+      "role": "AI Engineer",
+      "location": "Bangalore",
+      "seniority": "Fresher",
+      "work_mode": "remote",
+      "remote_scope": "global",
+      "currency": "USD"
+    }
+  },
+  "search_context": {
+    "title_variants": [
+      "Artificial Intelligence Engineer",
+      "AI Systems Engineer",
+      "AI Development Engineer",
+      "AI Application Engineer",
+      "AI Solutions Engineer"
+    ],
+    "location": "Bangalore",
+    "country_code": "in",
+    "max_days_old": 90,
+    "results_per_page": 50,
+    "country_source": "location_inference",
+    "rationale": "Search equivalent approved titles; retain unknown posting preferences as unknown",
+    "target_postings": 30,
+    "seniority": "Fresher",
+    "work_mode": "remote",
+    "currency": "USD",
+    "remote_scope": "global",
+    "inclusions": [],
+    "exclusions": [],
+    "search_history": [
+      {
+        "title": "Artificial Intelligence Engineer",
+        "location": "Bangalore",
+        "country_code": "in",
+        "page": 1,
+        "max_days_old": 30,
+        "provider_matching_count": 32,
+        "returned_count": 32
+      },
+      {
+        "title": "Artificial Intelligence Engineer",
+        "location": "Bangalore",
+        "country_code": "in",
+        "page": 1,
+        "max_days_old": 60,
+        "provider_matching_count": 49,
+        "returned_count": 49
+      },
+      {
+        "title": "Artificial Intelligence Engineer",
+        "location": "Bangalore",
+        "country_code": "in",
+        "page": 1,
+        "max_days_old": 90,
+        "provider_matching_count": 64,
+        "returned_count": 50
+      }
+    ],
+    "broaden_attempt_count": 2,
+    "adzuna_request_count": 3,
+    "relevance_decisions": [
+      {
+        "posting_id": "5970900840",
+        "posting_title": "Lead Artificial Intelligence Engineer ID87377",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "lead",
+            "field": "title",
+            "evidence": "Lead"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Lead Artificial Intelligence Engineer ID87377"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5970270880",
+        "posting_title": "Manager, Engineering",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "manager",
+            "field": "title",
+            "evidence": "Manager"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Manager, Engineering"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5972598227",
+        "posting_title": "Design Verification Engineer II",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Design Verification Engineer II"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5983879624",
+        "posting_title": "Performance Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Performance Engineer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5980460754",
+        "posting_title": "Research AI Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Research AI Engineer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5988267282",
+        "posting_title": "Manager - AI/ML Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "manager",
+            "field": "title",
+            "evidence": "Manager"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Manager - AI/ML Engineer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5994798099",
+        "posting_title": "Associate Director - AI/ML Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "director",
+            "field": "title",
+            "evidence": "Director"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Associate Director - AI/ML Engineer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5987459768",
+        "posting_title": "AI Lead Developer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "lead",
+            "field": "title",
+            "evidence": "Lead"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Lead Developer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5979863810",
+        "posting_title": "Lead Analyst-Analytics",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "lead",
+            "field": "title",
+            "evidence": "Lead"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Lead Analyst-Analytics"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5980903467",
+        "posting_title": "Senior Software Engineer - Backend",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Software Engineer - Backend"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5983879621",
+        "posting_title": "Dialogueflow",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Dialogueflow"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5980461083",
+        "posting_title": "Staff AI Application Engineer",
+        "role_relevant": true,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "staff",
+            "field": "title",
+            "evidence": "Staff"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "AI Application Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'AI Application Engineer' after alias normalization; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Staff AI Application Engineer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5992559996",
+        "posting_title": "AI Context Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Context Engineer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5980907000",
+        "posting_title": "Applied AI ML Lead - Vice President",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "executive",
+            "field": "title",
+            "evidence": "Vice President"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Applied AI ML Lead - Vice President"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5973082238",
+        "posting_title": "Lead Software Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "lead",
+            "field": "title",
+            "evidence": "Lead"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Lead Software Engineer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5983875979",
+        "posting_title": "Lead Engineer - Machine Learning",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "lead",
+            "field": "title",
+            "evidence": "Lead"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Lead Engineer - Machine Learning"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5967007439",
+        "posting_title": "Lead Quality Engineer - R01573517",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "lead",
+            "field": "title",
+            "evidence": "Lead"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Lead Quality Engineer - R01573517"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "6001181670",
+        "posting_title": "Lead Software Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "lead",
+            "field": "title",
+            "evidence": "Lead"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Lead Software Engineer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "6002221085",
+        "posting_title": "AI Engineer",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Artificial Intelligence Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Artificial Intelligence Engineer' after alias normalization; preference compatibility is unknown, not confirmed",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Engineer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "6002221084",
+        "posting_title": "Staff AI Engineer",
+        "role_relevant": true,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "staff",
+            "field": "title",
+            "evidence": "Staff"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Artificial Intelligence Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Artificial Intelligence Engineer' after alias normalization; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Staff AI Engineer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5983456374",
+        "posting_title": "Lead AI Engineer - Generative AI & Agentic AI: Cogentiq",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "lead",
+            "field": "title",
+            "evidence": "Lead"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Lead AI Engineer - Generative AI & Agentic AI: Cogentiq"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5994257963",
+        "posting_title": "Operation Research Analyst, Supply Chain",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Operation Research Analyst, Supply Chain"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5997875053",
+        "posting_title": "GenAI Engineer â Agentic AI (Algorithm, Product & Engineering)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "conflict",
+            "requested": "remote",
+            "observed": "hybrid",
+            "field": "description",
+            "evidence": "Hybrid"
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "GenAI Engineer â Agentic AI (Algorithm, Product & Engineering)"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5986469192",
+        "posting_title": "CX Operational Transformation-Workflow Engineer - Manager",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "manager",
+            "field": "title",
+            "evidence": "Manager"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "CX Operational Transformation-Workflow Engineer - Manager"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5980910349",
+        "posting_title": "Staff Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "staff",
+            "field": "title",
+            "evidence": "Staff"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Staff Engineer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5965394108",
+        "posting_title": "Director AI",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "director",
+            "field": "title",
+            "evidence": "Director"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Director AI"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5977323916",
+        "posting_title": "Senior Platform Software Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Platform Software Engineer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5991345707",
+        "posting_title": "Sales Operations Manager",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "manager",
+            "field": "title",
+            "evidence": "Manager"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Sales Operations Manager"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5978013705",
+        "posting_title": "Senior Platform Software Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Platform Software Engineer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5970547631",
+        "posting_title": "Lead Engineer, Agentic AI Engineering",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "lead",
+            "field": "title",
+            "evidence": "Lead"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Lead Engineer, Agentic AI Engineering"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5979858447",
+        "posting_title": "Sr. Staff Technical Product Manager - AI/ML",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "manager",
+            "field": "title",
+            "evidence": "Manager"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Sr. Staff Technical Product Manager - AI/ML"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5979234408",
+        "posting_title": "Staff Technical Product Manager - AI/ML",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "manager",
+            "field": "title",
+            "evidence": "Manager"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Staff Technical Product Manager - AI/ML"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5940363032",
+        "posting_title": "Senior AI Engineer",
+        "role_relevant": true,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Artificial Intelligence Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Artificial Intelligence Engineer' after alias normalization; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior AI Engineer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5960291981",
+        "posting_title": "Sr. Software Engineer, AI Trust and Innovation",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Sr"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Sr. Software Engineer, AI Trust and Innovation"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5938152519",
+        "posting_title": "AI Model Optimization Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Model Optimization Engineer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5962707186",
+        "posting_title": "Sr. Software Engineer, AI Trust and Innovation",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Sr"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Sr. Software Engineer, AI Trust and Innovation"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5961886811",
+        "posting_title": "AI Architect",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Architect"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5931778153",
+        "posting_title": "Sr Applications Administrator",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Sr"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Sr Applications Administrator"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5962480341",
+        "posting_title": "Project Lead – AI Robotics Systems",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "lead",
+            "field": "title",
+            "evidence": "Lead"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Project Lead – AI Robotics Systems"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5963464427",
+        "posting_title": "Director AI",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "director",
+            "field": "title",
+            "evidence": "Director"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Director AI"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5953180343",
+        "posting_title": "Compressor Airfoils Technical Leader",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Compressor Airfoils Technical Leader"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5953943297",
+        "posting_title": "Compressor Airfoils Technical Leader",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Compressor Airfoils Technical Leader"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5939418728",
+        "posting_title": "Associate Director - SCM",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "director",
+            "field": "title",
+            "evidence": "Director"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Associate Director - SCM"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5927749449",
+        "posting_title": "Director - RGM Consulting",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "director",
+            "field": "title",
+            "evidence": "Director"
+          },
+          "work_arrangement": {
+            "status": "conflict",
+            "requested": "remote",
+            "observed": "hybrid",
+            "field": "description",
+            "evidence": "Hybrid"
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Director - RGM Consulting"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5928585311",
+        "posting_title": "Manager Computer Vision & Artificial Intelligence",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "manager",
+            "field": "title",
+            "evidence": "Manager"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Manager Computer Vision & Artificial Intelligence"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5955407031",
+        "posting_title": "ML Engineer - Simulation (Universal Robots, Bangalore - India)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "ML Engineer - Simulation (Universal Robots, Bangalore - India)"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5963462851",
+        "posting_title": "Vice President, IT Infrastructure & Operations",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "executive",
+            "field": "title",
+            "evidence": "Vice President"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Vice President, IT Infrastructure & Operations"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5933456076",
+        "posting_title": "AI Architect",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Architect"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5931525437",
+        "posting_title": "AI Architect",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Architect"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5905460621",
+        "posting_title": "Sr. Technical Product Manager, Trust CX Innovations",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "manager",
+            "field": "title",
+            "evidence": "Manager"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Sr. Technical Product Manager, Trust CX Innovations"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5911186932",
+        "posting_title": "Sr. Technical Product Manager, Trust CX Innovations",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "manager",
+            "field": "title",
+            "evidence": "Manager"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Sr. Technical Product Manager, Trust CX Innovations"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5889108508",
+        "posting_title": "Software Development Engineer II",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer II"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5916864147",
+        "posting_title": "AI Product Builder",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Product Builder"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5893849119",
+        "posting_title": "Software Development Engineer, AI Business Automation, AI Business Automation, Prime Video",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer, AI Business Automation, AI Business Automation, Prime Video"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5891403693",
+        "posting_title": "Software Development Engineer II",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer II"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5887963033",
+        "posting_title": "AVPI-Senior Gen AI Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "AVPI-Senior Gen AI Engineer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5896366337",
+        "posting_title": "Software Development Engineer, AI Business Automation, AI Business Automation, Prime Video",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer, AI Business Automation, AI Business Automation, Prime Video"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5911187781",
+        "posting_title": "Principal Software Engineer-AI Infrastructure",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "principal",
+            "field": "title",
+            "evidence": "Principal"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Principal Software Engineer-AI Infrastructure"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5903531359",
+        "posting_title": "GT Senior Digital Web Developer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "conflict",
+            "requested": "remote",
+            "observed": "hybrid",
+            "field": "description",
+            "evidence": "hybrid"
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "GT Senior Digital Web Developer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5895058557",
+        "posting_title": "Python AI Developer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Python AI Developer"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5922381219",
+        "posting_title": "Compressor Structures Technical Leader",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "unknown",
+          "seniority": {
+            "status": "unknown",
+            "requested": "Fresher",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; preference compatibility is unknown, not confirmed; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Compressor Structures Technical Leader"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      },
+      {
+        "posting_id": "5900357100",
+        "posting_title": "Engineering Manager - Machine Vision Algorithms",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "conflict",
+          "seniority": {
+            "status": "conflict",
+            "requested": "Fresher",
+            "observed": "manager",
+            "field": "title",
+            "evidence": "Manager"
+          },
+          "work_arrangement": {
+            "status": "unknown",
+            "requested": "remote",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "unknown",
+            "requested": "global",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; explicit preference conflict",
+        "evidence": {
+          "field": "title",
+          "quote": "Engineering Manager - Machine Vision Algorithms"
+        },
+        "compared_titles": [
+          "Artificial Intelligence Engineer",
+          "AI Systems Engineer",
+          "AI Development Engineer",
+          "AI Application Engineer",
+          "AI Solutions Engineer"
+        ]
+      }
+    ]
+  },
+  "metrics": {
+    "retrieved_count": 62,
+    "relevant_count": 1,
+    "recent_7_count": 1,
+    "recent_14_count": 1,
+    "recent_30_count": 1,
+    "distinct_employer_count": 1,
+    "top_employers": [
+      [
+        "ThermoFisher Scientific",
+        1
+      ]
+    ],
+    "top_skills": [],
+    "salary_sample_size": 0,
+    "salary_disclosed_count": 0,
+    "salary_unknown_count": 0,
+    "pay_disclosure_share": 0.0,
+    "analysed_count": 1,
+    "role_relevant_count": 4,
+    "confirmed_preference_match_count": 0,
+    "preference_conflict_count": 3,
+    "unknown_preference_count": 1,
+    "preferences_not_requested_count": 0,
+    "analysis_as_of": "2026-12-13T19:13:39.985927+00:00",
+    "salary_ambiguous_count": 0,
+    "salary_predicted_count": 0,
+    "salary_median": null,
+    "salary_p25": null,
+    "salary_p75": null,
+    "salary_currency": null,
+    "salary_period": null
+  },
+  "sources": [
+    {
+      "id": "6002221085",
+      "title": "AI Engineer",
+      "url": "https://www.adzuna.in/details/6002221085?utm_medium=api&utm_source=edbaa342",
+      "company": "ThermoFisher Scientific",
+      "created": "2026-12-13T12:49:03+00:00",
+      "skill_evidence": {}
+    }
+  ],
+  "recommendation_reason": "Use the approved role AI Engineer; prioritize only the skills evidenced below for Bangalore. Obtain comparable employer-disclosed pay before recommending compensation.",
+  "insights": [
+    {
+      "statement": "The retained analysis sample contains 1 role-relevant postings without known preference conflicts; 1 were posted within 30 days. Unknown compatibility is not a confirmed preference match.",
+      "confidence": "low",
+      "evidence_count": 1,
+      "evidence_posting_ids": [
+        "6002221085"
+      ],
+      "confidence_reason": "Verified unique posting IDs and available dates; confidence applies to this sample, not market coverage.",
+      "evidence_excerpts": []
+    }
+  ],
+  "recommendations": {
+    "suggested_title": "AI Engineer",
+    "salary_band": {
+      "low": null,
+      "high": null,
+      "median": null,
+      "currency": null,
+      "period": null,
+      "sample_size": 0
+    },
+    "lead_skills": [],
+    "lead_skills_confidence": "low"
+  },
+  "hiring_outlook": {
+    "label": "Competitive",
+    "reason": "Insufficient evidence for a comparative hiring outlook. Competitive is an unassessed schema placeholder, not a supported conclusion about hiring conditions. The retained analysis sample contains 1 postings across 1 employers, indicating platform-specific demand breadth. Adzuna reported 32, 49, 64 matching advertisements for the recorded queries; these counts include unassessed results and must not be added across overlapping searches. Posting recency is descriptive of the selected date windows, not independent evidence of unusually high demand. No comparative demand benchmark, candidate-supply, or time-to-hire evidence is available.",
+    "evidence_sufficient": false
+  },
+  "run_notes": {
+    "questions_and_answers": [],
+    "postings_retrieved": 62,
+    "postings_analysed": 1,
+    "failed_batches": [
+      "0"
+    ],
+    "assumptions": [
+      "Assumption: search country IN inferred from Bangalore. Original submitted country is preserved in raw_request.",
+      "Retrieved postings are a bounded sample, not the total number of open jobs.",
+      "Role relevance and preference compatibility are independent. Unknown seniority, arrangement and candidate eligibility are not confirmed matches; retained analysis includes unknowns but excludes known conflicts.",
+      "Salary percentiles describe disclosed range midpoints in one currency and period; predicted and unknown-provenance pay are excluded.",
+      "No currency conversion is performed. Candidate supply and time-to-hire are not measured.",
+      "Requested reporting currency USD has no comparable disclosed sample; no conversion or relabelling was performed.",
+      "Remote market requested: global. Actual queries are limited to Bangalore, IN on Adzuna; this is not a global remote search. Advertisement location does not prove candidate eligibility; only explicit compatibility evidence confirms preferences.",
+      "Target of 30 relevant postings was not reached; analysis uses available evidence."
+    ],
+    "search_changes": [
+      "Search: Artificial Intelligence Engineer in Bangalore, page 1, last 30 days; returned 32, provider matching count 32 (not additive across searches)",
+      "Search: expanded age window to 60 days",
+      "Search: Artificial Intelligence Engineer in Bangalore, page 1, last 60 days; returned 49, provider matching count 49 (not additive across searches)",
+      "Search: expanded age window to 90 days",
+      "Search: Artificial Intelligence Engineer in Bangalore, page 1, last 90 days; returned 50, provider matching count 64 (not additive across searches)"
+    ],
+    "provider_errors": [
+      "Error: search stopped after partial results (timeout)",
+      "Error: search model did not complete a query; used deterministic approved first-page fallback",
+      "Error: semantic relevance evaluation unavailable after budget exhaustion",
+      "Error: search stopped after partial results (timeout)",
+      "Error: search model did not complete a query; used deterministic approved first-page fallback",
+      "Error: semantic relevance evaluation unavailable after budget exhaustion",
+      "Error: search stopped after partial results (timeout)",
+      "Error: search model did not complete a query; used deterministic approved first-page fallback",
+      "Error: semantic relevance evaluation unavailable after budget exhaustion",
+      "Error: analysis batch 0 used deterministic skill extraction after timeout",
+      "Error: brief used validated deterministic fallback after budget exhaustion"
+    ]
+  }
+}
