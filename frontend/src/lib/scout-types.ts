@@ -42,6 +42,11 @@ export type Run = {
     search_context?: Record<string, unknown>;
     recommendation_reason?: string;
     metrics?: {
+      role_relevant_count?: number;
+      confirmed_preference_match_count?: number;
+      preference_conflict_count?: number;
+      unknown_preference_count?: number;
+      preferences_not_requested_count?: number;
       relevant_count: number;
       retrieved_count: number;
       salary_disclosed_count: number;
@@ -59,6 +64,7 @@ export type Run = {
     recommendations: {
       suggested_title: string;
       lead_skills: string[];
+      lead_skills_confidence?: string;
       salary_band: {
         low: number | null;
         high: number | null;

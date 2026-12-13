@@ -107,9 +107,21 @@ export function MarketBrief({ run }: { run: Run }) {
             )}
             {brief.metrics && (
               <p>
-                {brief.metrics.relevant_count} relevant postings from{" "}
-                {brief.metrics.retrieved_count} retrieved. This is a bounded
-                sample, not the total market.
+                {brief.metrics.relevant_count} postings retained for analysis
+                from {brief.metrics.retrieved_count} retrieved, including
+                unknown preference compatibility. This is a bounded sample, not
+                the total market.
+              </p>
+            )}
+            {brief.metrics?.role_relevant_count !== undefined && (
+              <p>
+                {brief.metrics.role_relevant_count} role-relevant postings:{" "}
+                {brief.metrics.confirmed_preference_match_count} confirmed
+                preference matches, {brief.metrics.preference_conflict_count}{" "}
+                conflicts, {brief.metrics.unknown_preference_count} with unknown
+                compatibility, and{" "}
+                {brief.metrics.preferences_not_requested_count} with no
+                preferences requested.
               </p>
             )}
             {!!brief.run_notes.failed_batches.length && (
@@ -138,7 +150,12 @@ export function MarketBrief({ run }: { run: Run }) {
                 <strong>{salary.sample_size} postings</strong>
               </div>
               <div>
-                <span>Lead skills</span>
+                <span>
+                  Lead skills
+                  {brief.recommendations.lead_skills_confidence
+                    ? ` (${brief.recommendations.lead_skills_confidence} confidence)`
+                    : ""}
+                </span>
                 <strong>
                   {brief.recommendations.lead_skills.join(", ") ||
                     "Limited evidence"}
