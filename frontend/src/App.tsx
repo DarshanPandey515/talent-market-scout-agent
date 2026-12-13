@@ -163,9 +163,7 @@ export function App() {
   }
 
   const pending =
-    run && !["FAILED", "COMPLETED"].includes(run.status)
-      ? run.pending_interrupt
-      : null;
+    run?.status === "WAITING_FOR_INPUT" ? run.pending_interrupt : null;
   const approval = pending?.kind === "plan_approval" ? pending.plan : null;
   const working = busy || run?.status === "RUNNING";
   const startNew = () => {
