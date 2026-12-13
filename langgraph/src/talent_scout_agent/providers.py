@@ -1,8 +1,9 @@
 import os
 
 import httpx
-from pydantic_ai import Agent, ModelRetry, Tool, UsageLimits
+from pydantic_ai import Agent, ModelRetry, NativeOutput, Tool, UsageLimits
 from pydantic_ai.exceptions import AgentRunError
+from pydantic_ai.models import infer_model
 
 from .budget import remaining_seconds
 
@@ -39,12 +40,23 @@ def run_structured(
         if timeout <= 0:
             raise RuntimeError("Model budget reserved for report finalization")
         try:
+            resolved = infer_model(model)
+            output = (
+                NativeOutput(output_type)
+                if not tools
+                and output_type is not str
+                and resolved.profile.get("supports_json_schema_output")
+                else output_type
+            )
+            settings = {"request_timeout": timeout}
+            if resolved.profile.get("supports_thinking"):
+                settings["thinking"] = "low"
             agent = Agent(
-                model,
-                output_type=output_type,
+                resolved,
+                output_type=output,
                 tools=tools or [],
                 retries=1,
-                model_settings={"request_timeout": timeout},
+                model_settings=settings,
             )
             return agent.run_sync(
                 prompt,
