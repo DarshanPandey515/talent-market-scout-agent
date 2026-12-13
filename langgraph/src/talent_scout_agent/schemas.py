@@ -160,3 +160,14 @@ class MarketBrief(BaseModel):
     recommendations: Recommendations
     hiring_outlook: HiringOutlook
     run_notes: RunNotes
+
+
+class RelevanceDecision(BaseModel):
+    posting_id: str
+    relevant: bool
+    reason: str
+    evidence: str
+
+
+class RelevanceBatch(BaseModel):
+    decisions: list[RelevanceDecision]
