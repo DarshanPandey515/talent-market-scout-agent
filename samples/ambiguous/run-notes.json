@@ -1,5 +1,47 @@
-[
-  "Answer: role=Software Engineer",
-  "Error: analysis batch 1 used deterministic skill extraction after RuntimeError",
-  "Error: analysis batch 3 used deterministic skill extraction after RuntimeError"
-]
+{
+  "questions_and_answers": [
+    "Question: Which specific role or specialty are you hiring for?",
+    "Answer: role=Software Engineer",
+    "Answer: country_code=us",
+    "Answer: remote_scope=candidate_location"
+  ],
+  "postings_retrieved": 50,
+  "postings_analysed": 48,
+  "failed_batches": [
+    "0",
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8",
+    "9"
+  ],
+  "assumptions": [
+    "Retrieved postings are a bounded sample, not the total number of open jobs.",
+    "Unknown seniority, arrangement and candidate eligibility are retained as unknown, not inferred from user preferences.",
+    "Salary percentiles describe disclosed range midpoints in one currency and period; predicted and unknown-provenance pay are excluded.",
+    "No currency conversion is performed. Candidate supply and time-to-hire are not measured."
+  ],
+  "search_changes": [
+    "Search: Software Engineer in Texas, page 1, last 30 days; returned 50, provider matching count 4078 (not additive across searches)"
+  ],
+  "provider_errors": [
+    "Error: search stopped after partial results (budget exhaustion)",
+    "Error: search model did not complete a query; used deterministic approved first-page fallback",
+    "Error: semantic relevance evaluation unavailable after budget exhaustion",
+    "Error: analysis batch 0 used deterministic skill extraction after budget exhaustion",
+    "Error: analysis batch 1 used deterministic skill extraction after budget exhaustion",
+    "Error: analysis batch 2 used deterministic skill extraction after budget exhaustion",
+    "Error: analysis batch 3 used deterministic skill extraction after budget exhaustion",
+    "Error: analysis batch 4 used deterministic skill extraction after budget exhaustion",
+    "Error: analysis batch 5 used deterministic skill extraction after budget exhaustion",
+    "Error: analysis batch 6 used deterministic skill extraction after budget exhaustion",
+    "Error: analysis batch 7 used deterministic skill extraction after budget exhaustion",
+    "Error: analysis batch 8 used deterministic skill extraction after budget exhaustion",
+    "Error: analysis batch 9 used deterministic skill extraction after budget exhaustion",
+    "Error: brief used validated deterministic fallback after budget exhaustion"
+  ]
+}
