@@ -1,3 +1,4 @@
+from .analysis import normalize_skill, skill_excerpt
 from .schemas import (
     HiringOutlook,
     Insight,
@@ -13,8 +14,8 @@ from .schemas import (
 
 def default_summary(metrics: MarketMetrics) -> str:
     return (
-        f"The retrieved sample contains {metrics.relevant_count} relevant jobs among {metrics.retrieved_count} unique postings. "
-        f"Of these, {metrics.recent_30_count} were posted within 30 days; {metrics.distinct_employer_count} employers appear across the full sample. "
+        f"The retrieved sample contains {metrics.role_relevant_count} role-relevant postings among {metrics.retrieved_count} unique postings; {metrics.relevant_count} remain for analysis after known preference conflicts are excluded. "
+        f"Of these, {metrics.recent_30_count} were posted within 30 days; {metrics.distinct_employer_count} employers appear in the retained relevant analysis sample. "
         + (
             f"Comparable disclosed pay is available for {metrics.salary_sample_size} postings."
             if metrics.salary_sample_size
@@ -44,24 +45,30 @@ def build_brief(
     relevant = [posting for posting in postings if posting.id in set(relevant_ids)]
     ids = [posting.id for posting in relevant]
     plan = search_plan or {}
-    sufficient = metrics.relevant_count >= 30
-    recent_share = metrics.recent_30_count / metrics.relevant_count if ids else 0
-    employer_share = (
-        metrics.distinct_employer_count / metrics.relevant_count if ids else 0
-    )
-    label = (
-        "Hard to fill"
-        if sufficient and recent_share >= 0.8 and employer_share >= 0.8
-        else "Competitive"
+    history = plan.get("search_history", [])
+    platform_counts = list(
+        dict.fromkeys(
+            item["provider_matching_count"]
+            for item in history
+            if isinstance(item.get("provider_matching_count"), int)
+        )
     )
     reason = (
-        "Insufficient evidence: no relevant postings were retrieved after the recorded search attempts. Competitive is an unassessed schema placeholder, not a conclusion about hiring conditions."
-        if not ids
-        else f"Provisional demand proxy: {metrics.recent_30_count}/{metrics.relevant_count} recent postings and {metrics.distinct_employer_count}/{metrics.relevant_count} distinct employers in this sample. "
-        "Candidate supply, time-to-hire and market pay premiums are unmeasured; this is not a labour-market census."
+        "Insufficient evidence for a comparative hiring outlook. Competitive is an unassessed schema placeholder, not a supported conclusion about hiring conditions. "
+        + (
+            "No relevant postings were retained. "
+            if not ids
+            else f"The retained analysis sample contains {metrics.relevant_count} postings across {metrics.distinct_employer_count} employers, indicating platform-specific demand breadth. "
+        )
+        + (
+            "Adzuna reported "
+            + ", ".join(map(str, platform_counts))
+            + " matching advertisements for the recorded queries; these counts include unassessed results and must not be added across overlapping searches. "
+            if platform_counts
+            else "No provider-wide matching count is available. "
+        )
+        + "Posting recency is descriptive of the selected date windows, not independent evidence of unusually high demand. No comparative demand benchmark, candidate-supply, or time-to-hire evidence is available."
     )
-    if ids and not sufficient:
-        reason += " The sample is too small for a supported outlook."
     band = SalaryBand(
         low=metrics.salary_p25,
         high=metrics.salary_p75,
@@ -70,9 +77,19 @@ def build_brief(
         period=metrics.salary_period,
         sample_size=metrics.salary_sample_size,
     )
+    excerpts = {}
+    for item in extractions:
+        if item.posting_id not in set(ids):
+            continue
+        posting = next(posting for posting in relevant if posting.id == item.posting_id)
+        for original in item.skills:
+            skill = normalize_skill(original)
+            quote = skill_excerpt(skill, posting.description)
+            if quote:
+                excerpts.setdefault(item.posting_id, {})[skill] = quote
     insights = [
         Insight(
-            statement=f"The retrieved sample contains {metrics.relevant_count} relevant postings; {metrics.recent_30_count} were posted within 30 days.",
+            statement=f"The retained analysis sample contains {metrics.relevant_count} role-relevant postings without known preference conflicts; {metrics.recent_30_count} were posted within 30 days. Unknown compatibility is not a confirmed preference match.",
             confidence=confidence(len(ids)),
             evidence_count=len(ids),
             evidence_posting_ids=ids,
@@ -84,7 +101,8 @@ def build_brief(
             {
                 item.posting_id
                 for item in extractions
-                if skill in item.skills and item.posting_id in set(ids)
+                if skill in {normalize_skill(value) for value in item.skills}
+                and item.posting_id in set(ids)
             }
         )
         insights.append(
@@ -93,6 +111,15 @@ def build_brief(
                 confidence=confidence(len(supporting), bool(failed_batches)),
                 evidence_count=len(supporting),
                 evidence_posting_ids=supporting,
+                evidence_excerpts=[
+                    {
+                        "posting_id": identifier,
+                        "skill": skill,
+                        "quote": excerpts[identifier][skill],
+                    }
+                    for identifier in supporting
+                    if skill in excerpts.get(identifier, {})
+                ],
                 confidence_reason=f"Exact supporting text; {metrics.analysed_count}/{metrics.relevant_count} relevant postings analysed. "
                 + (
                     "Some batches required fallback or rejection of unsupported skill claims."
@@ -104,7 +131,7 @@ def build_brief(
     assumptions = [note for note in notes if note.startswith("Assumption:")]
     assumptions += [
         "Retrieved postings are a bounded sample, not the total number of open jobs.",
-        "Unknown seniority, arrangement and candidate eligibility are retained as unknown, not inferred from user preferences.",
+        "Role relevance and preference compatibility are independent. Unknown seniority, arrangement and candidate eligibility are not confirmed matches; retained analysis includes unknowns but excludes known conflicts.",
         "Salary percentiles describe disclosed range midpoints in one currency and period; predicted and unknown-provenance pay are excluded.",
         "No currency conversion is performed. Candidate supply and time-to-hire are not measured.",
     ]
@@ -114,7 +141,7 @@ def build_brief(
         )
     if request.get("work_mode") == "remote":
         assumptions.append(
-            f"Remote market requested: {request.get('remote_scope') or 'unresolved'}. Adzuna location is an advertisement location, not proof of candidate eligibility; remote coverage is incomplete."
+            f"Remote market requested: {request.get('remote_scope') or 'unresolved'}. Actual queries are limited to {plan.get('location', request['location'])}, {plan.get('country_code', request.get('country_code', 'unknown country')).upper()} on Adzuna; this is not a global remote search. Advertisement location does not prove candidate eligibility; only explicit compatibility evidence confirms preferences."
         )
     if len(ids) < plan.get("target_postings", 50):
         assumptions.append(
@@ -128,6 +155,14 @@ def build_brief(
             else "Obtain comparable employer-disclosed pay before recommending compensation."
         )
     )
+    skill_confidence = min(
+        (
+            confidence(count, bool(failed_batches))
+            for _, count in metrics.top_skills[:5]
+        ),
+        key={"low": 0, "medium": 1, "high": 2}.get,
+        default="low",
+    )
     brief = MarketBrief(
         summary=f"For {request['role']} in {request['location']}: " + interpretation,
         request_context=request,
@@ -139,6 +174,8 @@ def build_brief(
                 "title": posting.title,
                 "url": posting.url,
                 "company": posting.company,
+                "created": posting.created.isoformat() if posting.created else None,
+                "skill_evidence": excerpts.get(posting.id, {}),
             }
             for posting in relevant
         ],
@@ -148,9 +185,10 @@ def build_brief(
             suggested_title=request["role"],
             salary_band=band,
             lead_skills=[skill for skill, _ in metrics.top_skills[:5]],
+            lead_skills_confidence=skill_confidence,
         ),
         hiring_outlook=HiringOutlook(
-            label=label, reason=reason, evidence_sufficient=sufficient
+            label="Competitive", reason=reason, evidence_sufficient=False
         ),
         run_notes=RunNotes(
             questions_and_answers=[
@@ -175,6 +213,8 @@ def build_brief(
 
 
 def render_markdown(brief: MarketBrief, metrics: MarketMetrics) -> str:
+    if brief.metrics is not None and brief.metrics != metrics:
+        raise ValueError("Markdown metrics must match the validated report")
     salary = brief.recommendations.salary_band
     context = brief.request_context
     salary_text = (
@@ -198,12 +238,22 @@ def render_markdown(brief: MarketBrief, metrics: MarketMetrics) -> str:
             f"- {key.replace('_', ' ').capitalize()}: {context.get(key) or 'Not specified'}"
         )
     lines += [
+        f"- Actual search scope: {brief.search_context.get('location', context.get('location', 'unknown'))}, {brief.search_context.get('country_code', context.get('country_code', 'unknown'))}; country source: {brief.search_context.get('country_source') or 'not recorded'}"
+    ]
+    lines += [
         "",
         "## Market evidence",
         "",
-        f"- Relevant retrieved sample: {metrics.relevant_count} of {metrics.retrieved_count} unique postings",
+        f"- Retrieved unique postings: {metrics.retrieved_count}",
+        f"- Role-relevant postings before preference conflicts: {metrics.role_relevant_count}",
+        f"- Retained analysis sample (unknown compatibility included): {metrics.relevant_count}",
+        f"- Confirmed preference matches: {metrics.confirmed_preference_match_count}",
+        f"- Preference conflicts among role-relevant postings: {metrics.preference_conflict_count}",
+        f"- Unknown preference compatibility among role-relevant postings: {metrics.unknown_preference_count}",
+        f"- Role-relevant postings with no preferences requested: {metrics.preferences_not_requested_count}",
+        f"- Recency calculated as of: {metrics.analysis_as_of or 'Not recorded'}",
         f"- Posted in 7 / 14 / 30 days: {metrics.recent_7_count} / {metrics.recent_14_count} / {metrics.recent_30_count}",
-        f"- Distinct employers across the sample: {metrics.distinct_employer_count}",
+        f"- Distinct employers in the retained analysis sample: {metrics.distinct_employer_count}",
         "- Top employers: "
         + (
             ", ".join(f"{name} ({count})" for name, count in metrics.top_employers)
@@ -224,7 +274,7 @@ def render_markdown(brief: MarketBrief, metrics: MarketMetrics) -> str:
         "## Recommendation",
         "",
         f"- Suggested title: {brief.recommendations.suggested_title}",
-        f"- Lead skills: {', '.join(brief.recommendations.lead_skills) or 'Insufficient evidence'}",
+        f"- Lead skills ({brief.recommendations.lead_skills_confidence} confidence): {', '.join(brief.recommendations.lead_skills) or 'Insufficient evidence'}",
         f"- Salary band: {salary_text}",
         f"- Rationale: {brief.recommendation_reason}",
         f"- Hiring outlook: {brief.hiring_outlook.label}. {brief.hiring_outlook.reason}",
@@ -249,8 +299,24 @@ def render_markdown(brief: MarketBrief, metrics: MarketMetrics) -> str:
     for source in brief.sources:
         url = source["url"]
         lines.append(
-            f"- {source['id']}: {source['title']} ({source['company']}) — {url if url.startswith(('https://', 'http://')) else 'URL unavailable'}"
+            f"- {source['id']}: {source['title']} ({source['company']}) — posted {source.get('created') or 'date unavailable'} — {url if url.startswith(('https://', 'http://')) else 'URL unavailable'}"
         )
+        for skill, quote in source.get("skill_evidence", {}).items():
+            lines.append(f"  - {skill}: {quote!r}")
+    lines += ["", "## Relevance decisions", ""]
+    for decision in brief.search_context.get("relevance_decisions", []):
+        lines.append(
+            f"- {decision['posting_id']}: {decision.get('posting_title', 'Title unavailable')}; role relevant: {decision.get('role_relevant', False)}; retained for analysis: {decision['relevant']}; matched variant: {decision.get('matched_title') or 'none'}; rule: {decision.get('matching_rule', 'not recorded')}; {decision['reason']}"
+        )
+        evidence = decision.get("evidence", {})
+        if isinstance(evidence, dict) and evidence.get("quote"):
+            lines.append(f"  - {evidence['field']} evidence: {evidence['quote']!r}")
+        checks = decision.get("preference_compatibility", {})
+        for name in ("seniority", "work_arrangement", "candidate_eligibility"):
+            check = checks.get(name, {})
+            lines.append(
+                f"  - {name}: {check.get('status', 'unknown')}; evidence: {check.get('evidence') or 'not disclosed'}"
+            )
     lines += ["", "Source: Adzuna Search API. Descriptions may be snippets."]
     return "\n".join(lines) + "\n"
 
@@ -260,7 +326,7 @@ def interpretation_facts(brief: MarketBrief) -> list[str]:
     facts = [insight.statement for insight in brief.insights]
     facts += [
         f"Employer-disclosed pay appears in {metrics.salary_disclosed_count} of {metrics.relevant_count} relevant postings ({metrics.pay_disclosure_share:.1%}).",
-        f"The sample includes {metrics.distinct_employer_count} distinct employers; top employers are "
+        f"The retained analysis sample includes {metrics.distinct_employer_count} distinct employers; top employers are "
         + (
             ", ".join(f"{name} ({count})" for name, count in metrics.top_employers[:3])
             or "unavailable"
@@ -301,4 +367,13 @@ def apply_interpretation(
     )
     brief.recommendations.suggested_title = selection.suggested_title
     brief.recommendations.lead_skills = selection.lead_skills
+    counts = dict(brief.metrics.top_skills)
+    brief.recommendations.lead_skills_confidence = min(
+        (
+            confidence(counts[skill], bool(brief.run_notes.failed_batches))
+            for skill in selection.lead_skills
+        ),
+        key={"low": 0, "medium": 1, "high": 2}.get,
+        default="low",
+    )
     return brief

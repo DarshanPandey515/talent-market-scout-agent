@@ -95,3 +95,104 @@ def test_interpretation_cannot_invent_claims_or_skills():
         apply_interpretation(
             brief, {**selection, "summary_fact_ids": [999]}, facts, ["ML Engineer"]
         )
+
+
+def test_date_selected_sample_does_not_establish_hiring_difficulty():
+    brief, metrics = report(50)
+    from talent_scout_agent.brief import build_brief, default_summary
+    from talent_scout_agent.schemas import MarketMetrics
+
+    selected = MarketMetrics.model_validate(
+        {**metrics.model_dump(), "recent_30_count": 49, "distinct_employer_count": 44}
+    )
+    result = build_brief(
+        brief.request_context,
+        [
+            JobPosting(
+                id=str(i),
+                title="ML Engineer",
+                company=f"Employer {i}",
+                location="Bangalore",
+            )
+            for i in range(50)
+        ],
+        [str(i) for i in range(50)],
+        selected,
+        [],
+        [],
+        default_summary(selected),
+        [],
+        {"max_days_old": 30, "search_history": [{"provider_matching_count": 197}]},
+    )
+    assert result.hiring_outlook.label == "Competitive"
+    assert not result.hiring_outlook.evidence_sufficient
+    assert "197" in result.hiring_outlook.reason
+    assert "not independent evidence" in result.hiring_outlook.reason
+    assert "comparative demand benchmark" in result.hiring_outlook.reason
+
+
+def test_exports_retain_skill_excerpts_dates_and_recommendation_confidence():
+    from datetime import UTC, datetime
+
+    from talent_scout_agent.context import evaluate_posting
+
+    posting = JobPosting(
+        id="ai",
+        title="AI Engineer",
+        company="Employer",
+        location="Bangalore",
+        description="Experience with AI and artificial intelligence is required.",
+        created=datetime(2026, 12, 13, tzinfo=UTC),
+    )
+    extraction = extract_skills(posting)
+    plan = {
+        "title_variants": ["AI Engineer"],
+        "location": "Bangalore",
+        "country_code": "in",
+        "work_mode": "remote",
+        "remote_scope": "global",
+    }
+    decisions = [evaluate_posting(posting, plan)]
+    metrics = compute_metrics(
+        [posting], ["ai"], [extraction], relevance_decisions=decisions
+    )
+    brief = build_brief(
+        {
+            "role": "AI Engineer",
+            "location": "Bangalore",
+            "work_mode": "remote",
+            "remote_scope": "global",
+        },
+        [posting],
+        ["ai"],
+        metrics,
+        [],
+        ["0"],
+        default_summary(metrics),
+        [extraction],
+        plan,
+        decisions,
+    )
+    assert brief.insights[1].evidence_count == 1
+    assert brief.insights[1].evidence_excerpts[0]["quote"] in posting.description
+    assert brief.sources[0]["created"] == "2026-12-13T00:00:00+00:00"
+    markdown = render_markdown(brief, metrics)
+    for value in [
+        "Confirmed preference matches: 0",
+        "Unknown preference compatibility among role-relevant postings: 1",
+        "Lead skills (low confidence)",
+        "2026-12-13",
+        "AI and artificial intelligence",
+        "matched variant: AI Engineer",
+        "not a global remote search",
+    ]:
+        assert value in markdown
+    assert "full sample" not in brief.summary
+
+
+def test_markdown_rejects_a_different_metrics_object():
+    import pytest
+
+    brief, metrics = report(1)
+    with pytest.raises(ValueError, match="validated report"):
+        render_markdown(brief, metrics.model_copy(update={"relevant_count": 99}))
