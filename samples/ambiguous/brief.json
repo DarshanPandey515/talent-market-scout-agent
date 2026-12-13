@@ -1,5 +1,5 @@
 {
-  "summary": "For Software Engineer in Texas: The retrieved sample contains 48 relevant jobs among 50 unique postings. Of these, 48 were posted within 30 days; 18 employers appear across the full sample. No comparable disclosed salary band is available.",
+  "summary": "For Software Engineer in Texas: The retrieved sample contains 30 role-relevant postings among 100 unique postings; 30 remain for analysis after known preference conflicts are excluded. Of these, 30 were posted within 30 days; 19 employers appear in the retained relevant analysis sample. No comparable disclosed salary band is available.",
   "request_context": {
     "role": "Software Engineer",
     "location": "Texas",
@@ -7,7 +7,7 @@
     "seniority": "",
     "work_mode": "",
     "currency": "",
-    "remote_scope": "candidate_location",
+    "remote_scope": "",
     "raw_request": {
       "role": "Engineer",
       "location": "Texas"
@@ -15,19 +15,26 @@
   },
   "search_context": {
     "title_variants": [
-      "Software Engineer"
+      "Software Engineer",
+      "Software Development Engineer",
+      "Software Engineer Texas",
+      "Engineer - Software",
+      "Software Engineer US"
     ],
     "location": "Texas",
     "country_code": "us",
     "max_days_old": 30,
     "results_per_page": 50,
+    "country_source": "provided",
     "rationale": "Search equivalent approved titles; retain unknown posting preferences as unknown",
     "target_postings": 30,
     "seniority": "",
     "work_mode": "",
     "currency": "",
-    "remote_scope": "candidate_location",
-    "inclusions": [],
+    "remote_scope": "",
+    "inclusions": [
+      "Engineer"
+    ],
     "exclusions": [],
     "search_history": [
       {
@@ -36,317 +43,4476 @@
         "country_code": "us",
         "page": 1,
         "max_days_old": 30,
-        "provider_matching_count": 4078,
+        "provider_matching_count": 4083,
+        "returned_count": 50
+      },
+      {
+        "title": "Software Development Engineer",
+        "location": "Texas",
+        "country_code": "us",
+        "page": 1,
+        "max_days_old": 30,
+        "provider_matching_count": 902,
         "returned_count": 50
       }
     ],
     "broaden_attempt_count": 0,
-    "adzuna_request_count": 1,
+    "adzuna_request_count": 2,
     "relevance_decisions": [
       {
-        "posting_id": "5996272974",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_id": "5996272986",
+        "posting_title": "Confluent - Staff Software Engineer - Infrastructure",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "staff",
+            "field": "title",
+            "evidence": "Staff"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Confluent - Staff Software Engineer - Infrastructure"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
-        "posting_id": "5996272986",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_id": "5996272974",
+        "posting_title": "Confluent - Staff Software Engineer - Infrastructure",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "staff",
+            "field": "title",
+            "evidence": "Staff"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Confluent - Staff Software Engineer - Infrastructure"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5996272924",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Confluent Senior Software Engineer II, Secure Compute",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Confluent Senior Software Engineer II, Secure Compute"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5996272946",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Confluent Senior Software Engineer II, Secure Compute",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Confluent Senior Software Engineer II, Secure Compute"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5984561747",
+        "posting_title": "Software Engineering Supervisor",
+        "role_relevant": false,
         "relevant": false,
-        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Engineering Supervisor"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5975947797",
+        "posting_title": "Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
-      },
-      {
-        "posting_id": "5983535988",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5989969751",
+        "posting_title": "Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5989970167",
+        "posting_title": "Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "hybrid",
+            "field": "description",
+            "evidence": "Hybrid"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5998828794",
+        "posting_title": "Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5982537547",
+        "posting_title": "Software Engineer (part-time work from home) - AI Trainer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Engineer (part-time work from home) - AI Trainer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5977898917",
+        "posting_title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Full Stack Software Engineer (part-time work from home) - AI Trainer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5994771972",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Architect Software Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Architect Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5994772344",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Architect Software Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Architect Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5994772531",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Architect Software Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Architect Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5996233668",
+        "posting_title": "Staff Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "staff",
+            "field": "title",
+            "evidence": "Staff"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Staff Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5996233695",
+        "posting_title": "Staff Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "staff",
+            "field": "title",
+            "evidence": "Staff"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Staff Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5996234394",
+        "posting_title": "Staff Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "staff",
+            "field": "title",
+            "evidence": "Staff"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Staff Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5994422570",
+        "posting_title": "Principal Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
-      },
-      {
-        "posting_id": "5977899075",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "principal",
+            "field": "title",
+            "evidence": "Principal"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Principal Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5996234281",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Java Software Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "onsite",
+            "field": "description",
+            "evidence": "on site"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Java Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5998542776",
+        "posting_title": "Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5998828680",
+        "posting_title": "Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5978612978",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Mobile Software Engineer (part time work from home) - AI Trainer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Mobile Software Engineer (part time work from home) - AI Trainer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5978909009",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Mobile Software Engineer (part time work from home) - AI Trainer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Mobile Software Engineer (part time work from home) - AI Trainer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5979125278",
+        "posting_title": "Mobile Software Engineer (part time work from home) - AI Trainer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Mobile Software Engineer (part time work from home) - AI Trainer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5978103258",
+        "posting_title": "Software Engineer (part-time work from home) - AI Trainer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Engineer (part-time work from home) - AI Trainer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5992672821",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "3D Software Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "3D Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5989969575",
+        "posting_title": "Senior Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "hybrid",
+            "field": "description",
+            "evidence": "Hybrid"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "6000488072",
+        "posting_title": "Senior Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5965013914",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Software Engineer (Starship)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Engineer (Starship)"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5972180668",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Software Engineer (Starship)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Engineer (Starship)"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5991432659",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Specialist, Software Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Specialist, Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5998727785",
+        "posting_title": "Senior Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5996789173",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Flight Software Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Flight Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5989976910",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Flight Software Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Flight Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5982102734",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Data Software Engineer (part-time work from home) - AI Trainer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Data Software Engineer (part-time work from home) - AI Trainer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5994772122",
+        "posting_title": "Senior Staff Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "staff",
+            "field": "title",
+            "evidence": "Staff"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Staff Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5994772126",
+        "posting_title": "Senior Staff Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "staff",
+            "field": "title",
+            "evidence": "Staff"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Staff Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5994772110",
+        "posting_title": "Senior Staff Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "staff",
+            "field": "title",
+            "evidence": "Staff"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Staff Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5988225894",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Senior Software Engineer, Orchestration",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Software Engineer, Orchestration"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5981327295",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
-      },
-      {
-        "posting_id": "5993520265",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Full Stack Software Engineer (part-time work from home) - AI Trainer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5978616161",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
-      },
-      {
-        "posting_id": "6001738481",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Full Stack Software Engineer (part-time work from home) - AI Trainer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5981845576",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Full Stack Software Engineer (part-time work from home) - AI Trainer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5993520265",
+        "posting_title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Full Stack Software Engineer (part-time work from home) - AI Trainer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "6001738481",
+        "posting_title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Full Stack Software Engineer (part-time work from home) - AI Trainer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5996474462",
+        "posting_title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Full Stack Software Engineer (part-time work from home) - AI Trainer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "6002259707",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Full-Stack Software Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Full-Stack Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5996234345",
+        "posting_title": "Software Engineering Technical Lead",
+        "role_relevant": false,
         "relevant": false,
-        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively"
-      },
-      {
-        "posting_id": "5993272932",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
-      },
-      {
-        "posting_id": "5978096582",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "lead",
+            "field": "title",
+            "evidence": "Lead"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "onsite",
+            "field": "description",
+            "evidence": "on site"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Engineering Technical Lead"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5973258212",
+        "posting_title": "Principal Software Engineer",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "principal",
+            "field": "title",
+            "evidence": "Principal"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Principal Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5989975507",
-        "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "posting_title": "Wireless Software Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Wireless Software Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
         "posting_id": "5989973410",
+        "posting_title": "Software Engineer III",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Engineer III"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       },
       {
-        "posting_id": "5989975869",
+        "posting_id": "5996234033",
+        "posting_title": "Senior Manager, Software Development & Engineering",
+        "role_relevant": true,
         "relevant": true,
-        "reason": "Approved title match; undisclosed preferences and eligibility remain unknown"
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "manager",
+            "field": "title",
+            "evidence": "Manager"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "onsite",
+            "field": "description",
+            "evidence": "on site"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Development Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Development Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Manager, Software Development & Engineering"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5968003958",
+        "posting_title": "Software Development Engineer in Test",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer in Test"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5977493084",
+        "posting_title": "Software Development Engineer in Test (SDET)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer in Test (SDET)"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5994772061",
+        "posting_title": "Senior Manager, Software Development & Engineering Lead (PL)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "manager",
+            "field": "title",
+            "evidence": "Manager"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "onsite",
+            "field": "description",
+            "evidence": "on site"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Manager, Software Development & Engineering Lead (PL)"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5989981270",
+        "posting_title": "Senior Software Development Engineer in Test (SDET)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Software Development Engineer in Test (SDET)"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5978996928",
+        "posting_title": "SDET- Software Developer Engineer Test - Mid-Level",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "mid",
+            "field": "title",
+            "evidence": "Mid-Level"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "hybrid",
+            "field": "description",
+            "evidence": "Hybrid"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "SDET- Software Developer Engineer Test - Mid-Level"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5994240755",
+        "posting_title": "Early Career NASA Spacecraft Flight Software Development Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Early Career NASA Spacecraft Flight Software Development Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "6000755058",
+        "posting_title": "Software Development Engineer",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Development Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Development Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5974910079",
+        "posting_title": "Software Developer Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Developer Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5999230667",
+        "posting_title": "AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "remote",
+            "field": "description",
+            "evidence": "fully remote"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5999235716",
+        "posting_title": "AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "remote",
+            "field": "description",
+            "evidence": "fully remote"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5999231817",
+        "posting_title": "AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "remote",
+            "field": "description",
+            "evidence": "fully remote"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5999230678",
+        "posting_title": "AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "remote",
+            "field": "description",
+            "evidence": "fully remote"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5999230702",
+        "posting_title": "AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "remote",
+            "field": "description",
+            "evidence": "fully remote"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5999235713",
+        "posting_title": "AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "remote",
+            "field": "description",
+            "evidence": "fully remote"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5999235839",
+        "posting_title": "AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "remote",
+            "field": "description",
+            "evidence": "fully remote"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5992874280",
+        "posting_title": "Principal, Software Development Engineer",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "principal",
+            "field": "title",
+            "evidence": "Principal"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Development Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Development Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Principal, Software Development Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5998964466",
+        "posting_title": "Principal, Software Development Engineer",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "principal",
+            "field": "title",
+            "evidence": "Principal"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Development Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Development Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Principal, Software Development Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5997949172",
+        "posting_title": "Lead Software Development Engineer",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "lead",
+            "field": "title",
+            "evidence": "Lead"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Development Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Development Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Lead Software Development Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5972736168",
+        "posting_title": "IT Software Development Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "onsite",
+            "field": "description",
+            "evidence": "on-site"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "IT Software Development Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5999138168",
+        "posting_title": "Software Development Engineer III",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Development Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Development Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer III"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5975255766",
+        "posting_title": "Principal Software Development Engineer",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "principal",
+            "field": "title",
+            "evidence": "Principal"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Development Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Development Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Principal Software Development Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5990582725",
+        "posting_title": "Strategic Software Development Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Strategic Software Development Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5988282721",
+        "posting_title": "Principal Software Development Engineer",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "principal",
+            "field": "title",
+            "evidence": "Principal"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Development Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Development Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Principal Software Development Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5998078449",
+        "posting_title": "Staff Software Development Engineer",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "staff",
+            "field": "title",
+            "evidence": "Staff"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Development Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Development Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Staff Software Development Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5969967401",
+        "posting_title": "Intern - Software Development Engineer",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "entry",
+            "field": "title",
+            "evidence": "Intern"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Development Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Development Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Intern - Software Development Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5986008626",
+        "posting_title": "Senior Systems and Software Development Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Systems and Software Development Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5971557628",
+        "posting_title": "Software Development Engineer, Workshop Studio",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer, Workshop Studio"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "6001190820",
+        "posting_title": "Software Development Engineer, Workshop Studio",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer, Workshop Studio"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5979967308",
+        "posting_title": "Software Development Engineer in Test SDET",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "hybrid",
+            "field": "description",
+            "evidence": "HYBRID"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer in Test SDET"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5998074900",
+        "posting_title": "Senior Manager, Software Development & Engineering",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "manager",
+            "field": "title",
+            "evidence": "Manager"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "onsite",
+            "field": "description",
+            "evidence": "on site"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Development Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Development Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Manager, Software Development & Engineering"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5999313865",
+        "posting_title": "Software Development Engineer 3, Resi",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "hybrid",
+            "field": "description",
+            "evidence": "Hybrid"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer 3, Resi"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5992009157",
+        "posting_title": "Software Development Engineering in Test Associate",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineering in Test Associate"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5997889802",
+        "posting_title": "Sr. Manager - Software Development Engineering",
+        "role_relevant": true,
+        "relevant": true,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "manager",
+            "field": "title",
+            "evidence": "Manager"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": "Software Development Engineer",
+        "matching_rule": "approved_title_variant",
+        "reason": "Title matches approved variant 'Software Development Engineer' after alias normalization",
+        "evidence": {
+          "field": "title",
+          "quote": "Sr. Manager - Software Development Engineering"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "6001209512",
+        "posting_title": "Senior Audio Software Development Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Audio Software Development Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5971432942",
+        "posting_title": "Software Development Engineer, ROBOTICS - 2027",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer, ROBOTICS - 2027"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5987531375",
+        "posting_title": "Senior Software Development Engineer in Test",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Software Development Engineer in Test"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5992220861",
+        "posting_title": "Software Development Engineer II, System Health",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer II, System Health"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5973565856",
+        "posting_title": "Software Development Engineer - Silicon Development Infrastructure",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer - Silicon Development Infrastructure"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5986396588",
+        "posting_title": "Software Development Engineer in Test (SDET) (on-site)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "onsite",
+            "field": "title",
+            "evidence": "on-site"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer in Test (SDET) (on-site)"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5964058551",
+        "posting_title": "Manager, Software Development Engineering, CoCounsel FDE",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "manager",
+            "field": "title",
+            "evidence": "Manager"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Manager, Software Development Engineering, CoCounsel FDE"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5966768755",
+        "posting_title": "Sr. Software Development Engineer, AWS Transform",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Sr"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Sr. Software Development Engineer, AWS Transform"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5996249858",
+        "posting_title": "Principal Software Development Engineer (AI Architecture)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "principal",
+            "field": "title",
+            "evidence": "Principal"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Principal Software Development Engineer (AI Architecture)"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5997464678",
+        "posting_title": "Principal Software Development Engineer (AI Architecture)",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "principal",
+            "field": "title",
+            "evidence": "Principal"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Principal Software Development Engineer (AI Architecture)"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "6001163642",
+        "posting_title": "Software Development Engineer III - C# and Azure",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer III - C# and Azure"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5966766929",
+        "posting_title": "NASA Embedded Sensor Software Development Engineer",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "NASA Embedded Sensor Software Development Engineer"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5991063149",
+        "posting_title": "Software Development Engineering in Test Senior Associate",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineering in Test Senior Associate"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5998074904",
+        "posting_title": "Senior Developer, SFMC and Software Development Engineering",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "senior",
+            "field": "title",
+            "evidence": "Senior"
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": "onsite",
+            "field": "description",
+            "evidence": "on site"
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Senior Developer, SFMC and Software Development Engineering"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5999248328",
+        "posting_title": "Software Development Engineer- Product Reliability Engineering",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer- Product Reliability Engineering"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
+      },
+      {
+        "posting_id": "5992068209",
+        "posting_title": "Software Development Engineer, Flex Offer Journey",
+        "role_relevant": false,
+        "relevant": false,
+        "preference_compatibility": {
+          "status": "not_requested",
+          "seniority": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "work_arrangement": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          },
+          "candidate_eligibility": {
+            "status": "not_requested",
+            "requested": "",
+            "observed": null,
+            "field": null,
+            "evidence": ""
+          }
+        },
+        "matched_title": null,
+        "matching_rule": "unresolved_title",
+        "reason": "Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively",
+        "evidence": {
+          "field": "title",
+          "quote": "Software Development Engineer, Flex Offer Journey"
+        },
+        "compared_titles": [
+          "Software Engineer",
+          "Software Development Engineer",
+          "Software Engineer Texas",
+          "Engineer - Software",
+          "Software Engineer US"
+        ]
       }
     ]
   },
   "metrics": {
-    "retrieved_count": 50,
-    "relevant_count": 48,
-    "recent_7_count": 25,
-    "recent_14_count": 36,
-    "recent_30_count": 48,
-    "distinct_employer_count": 18,
+    "retrieved_count": 100,
+    "relevant_count": 30,
+    "recent_7_count": 21,
+    "recent_14_count": 26,
+    "recent_30_count": 30,
+    "distinct_employer_count": 19,
     "top_employers": [
-      [
-        "DataAnnotation",
-        12
-      ],
-      [
-        "Housecall Pro",
-        6
-      ],
-      [
-        "IBM",
-        4
-      ],
       [
         "Judge Group, Inc.",
         4
       ],
       [
-        "dbt Labs",
-        4
+        "Housecall Pro",
+        3
       ],
       [
-        "Actalent",
+        "dbt Labs",
         3
+      ],
+      [
+        "Charles Schwab",
+        2
+      ],
+      [
+        "Cotality",
+        2
+      ],
+      [
+        "GM Financial",
+        2
       ],
       [
         "Jobot",
-        3
+        2
       ],
       [
-        "SpaceX",
-        2
+        "Actalent",
+        1
       ],
       [
         "Apex Systems",
         1
       ],
       [
-        "Charles Schwab",
+        "CVS Health",
         1
       ]
     ],
     "top_skills": [
       [
-        "python",
+        "artificial intelligence",
         2
       ],
       [
@@ -363,12 +4529,18 @@
       ]
     ],
     "salary_sample_size": 0,
-    "salary_disclosed_count": 7,
+    "salary_disclosed_count": 4,
     "salary_unknown_count": 0,
-    "pay_disclosure_share": 0.1458,
-    "analysed_count": 48,
-    "salary_ambiguous_count": 7,
-    "salary_predicted_count": 41,
+    "pay_disclosure_share": 0.1333,
+    "analysed_count": 30,
+    "role_relevant_count": 30,
+    "confirmed_preference_match_count": 0,
+    "preference_conflict_count": 0,
+    "unknown_preference_count": 0,
+    "preferences_not_requested_count": 30,
+    "analysis_as_of": "2026-12-13T19:08:31.951923+00:00",
+    "salary_ambiguous_count": 4,
+    "salary_predicted_count": 26,
     "salary_median": null,
     "salary_p25": null,
     "salary_p75": null,
@@ -377,388 +4549,366 @@
   },
   "sources": [
     {
-      "id": "5996272974",
-      "title": "Confluent - Staff Software Engineer - Infrastructure",
-      "url": "https://www.adzuna.com/land/ad/5996272974?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=96E9191A544DCEB7979027C4FDFF5A0AE27FFAC3",
-      "company": "IBM"
-    },
-    {
-      "id": "5996272986",
-      "title": "Confluent - Staff Software Engineer - Infrastructure",
-      "url": "https://www.adzuna.com/land/ad/5996272986?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=D0751045F091DA8EF7357088E0270AE12E888FC6",
-      "company": "IBM"
-    },
-    {
-      "id": "5996272924",
-      "title": "Confluent Senior Software Engineer II, Secure Compute",
-      "url": "https://www.adzuna.com/land/ad/5996272924?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=A18AE50084588ED36079498DADB5866CC11AF90C",
-      "company": "IBM"
-    },
-    {
-      "id": "5996272946",
-      "title": "Confluent Senior Software Engineer II, Secure Compute",
-      "url": "https://www.adzuna.com/land/ad/5996272946?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=94B383DE8325A9C39CCF333A8B7EE119C0489865",
-      "company": "IBM"
-    },
-    {
       "id": "5975947797",
       "title": "Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5975947797?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=552896D87FD9D60CFF2150A35E2C623E5F495EBB",
-      "company": "Jobot"
-    },
-    {
-      "id": "5983535988",
-      "title": "Mobile Software Engineer (part time work from home) - AI Trainer",
-      "url": "https://www.adzuna.com/land/ad/5983535988?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=C87B38D447ED8E72A80461AD114410A54FD4EB0A",
-      "company": "DataAnnotation"
+      "url": "https://www.adzuna.com/land/ad/5975947797?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=552896D87FD9D60CFF2150A35E2C623E5F495EBB",
+      "company": "Jobot",
+      "created": "2026-11-23T03:56:45+00:00",
+      "skill_evidence": {
+        "typescript": "TypeScript Developer | Own Full-Stack Architecture in a High-Impact Consulting Environment This Jobot Job is hosted by: Andrew Nguyen Are you a fit? Easy Apply "
+      }
     },
     {
       "id": "5989969751",
       "title": "Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5989969751?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=7522CB0DBD7D6B07E2416DC50E9E22C7F7FDC0A0",
-      "company": "Actalent"
+      "url": "https://www.adzuna.com/land/ad/5989969751?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=7522CB0DBD7D6B07E2416DC50E9E22C7F7FDC0A0",
+      "company": "Actalent",
+      "created": "2026-12-04T15:14:43+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5989970167",
       "title": "Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5989970167?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=10A2E6C3AB0F1E3E8474374F42EC187C74FE81EE",
-      "company": "Judge Group, Inc."
+      "url": "https://www.adzuna.com/land/ad/5989970167?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=10A2E6C3AB0F1E3E8474374F42EC187C74FE81EE",
+      "company": "Judge Group, Inc.",
+      "created": "2026-12-04T15:15:06+00:00",
+      "skill_evidence": {
+        "react": "red Skills: 8 years of hands-on experience with React.js development Strong knowledge of JavaScript (ES6), HTML5, and CSS3 Experience with state management libr"
+      }
     },
     {
       "id": "5998828794",
       "title": "Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5998828794?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=94C65FF69F609C78EC31D7B1F4F914E446DB4CCE",
-      "company": "Judge Group, Inc."
-    },
-    {
-      "id": "5994771972",
-      "title": "Architect Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5994771972?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=AF1B92C0B86A8918952F365EC136BD8EBE848533",
-      "company": "Housecall Pro"
-    },
-    {
-      "id": "5994772344",
-      "title": "Architect Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5994772344?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=C11A5FAE4B6AAFF39AF06DC56F21F5CA57700F16",
-      "company": "Housecall Pro"
-    },
-    {
-      "id": "5994772531",
-      "title": "Architect Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5994772531?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=1154D31C6BB683EB5C1BD2810D4DBBAD0F5B44F0",
-      "company": "Housecall Pro"
+      "url": "https://www.adzuna.com/land/ad/5998828794?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=94C65FF69F609C78EC31D7B1F4F914E446DB4CCE",
+      "company": "Judge Group, Inc.",
+      "created": "2026-12-10T21:42:31+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5996233668",
       "title": "Staff Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5996233668?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=3DEFFA7812012CFBA687245655CD15B220ED94EE",
-      "company": "dbt Labs"
+      "url": "https://www.adzuna.com/land/ad/5996233668?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=3DEFFA7812012CFBA687245655CD15B220ED94EE",
+      "company": "dbt Labs",
+      "created": "2026-12-09T11:10:59+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5996233695",
       "title": "Staff Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5996233695?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=12832A1BE2E0A10983669854E037E8375D21D6E0",
-      "company": "dbt Labs"
+      "url": "https://www.adzuna.com/land/ad/5996233695?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=12832A1BE2E0A10983669854E037E8375D21D6E0",
+      "company": "dbt Labs",
+      "created": "2026-12-09T11:10:59+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5996234394",
       "title": "Staff Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5996234394?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=24DC0CECC322AD6A8C6089A758A29CC0C62A3571",
-      "company": "dbt Labs"
+      "url": "https://www.adzuna.com/land/ad/5996234394?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=24DC0CECC322AD6A8C6089A758A29CC0C62A3571",
+      "company": "dbt Labs",
+      "created": "2026-12-09T11:11:26+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5994422570",
       "title": "Principal Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5994422570?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=63B44792F286656440A774E891C2791392ECF23C",
-      "company": "Jobot"
-    },
-    {
-      "id": "5977899075",
-      "title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
-      "url": "https://www.adzuna.com/land/ad/5977899075?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=153B563F40888775D40EC436BE14968051737FE7",
-      "company": "DataAnnotation"
-    },
-    {
-      "id": "5996234281",
-      "title": "Java Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5996234281?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=6B23EBF7B3E6CA10ED4D4CC0117ACDF812452A3F",
-      "company": "Charles Schwab"
+      "url": "https://www.adzuna.com/land/ad/5994422570?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=63B44792F286656440A774E891C2791392ECF23C",
+      "company": "Jobot",
+      "created": "2026-12-08T05:28:05+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5998542776",
       "title": "Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5998542776?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=365F9732C33AF72EE8075C593657269AE9B5D57E",
-      "company": "Apex Systems"
+      "url": "https://www.adzuna.com/land/ad/5998542776?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=365F9732C33AF72EE8075C593657269AE9B5D57E",
+      "company": "Apex Systems",
+      "created": "2026-12-10T17:37:08+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5998828680",
       "title": "Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5998828680?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=799627966D46E73F2C8FFE3963508FF72203FE4B",
-      "company": "Robert Half"
-    },
-    {
-      "id": "5978612978",
-      "title": "Mobile Software Engineer (part time work from home) - AI Trainer",
-      "url": "https://www.adzuna.com/land/ad/5978612978?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=10AA9829EBC2B01D31A9EE5E6F1A567E335E45F4",
-      "company": "DataAnnotation"
-    },
-    {
-      "id": "5978909009",
-      "title": "Mobile Software Engineer (part time work from home) - AI Trainer",
-      "url": "https://www.adzuna.com/land/ad/5978909009?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=60446E558D16335495718180565FE47BEFF6BE9A",
-      "company": "DataAnnotation"
-    },
-    {
-      "id": "5992672821",
-      "title": "3D Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5992672821?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=BEC4434FE265580E2A254113D7D7FE687B2662B4",
-      "company": "Peterson Technology Partners"
+      "url": "https://www.adzuna.com/land/ad/5998828680?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=799627966D46E73F2C8FFE3963508FF72203FE4B",
+      "company": "Robert Half",
+      "created": "2026-12-10T21:40:45+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5989969575",
       "title": "Senior Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5989969575?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=C9F6B5B40B5632C983C4DE66198C664B9C53FC70",
-      "company": "Judge Group, Inc."
+      "url": "https://www.adzuna.com/land/ad/5989969575?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=C9F6B5B40B5632C983C4DE66198C664B9C53FC70",
+      "company": "Judge Group, Inc.",
+      "created": "2026-12-04T15:14:40+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "6000488072",
       "title": "Senior Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/6000488072?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=40E9BD1EAE3B979290E007C69562293A1CB1508A",
-      "company": "Judge Group, Inc."
-    },
-    {
-      "id": "5965013914",
-      "title": "Software Engineer (Starship)",
-      "url": "https://www.adzuna.com/land/ad/5965013914?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=F6DAF363E47FA15C7D353E5A3D83E5306E3FF36A",
-      "company": "SpaceX"
-    },
-    {
-      "id": "5972180668",
-      "title": "Software Engineer (Starship)",
-      "url": "https://www.adzuna.com/land/ad/5972180668?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=B42F14E86D703C3177B6772E50F011A5F7B451D5",
-      "company": "SpaceX"
-    },
-    {
-      "id": "5991432659",
-      "title": "Specialist, Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5991432659?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=771CFC999002DF5B135616721FD5927EA0C513BF",
-      "company": "Harris Corporation"
+      "url": "https://www.adzuna.com/land/ad/6000488072?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=40E9BD1EAE3B979290E007C69562293A1CB1508A",
+      "company": "Judge Group, Inc.",
+      "created": "2026-12-11T21:45:42+00:00",
+      "skill_evidence": {
+        "aws": "ertise in Java, Spring Boot, Microservices, and AWS Cloud technologies , with a proven track record of building secure, high-performance backend systems in ente"
+      }
     },
     {
       "id": "5998727785",
       "title": "Senior Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5998727785?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=987D69E214E9461560E2FEDF23F89E709F31AF2B",
-      "company": "Eliassen Group"
-    },
-    {
-      "id": "5996789173",
-      "title": "Flight Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5996789173?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=2168D3A594D76FCD532F13B6F7DDB2ED6DEE86BE",
-      "company": "Actalent"
-    },
-    {
-      "id": "5989976910",
-      "title": "Flight Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5989976910?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=B2159C646EA3C3143A625157C7CF915E01E2D86B",
-      "company": "Actalent"
-    },
-    {
-      "id": "5982102734",
-      "title": "Data Software Engineer (part-time work from home) - AI Trainer",
-      "url": "https://www.adzuna.com/land/ad/5982102734?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=60A18AE6F3FDA0C839372D9A5C1DBC2513FDB2B7",
-      "company": "DataAnnotation"
+      "url": "https://www.adzuna.com/land/ad/5998727785?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=987D69E214E9461560E2FEDF23F89E709F31AF2B",
+      "company": "Eliassen Group",
+      "created": "2026-12-10T19:37:43+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5994772122",
       "title": "Senior Staff Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5994772122?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=8067AE7000ED22E1F99B961AA30ED77850BD9150",
-      "company": "Housecall Pro"
+      "url": "https://www.adzuna.com/land/ad/5994772122?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=8067AE7000ED22E1F99B961AA30ED77850BD9150",
+      "company": "Housecall Pro",
+      "created": "2026-12-08T11:15:53+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5994772126",
       "title": "Senior Staff Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5994772126?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=B14081EA222F3655A8E80195BA2BD0D1AD89608E",
-      "company": "Housecall Pro"
+      "url": "https://www.adzuna.com/land/ad/5994772126?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=B14081EA222F3655A8E80195BA2BD0D1AD89608E",
+      "company": "Housecall Pro",
+      "created": "2026-12-08T11:15:53+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5994772110",
       "title": "Senior Staff Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5994772110?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=97887085BEC112416DB0D24549E99616FF4F57D8",
-      "company": "Housecall Pro"
-    },
-    {
-      "id": "5988225894",
-      "title": "Senior Software Engineer, Orchestration",
-      "url": "https://www.adzuna.com/land/ad/5988225894?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=40AC158D593C42797A60AA3CA9BF05CACFA93097",
-      "company": "dbt Labs"
-    },
-    {
-      "id": "5981327295",
-      "title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
-      "url": "https://www.adzuna.com/land/ad/5981327295?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=557B6015FD3500A92472B01BC43671D60B4BD726",
-      "company": "DataAnnotation"
-    },
-    {
-      "id": "5993520265",
-      "title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
-      "url": "https://www.adzuna.com/land/ad/5993520265?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=EF5674AA729D286A9C56E9E32929CA3F7B68C0D1",
-      "company": "DataAnnotation"
-    },
-    {
-      "id": "5978616161",
-      "title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
-      "url": "https://www.adzuna.com/land/ad/5978616161?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=5A1DFD894112671BEE325210661427E3B54015B0",
-      "company": "DataAnnotation"
-    },
-    {
-      "id": "6001738481",
-      "title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
-      "url": "https://www.adzuna.com/land/ad/6001738481?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=39F947BBFE3FD11BBE44DAC9D70F06C194B36848",
-      "company": "DataAnnotation"
-    },
-    {
-      "id": "5981845576",
-      "title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
-      "url": "https://www.adzuna.com/land/ad/5981845576?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=C6C19E447818B249706260933C07DDBDFBF5E11A",
-      "company": "DataAnnotation"
-    },
-    {
-      "id": "6002259707",
-      "title": "Full-Stack Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/6002259707?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=1AEA66ED43FFF247A7D5022EA9DD7EE85BB60E02",
-      "company": "Jobot"
-    },
-    {
-      "id": "5993272932",
-      "title": "Mobile Software Engineer (part time work from home) - AI Trainer",
-      "url": "https://www.adzuna.com/land/ad/5993272932?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=7B600128E21614E44F777C38CE88E6CC8C01B638",
-      "company": "DataAnnotation"
-    },
-    {
-      "id": "5978096582",
-      "title": "Full Stack Software Engineer (part-time work from home) - AI Trainer",
-      "url": "https://www.adzuna.com/land/ad/5978096582?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=C5433A18FBE5FD1C7812F473483A8290F86901F0",
-      "company": "DataAnnotation"
+      "url": "https://www.adzuna.com/land/ad/5994772110?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=97887085BEC112416DB0D24549E99616FF4F57D8",
+      "company": "Housecall Pro",
+      "created": "2026-12-08T11:15:53+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5973258212",
       "title": "Principal Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5973258212?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=DBD7C8D24BB15C5B287B332F6911D2DB009B2900",
-      "company": "Strategic Staffing Solutions"
-    },
-    {
-      "id": "5989975507",
-      "title": "Wireless Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5989975507?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=91BA12CB8BF56908C76BBE14509DDDABC0A4688E",
-      "company": "Congensys Corp."
+      "url": "https://www.adzuna.com/land/ad/5973258212?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=DBD7C8D24BB15C5B287B332F6911D2DB009B2900",
+      "company": "Strategic Staffing Solutions",
+      "created": "2026-11-20T16:01:49+00:00",
+      "skill_evidence": {}
     },
     {
       "id": "5989973410",
       "title": "Software Engineer III",
-      "url": "https://www.adzuna.com/land/ad/5989973410?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=8221608DCD5385AC474BE04C196FDF87791101D8",
-      "company": "The Intersect Group"
+      "url": "https://www.adzuna.com/land/ad/5989973410?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=8221608DCD5385AC474BE04C196FDF87791101D8",
+      "company": "The Intersect Group",
+      "created": "2026-12-04T15:16:12+00:00",
+      "skill_evidence": {}
     },
     {
-      "id": "5989975869",
-      "title": "Wireless Software Engineer",
-      "url": "https://www.adzuna.com/land/ad/5989975869?se=IDzh7xn38RGtX7yeciEipw&utm_medium=api&utm_source=edbaa342&v=27AA98ACAAB159369298DE443D9CBF69E9BB9C9E",
-      "company": "Texnere Americas Inc"
+      "id": "5996234033",
+      "title": "Senior Manager, Software Development & Engineering",
+      "url": "https://www.adzuna.com/land/ad/5996234033?se=zJVGlCj38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=75DBCB640B00014426F0107623C4253BD673DE2F",
+      "company": "Charles Schwab",
+      "created": "2026-12-09T11:11:12+00:00",
+      "skill_evidence": {}
+    },
+    {
+      "id": "6000755058",
+      "title": "Software Development Engineer",
+      "url": "https://www.adzuna.com/details/6000755058?utm_medium=api&utm_source=edbaa342",
+      "company": "McKesson",
+      "created": "2026-12-12T01:43:20+00:00",
+      "skill_evidence": {}
+    },
+    {
+      "id": "5992874280",
+      "title": "Principal, Software Development Engineer",
+      "url": "https://www.adzuna.com/details/5992874280?utm_medium=api&utm_source=edbaa342",
+      "company": "Cotality",
+      "created": "2026-12-06T23:13:02+00:00",
+      "skill_evidence": {}
+    },
+    {
+      "id": "5998964466",
+      "title": "Principal, Software Development Engineer",
+      "url": "https://www.adzuna.com/details/5998964466?utm_medium=api&utm_source=edbaa342",
+      "company": "Cotality",
+      "created": "2026-12-10T23:20:32+00:00",
+      "skill_evidence": {}
+    },
+    {
+      "id": "5997949172",
+      "title": "Lead Software Development Engineer",
+      "url": "https://www.adzuna.com/details/5997949172?utm_medium=api&utm_source=edbaa342",
+      "company": "Thomson Reuters",
+      "created": "2026-12-10T09:05:28+00:00",
+      "skill_evidence": {}
+    },
+    {
+      "id": "5999138168",
+      "title": "Software Development Engineer III",
+      "url": "https://www.adzuna.com/details/5999138168?utm_medium=api&utm_source=edbaa342",
+      "company": "GM Financial",
+      "created": "2026-12-11T01:42:18+00:00",
+      "skill_evidence": {
+        "artificial intelligence": "Financial, it’s how we operate. From generative AI and cloud-native technologies to peer-led learning and hackathons, our tech teams are building real solutions"
+      }
+    },
+    {
+      "id": "5975255766",
+      "title": "Principal Software Development Engineer",
+      "url": "https://www.adzuna.com/details/5975255766?utm_medium=api&utm_source=edbaa342",
+      "company": "Lumen",
+      "created": "2026-11-22T11:57:05+00:00",
+      "skill_evidence": {
+        "artificial intelligence": "Lumen is the trusted network for the AI‑powered world, connecting people, data, and applications through our expansive fiber network and connected ecosystem. We"
+      }
+    },
+    {
+      "id": "5988282721",
+      "title": "Principal Software Development Engineer",
+      "url": "https://www.adzuna.com/details/5988282721?utm_medium=api&utm_source=edbaa342",
+      "company": "Oracle",
+      "created": "2026-12-03T11:48:52+00:00",
+      "skill_evidence": {}
+    },
+    {
+      "id": "5998078449",
+      "title": "Staff Software Development Engineer",
+      "url": "https://www.adzuna.com/details/5998078449?utm_medium=api&utm_source=edbaa342",
+      "company": "CVS Health",
+      "created": "2026-12-10T11:42:28+00:00",
+      "skill_evidence": {}
+    },
+    {
+      "id": "5969967401",
+      "title": "Intern - Software Development Engineer",
+      "url": "https://www.adzuna.com/details/5969967401?utm_medium=api&utm_source=edbaa342",
+      "company": "GM Financial",
+      "created": "2026-11-18T02:06:19+00:00",
+      "skill_evidence": {}
+    },
+    {
+      "id": "5998074900",
+      "title": "Senior Manager, Software Development & Engineering",
+      "url": "https://www.adzuna.com/details/5998074900?utm_medium=api&utm_source=edbaa342",
+      "company": "Charles Schwab",
+      "created": "2026-12-10T11:41:53+00:00",
+      "skill_evidence": {}
+    },
+    {
+      "id": "5997889802",
+      "title": "Sr. Manager - Software Development Engineering",
+      "url": "https://www.adzuna.com/details/5997889802?utm_medium=api&utm_source=edbaa342",
+      "company": "Toyota",
+      "created": "2026-12-10T08:21:03+00:00",
+      "skill_evidence": {}
     }
   ],
   "recommendation_reason": "Use the approved role Software Engineer; prioritize only the skills evidenced below for Texas. Obtain comparable employer-disclosed pay before recommending compensation.",
   "insights": [
     {
-      "statement": "The retrieved sample contains 48 relevant postings; 48 were posted within 30 days.",
+      "statement": "The retained analysis sample contains 30 role-relevant postings without known preference conflicts; 30 were posted within 30 days. Unknown compatibility is not a confirmed preference match.",
       "confidence": "high",
-      "evidence_count": 48,
+      "evidence_count": 30,
       "evidence_posting_ids": [
-        "5996272974",
-        "5996272986",
-        "5996272924",
-        "5996272946",
         "5975947797",
-        "5983535988",
         "5989969751",
         "5989970167",
         "5998828794",
-        "5994771972",
-        "5994772344",
-        "5994772531",
         "5996233668",
         "5996233695",
         "5996234394",
         "5994422570",
-        "5977899075",
-        "5996234281",
         "5998542776",
         "5998828680",
-        "5978612978",
-        "5978909009",
-        "5992672821",
         "5989969575",
         "6000488072",
-        "5965013914",
-        "5972180668",
-        "5991432659",
         "5998727785",
-        "5996789173",
-        "5989976910",
-        "5982102734",
         "5994772122",
         "5994772126",
         "5994772110",
-        "5988225894",
-        "5981327295",
-        "5993520265",
-        "5978616161",
-        "6001738481",
-        "5981845576",
-        "6002259707",
-        "5993272932",
-        "5978096582",
         "5973258212",
-        "5989975507",
         "5989973410",
-        "5989975869"
+        "5996234033",
+        "6000755058",
+        "5992874280",
+        "5998964466",
+        "5997949172",
+        "5999138168",
+        "5975255766",
+        "5988282721",
+        "5998078449",
+        "5969967401",
+        "5998074900",
+        "5997889802"
       ],
-      "confidence_reason": "Verified unique posting IDs and available dates; confidence applies to this sample, not market coverage."
+      "confidence_reason": "Verified unique posting IDs and available dates; confidence applies to this sample, not market coverage.",
+      "evidence_excerpts": []
     },
     {
-      "statement": "python is evidenced in 2 of 48 analysed relevant posting snippets.",
+      "statement": "artificial intelligence is evidenced in 2 of 30 analysed relevant posting snippets.",
       "confidence": "low",
       "evidence_count": 2,
       "evidence_posting_ids": [
-        "5989975507",
-        "5989975869"
+        "5975255766",
+        "5999138168"
       ],
-      "confidence_reason": "Exact supporting text; 48/48 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims."
+      "confidence_reason": "Exact supporting text; 30/30 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.",
+      "evidence_excerpts": [
+        {
+          "posting_id": "5975255766",
+          "skill": "artificial intelligence",
+          "quote": "Lumen is the trusted network for the AI‑powered world, connecting people, data, and applications through our expansive fiber network and connected ecosystem. We"
+        },
+        {
+          "posting_id": "5999138168",
+          "skill": "artificial intelligence",
+          "quote": "Financial, it’s how we operate. From generative AI and cloud-native technologies to peer-led learning and hackathons, our tech teams are building real solutions"
+        }
+      ]
     },
     {
-      "statement": "aws is evidenced in 1 of 48 analysed relevant posting snippets.",
+      "statement": "aws is evidenced in 1 of 30 analysed relevant posting snippets.",
       "confidence": "low",
       "evidence_count": 1,
       "evidence_posting_ids": [
         "6000488072"
       ],
-      "confidence_reason": "Exact supporting text; 48/48 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims."
+      "confidence_reason": "Exact supporting text; 30/30 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.",
+      "evidence_excerpts": [
+        {
+          "posting_id": "6000488072",
+          "skill": "aws",
+          "quote": "ertise in Java, Spring Boot, Microservices, and AWS Cloud technologies , with a proven track record of building secure, high-performance backend systems in ente"
+        }
+      ]
     },
     {
-      "statement": "react is evidenced in 1 of 48 analysed relevant posting snippets.",
+      "statement": "react is evidenced in 1 of 30 analysed relevant posting snippets.",
       "confidence": "low",
       "evidence_count": 1,
       "evidence_posting_ids": [
         "5989970167"
       ],
-      "confidence_reason": "Exact supporting text; 48/48 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims."
+      "confidence_reason": "Exact supporting text; 30/30 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.",
+      "evidence_excerpts": [
+        {
+          "posting_id": "5989970167",
+          "skill": "react",
+          "quote": "red Skills: 8 years of hands-on experience with React.js development Strong knowledge of JavaScript (ES6), HTML5, and CSS3 Experience with state management libr"
+        }
+      ]
     },
     {
-      "statement": "typescript is evidenced in 1 of 48 analysed relevant posting snippets.",
+      "statement": "typescript is evidenced in 1 of 30 analysed relevant posting snippets.",
       "confidence": "low",
       "evidence_count": 1,
       "evidence_posting_ids": [
         "5975947797"
       ],
-      "confidence_reason": "Exact supporting text; 48/48 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims."
+      "confidence_reason": "Exact supporting text; 30/30 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.",
+      "evidence_excerpts": [
+        {
+          "posting_id": "5975947797",
+          "skill": "typescript",
+          "quote": "TypeScript Developer | Own Full-Stack Architecture in a High-Impact Consulting Environment This Jobot Job is hosted by: Andrew Nguyen Are you a fit? Easy Apply "
+        }
+      ]
     }
   ],
   "recommendations": {
@@ -772,50 +4922,49 @@
       "sample_size": 0
     },
     "lead_skills": [
-      "python",
+      "artificial intelligence",
       "aws",
       "react",
       "typescript"
-    ]
+    ],
+    "lead_skills_confidence": "low"
   },
   "hiring_outlook": {
     "label": "Competitive",
-    "reason": "Provisional demand proxy: 48/48 recent postings and 18/48 distinct employers in this sample. Candidate supply, time-to-hire and market pay premiums are unmeasured; this is not a labour-market census.",
-    "evidence_sufficient": true
+    "reason": "Insufficient evidence for a comparative hiring outlook. Competitive is an unassessed schema placeholder, not a supported conclusion about hiring conditions. The retained analysis sample contains 30 postings across 19 employers, indicating platform-specific demand breadth. Adzuna reported 4083, 902 matching advertisements for the recorded queries; these counts include unassessed results and must not be added across overlapping searches. Posting recency is descriptive of the selected date windows, not independent evidence of unusually high demand. No comparative demand benchmark, candidate-supply, or time-to-hire evidence is available.",
+    "evidence_sufficient": false
   },
   "run_notes": {
     "questions_and_answers": [
+      "Question: What seniority level is desired? (seniority)",
+      "Question: What is the remote scope for the role? (remote_scope)",
       "Question: Which specific role or specialty are you hiring for?",
       "Answer: role=Software Engineer",
-      "Answer: country_code=us",
-      "Answer: remote_scope=candidate_location"
+      "Answer: country_code=us"
     ],
-    "postings_retrieved": 50,
-    "postings_analysed": 48,
+    "postings_retrieved": 100,
+    "postings_analysed": 30,
     "failed_batches": [
       "0",
       "1",
       "2",
       "3",
       "4",
-      "5",
-      "6",
-      "7",
-      "8",
-      "9"
+      "5"
     ],
     "assumptions": [
       "Retrieved postings are a bounded sample, not the total number of open jobs.",
-      "Unknown seniority, arrangement and candidate eligibility are retained as unknown, not inferred from user preferences.",
+      "Role relevance and preference compatibility are independent. Unknown seniority, arrangement and candidate eligibility are not confirmed matches; retained analysis includes unknowns but excludes known conflicts.",
       "Salary percentiles describe disclosed range midpoints in one currency and period; predicted and unknown-provenance pay are excluded.",
       "No currency conversion is performed. Candidate supply and time-to-hire are not measured."
     ],
     "search_changes": [
-      "Search: Software Engineer in Texas, page 1, last 30 days; returned 50, provider matching count 4078 (not additive across searches)"
+      "Search: Software Engineer in Texas, page 1, last 30 days; returned 50, provider matching count 4083 (not additive across searches)",
+      "Search: Software Development Engineer in Texas, page 1, last 30 days; returned 50, provider matching count 902 (not additive across searches)"
     ],
     "provider_errors": [
-      "Error: search stopped after partial results (budget exhaustion)",
-      "Error: search model did not complete a query; used deterministic approved first-page fallback",
+      "Error: semantic relevance evaluation unavailable after budget exhaustion",
+      "Error: semantic relevance evaluation unavailable after budget exhaustion",
       "Error: semantic relevance evaluation unavailable after budget exhaustion",
       "Error: analysis batch 0 used deterministic skill extraction after budget exhaustion",
       "Error: analysis batch 1 used deterministic skill extraction after budget exhaustion",
@@ -823,10 +4972,6 @@
       "Error: analysis batch 3 used deterministic skill extraction after budget exhaustion",
       "Error: analysis batch 4 used deterministic skill extraction after budget exhaustion",
       "Error: analysis batch 5 used deterministic skill extraction after budget exhaustion",
-      "Error: analysis batch 6 used deterministic skill extraction after budget exhaustion",
-      "Error: analysis batch 7 used deterministic skill extraction after budget exhaustion",
-      "Error: analysis batch 8 used deterministic skill extraction after budget exhaustion",
-      "Error: analysis batch 9 used deterministic skill extraction after budget exhaustion",
       "Error: brief used validated deterministic fallback after budget exhaustion"
     ]
   }
