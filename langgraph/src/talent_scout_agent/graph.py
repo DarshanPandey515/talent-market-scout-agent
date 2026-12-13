@@ -8,7 +8,8 @@ from langgraph.graph import END, START, StateGraph
 from langgraph.types import Send, interrupt
 
 from .adzuna import AdzunaClient, merge_postings
-from .analysis import SKILL_ALIASES, compute_metrics, extract_skills, is_relevant
+from .analysis import SKILL_ALIASES, compute_metrics, extract_skills
+from .context import request_context, title_variants, relevance
 from .brief import build_brief, default_summary, render_markdown
 from .providers import run_structured, search_with_model
 from .schemas import BatchAnalysis, HiringRequest, JobPosting, MarketMetrics, SearchPlan
@@ -23,6 +24,8 @@ def merge_batches(existing: list[dict], incoming: list[dict]) -> list[dict]:
 class ScoutState(TypedDict, total=False):
     run_id: str
     owner_id: str
+    raw_request: dict
+    relevance_decisions: list[dict]
     preferences: dict
     hiring_request: dict
     clarification_round_count: int
@@ -86,12 +89,17 @@ def build_graph(
         if store is None:
             return {"preferences": {}}
         saved = store.get(("preferences", state["owner_id"]), "defaults")
-        
+
         return {"preferences": saved.value if saved else {}}
 
     def assess_request(state: ScoutState) -> dict:
-        request = HiringRequest.model_validate(state["hiring_request"])
+        normalized = request_context(state["hiring_request"])
+        request = HiringRequest.model_validate(normalized)
         questions = []
+        if request.work_mode == "remote" and not request.remote_scope:
+            questions.append(
+                "Which remote market: candidate_location, employer_location, or global? (remote_scope)"
+            )
         if not request.role.strip():
             questions.append("Which role are you hiring for?")
         elif request.role.strip().lower() in {"engineer", "developer", "manager"}:
@@ -116,7 +124,11 @@ def build_graph(
             raise ValueError(
                 "The role and location are still too ambiguous after two clarification rounds"
             )
-        return {"clarification_questions": questions}
+        return {
+            "clarification_questions": questions[:3],
+            "hiring_request": normalized,
+            "raw_request": normalized["raw_request"],
+        }
 
     def ask_clarification(state: ScoutState) -> dict:
         answers = interrupt(
@@ -167,10 +179,14 @@ def build_graph(
         if not request.role.strip() or not request.location.strip() or not country:
             raise ValueError("Role, location and country are required to search")
         plan = SearchPlan(
-            title_variants=[request.role.strip()],
+            title_variants=title_variants(request.role),
             location=request.location.strip(),
             country_code=country,
-            rationale="Search the requested role in the specified market",
+            rationale="Search equivalent approved titles; retain unknown posting preferences as unknown",
+            seniority=request.seniority,
+            work_mode=request.work_mode,
+            currency=request.currency,
+            remote_scope=request.remote_scope,
         )
         return {"search_plan": plan.model_dump()}
 
@@ -219,13 +235,20 @@ def build_graph(
         }
 
     def evaluate_coverage(state: ScoutState) -> dict:
-        titles = state["search_plan"]["title_variants"]
-        relevant = [
-            posting["id"]
-            for posting in state.get("postings", [])
-            if is_relevant(JobPosting.model_validate(posting), titles)
-        ]
-        return {"relevant_posting_ids": relevant}
+        decisions = []
+        for posting in state.get("postings", []):
+            accepted, reason = relevance(
+                JobPosting.model_validate(posting), state["search_plan"]
+            )
+            decisions.append(
+                {"posting_id": posting["id"], "relevant": accepted, "reason": reason}
+            )
+        return {
+            "relevant_posting_ids": [
+                item["posting_id"] for item in decisions if item["relevant"]
+            ],
+            "relevance_decisions": decisions,
+        }
 
     def broaden_search(state: ScoutState) -> dict:
         attempt = state.get("broaden_attempt_count", 0) + 1

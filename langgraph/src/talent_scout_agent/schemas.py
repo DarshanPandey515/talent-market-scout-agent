@@ -9,7 +9,15 @@ class HiringRequest(BaseModel):
     location: str = Field(default="", max_length=120)
     country_code: str = Field(default="", pattern=r"^$|^[a-z]{2}$")
     seniority: str = ""
-    work_mode: str = ""
+    work_mode: Literal["", "any", "remote", "hybrid", "onsite"] = ""
+    currency: str = Field(default="", pattern=r"^$|^[A-Z]{3}$")
+    remote_scope: Literal["", "candidate_location", "employer_location", "global"] = ""
+    raw_request: dict = Field(default_factory=dict)
+
+    @field_validator("currency", mode="before")
+    @classmethod
+    def normalize_currency(cls, value):
+        return (value or "").strip().upper()
 
 
 class SearchPlan(BaseModel):
@@ -19,6 +27,13 @@ class SearchPlan(BaseModel):
     max_days_old: int = Field(default=30, ge=1, le=90)
     results_per_page: int = Field(default=50, ge=1, le=50)
     rationale: str = ""
+    target_postings: int = Field(default=50, ge=1, le=500)
+    seniority: str = ""
+    work_mode: str = ""
+    currency: str = ""
+    remote_scope: str = ""
+    inclusions: list[str] = Field(default_factory=list)
+    exclusions: list[str] = Field(default_factory=list)
 
     @field_validator("title_variants")
     @classmethod
@@ -37,15 +52,19 @@ class JobPosting(BaseModel):
     created: datetime | None = None
     salary_min: float | None = None
     salary_max: float | None = None
-    salary_is_predicted: bool = False
+    salary_is_predicted: bool | None = None
     salary_currency: str | None = None
     salary_period: str | None = None
     url: str = ""
+    seniority: str | None = None
+    work_mode: str | None = None
+    eligibility: str | None = None
 
 
 class PostingExtraction(BaseModel):
     posting_id: str
-    skills: list[str] = []
+    skills: list[str] = Field(default_factory=list)
+    skill_evidence: dict[str, str] = Field(default_factory=dict)
 
 
 class BatchAnalysis(BaseModel):
@@ -63,6 +82,10 @@ class MarketMetrics(BaseModel):
     top_employers: list[tuple[str, int]]
     top_skills: list[tuple[str, int]]
     salary_sample_size: int
+    salary_disclosed_count: int = 0
+    salary_unknown_count: int = 0
+    pay_disclosure_share: float = 0
+    analysed_count: int = 0
     salary_ambiguous_count: int
     salary_predicted_count: int
     salary_median: float | None
@@ -77,6 +100,7 @@ class Insight(BaseModel):
     confidence: Literal["high", "medium", "low"]
     evidence_count: int
     evidence_posting_ids: list[str]
+    confidence_reason: str = ""
 
 
 class SalaryBand(BaseModel):
@@ -94,9 +118,25 @@ class Recommendations(BaseModel):
     lead_skills: list[str]
 
 
+class BriefInterpretation(BaseModel):
+    summary: str
+    suggested_title: str
+    recommendation_reason: str
+    evidence_posting_ids: list[str]
+
+
+class RequestInterpretation(BaseModel):
+    role: str
+    title_variants: list[str] = Field(min_length=1, max_length=5)
+    inclusions: list[str] = Field(default_factory=list)
+    exclusions: list[str] = Field(default_factory=list)
+    questions: list[str] = Field(default_factory=list, max_length=3)
+
+
 class HiringOutlook(BaseModel):
     label: Literal["Favourable", "Competitive", "Hard to fill"]
     reason: str
+    evidence_sufficient: bool = False
 
 
 class RunNotes(BaseModel):
@@ -111,6 +151,11 @@ class RunNotes(BaseModel):
 
 class MarketBrief(BaseModel):
     summary: str
+    request_context: dict = Field(default_factory=dict)
+    search_context: dict = Field(default_factory=dict)
+    metrics: MarketMetrics | None = None
+    sources: list[dict] = Field(default_factory=list)
+    recommendation_reason: str = ""
     insights: list[Insight]
     recommendations: Recommendations
     hiring_outlook: HiringOutlook
