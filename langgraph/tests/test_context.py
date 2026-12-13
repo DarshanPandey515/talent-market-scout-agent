@@ -159,3 +159,34 @@ def test_reporting_preferences_cannot_become_required_job_keywords():
     )
     assert result["inclusions"] == []
     assert result["exclusions"] == []
+
+
+def test_target_and_retry_limit_remain_explicit(monkeypatch):
+    monkeypatch.setenv("MINIMUM_RELEVANT_POSTINGS", "7")
+    monkeypatch.setenv("MAX_BROADEN_ATTEMPTS", "20")
+    searches = []
+    graph = build_graph(
+        InMemorySaver(),
+        search_executor=lambda plan, budget: (searches.append(plan) or [], 1),
+    )
+    cfg = {"configurable": {"thread_id": str(uuid4())}}
+    pending = graph.invoke(
+        {
+            "hiring_request": {"role": "Data Analyst", "location": "Bangalore"},
+            "postings": [],
+        },
+        cfg,
+    )
+    assert pending["search_plan"]["target_postings"] == 7
+    result = graph.invoke(
+        Command(
+            resume={
+                "action": "edit",
+                "plan": {**pending["search_plan"], "target_postings": 12},
+            }
+        ),
+        cfg,
+    )
+    assert len(searches) == 3
+    assert result["broaden_attempt_count"] == 2
+    assert result["market_brief"]["search_context"]["target_postings"] == 12

@@ -271,6 +271,7 @@ def build_graph(
             location=request.location.strip(),
             country_code=country,
             rationale="Search equivalent approved titles; retain unknown posting preferences as unknown",
+            target_postings=int(os.getenv("MINIMUM_RELEVANT_POSTINGS", "50")),
             seniority=request.seniority,
             work_mode=request.work_mode,
             currency=request.currency,
@@ -347,6 +348,7 @@ def build_graph(
 
     def evaluate_coverage(state: ScoutState) -> dict:
         decisions = []
+        notes = []
         for posting in state.get("postings", []):
             accepted, reason = relevance(
                 JobPosting.model_validate(posting), state["search_plan"]
@@ -365,6 +367,9 @@ def build_graph(
         ):
             for offset in range(0, len(unresolved), 30):
                 if not relevance_evaluator and remaining_seconds() < 30:
+                    notes.append(
+                        "Error: unresolved relevance checks skipped to preserve analysis budget; those postings remain excluded"
+                    )
                     for item in unresolved[offset:]:
                         item["reason"] += (
                             "; semantic evaluation skipped to preserve analysis budget"
@@ -413,7 +418,11 @@ def build_graph(
                     decisions = [
                         resolved.get(item["posting_id"], item) for item in decisions
                     ]
-                except (RuntimeError, ValueError):
+                except (RuntimeError, ValueError) as error:
+                    notes.append(
+                        "Error: semantic relevance evaluation unavailable after "
+                        + failure_category(error)
+                    )
                     for item in candidates:
                         item["reason"] += (
                             "; semantic evaluation unavailable, excluded conservatively"
@@ -423,6 +432,7 @@ def build_graph(
                 item["posting_id"] for item in decisions if item["relevant"]
             ],
             "relevance_decisions": decisions,
+            "run_notes": notes,
         }
 
     def broaden_search(state: ScoutState) -> dict:
@@ -643,12 +653,9 @@ def build_graph(
         lambda state: (
             "broaden_search"
             if len(state["relevant_posting_ids"])
-            < min(
-                state["search_plan"].get("target_postings", 50),
-                int(os.getenv("MINIMUM_RELEVANT_POSTINGS", "30")),
-            )
+            < state["search_plan"].get("target_postings", 50)
             and state.get("broaden_attempt_count", 0)
-            < int(os.getenv("MAX_BROADEN_ATTEMPTS", "2"))
+            < min(2, int(os.getenv("MAX_BROADEN_ATTEMPTS", "2")))
             and state.get("adzuna_request_count", 0)
             < int(os.getenv("MAX_ADZUNA_REQUESTS_PER_RUN", "6"))
             else "dispatch_batches"
