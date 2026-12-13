@@ -8,13 +8,13 @@ Remote scope distinguishes candidate location, employer advertisement location, 
 
 A structured model proposes equivalent titles and explicit criteria. Criteria are constrained to the supplied role intent; location and currency cannot silently become inclusion keywords. Normalized title aliases run first. Unresolved title equivalence can use model evaluation with exact source quotes. Explicit preference conflicts and exclusions take precedence. Relevance decisions are retained in the report's search context.
 
-Searches retain titles, pages, age windows, returned counts, and provider matching counts. Matching counts from overlapping searches must not be summed. Retrieved unique advertisements are a sample, not the total number of jobs in a market. The target is a goal within the request and execution budgets, not a promise of complete coverage. Broadening runs at most twice and retains geography, preferences, and exclusions.
+Searches retain titles, pages, age windows, returned counts, and provider matching counts. Matching counts from overlapping searches must not be summed. Retrieved unique advertisements are a sample, not the total number of jobs in a market. The target defaults to `MINIMUM_RELEVANT_POSTINGS` when configured (otherwise 50) and can be edited before approval. The target is a goal within the request and execution budgets, not a promise of complete coverage. Broadening runs at most twice and retains geography, preferences, and exclusions.
 
 ## Skills
 
 Model extraction uses open vocabulary and requires exact supporting quotes. Aliases normalize to a canonical skill; each skill counts once per posting. Unsupported or negated requirements are rejected. Batch payloads use complete supplied snippets, with bounded posting counts. Adzuna snippets can omit requirements in full descriptions.
 
-A failed batch uses conservative explicit matching against a documented vocabulary, including common ML/GenAI technologies. This fallback cannot discover arbitrary skills; affected batches and reduced skill confidence are disclosed. It does not invalidate independently computed advertisement counts.
+An individual unsupported claim is rejected without discarding other verified skills. A failed batch uses conservative explicit matching against a documented vocabulary, including common ML/GenAI technologies. This fallback cannot discover arbitrary skills; affected batches and reduced skill confidence are disclosed. It does not invalidate independently computed advertisement counts.
 
 ## Compensation
 
@@ -44,4 +44,4 @@ JSON and Markdown derive from the same validated report. Both contain context, m
 
 ## Recovery and bounded execution
 
-The existing execution deadline, API ownership checks, duplicate-resume protection, checkpoints, and SSE persistence rules remain in force. Model calls have per-stage bounds. Search-model failure may use the approved first page through the same guarded search tool and records this fallback. API failures and exhausted budgets never authorize a broader unapproved market or an automatic repeated user request. Sanitized error categories omit credentials and model prompts.
+The existing execution deadline, API ownership checks, duplicate-resume protection, checkpoints, and SSE persistence rules remain in force. Model calls have per-stage bounds and reserve time for deterministic report finalization. Native structured output is used when the model profile supports it and no function tools are required; search retains function-tool calling. See the [Pydantic AI Groq documentation](https://pydantic.dev/docs/ai/models/groq/) for output-mode restrictions. Search-model failure may use the approved first page through the same guarded search tool and records this fallback. API failures and exhausted budgets never authorize a broader unapproved market or an automatic repeated user request. Sanitized error categories omit credentials and model prompts.
