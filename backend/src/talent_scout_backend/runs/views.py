@@ -1,13 +1,16 @@
+import logging
 import os
 import time
 from datetime import timedelta
 
 from django.db import transaction
+from django.http import StreamingHttpResponse
 from django.shortcuts import get_object_or_404
 from django.utils import timezone
 from langgraph.types import Command
 from rest_framework import status
-from rest_framework.decorators import api_view
+from rest_framework.decorators import api_view, renderer_classes
+from rest_framework.renderers import JSONRenderer
 from rest_framework.response import Response
 from talent_scout_agent.budget import execution_deadline
 from talent_scout_agent.graph import country_for_location
@@ -15,6 +18,7 @@ from talent_scout_agent.schemas import HiringRequest, SearchPlan
 
 from .models import ScoutRun, ScoutRunPosting
 from .runtime import get_graph
+from .streaming import EventStreamRenderer, encode_event, task_activity
 
 
 def owner_id(request):
@@ -51,49 +55,64 @@ def serialize_run(run):
         "result_json": run.result_json,
         "result_markdown": run.result_markdown,
         "run_notes": run.run_notes,
+        "activity": run.activity,
         "evidence": evidence,
         "error_code": run.error_code,
         "error_message": run.error_message,
     }
 
 
+def append_activity(run, event):
+    record = {
+        **event,
+        "sequence": len(run.activity) + 1,
+        "timestamp": timezone.now().isoformat(),
+    }
+    run.activity = [*run.activity, record]
+    run.save(update_fields=["activity", "updated_at"])
+    return record
+
+
 def execute(run, graph_input):
     budget_seconds = int(os.getenv("RUN_EXECUTION_BUDGET_SECONDS", "90"))
-    
     run.status = ScoutRun.Status.RUNNING
     run.started_at = run.started_at or timezone.now()
     run.lease_expires_at = timezone.now() + timedelta(seconds=budget_seconds)
     run.save(update_fields=["status", "started_at", "lease_expires_at", "updated_at"])
-    
     deadline_token = execution_deadline.set(time.monotonic() + budget_seconds)
-    
     try:
-        result = get_graph().invoke(
-            graph_input,
-            {
-                "configurable": {"thread_id": str(run.thread_id)},
-                "max_concurrency": int(os.getenv("MAX_LLM_CONCURRENCY", "3")),
-            },
-        )
+        yield "run", serialize_run(run)
+        graph = get_graph()
+        config = {
+            "configurable": {"thread_id": str(run.thread_id)},
+            "max_concurrency": int(os.getenv("MAX_LLM_CONCURRENCY", "3")),
+        }
+        result = {}
+        interrupted = []
+        for mode, data in graph.stream(
+            graph_input, config, stream_mode=["tasks", "values", "updates"]
+        ):
+            if mode == "tasks":
+                event = task_activity(data)
+                if event:
+                    yield "activity", append_activity(run, event)
+            elif mode == "values":
+                result = data
+            elif mode == "updates" and "__interrupt__" in data:
+                interrupted = data["__interrupt__"]
         run.request_data = result.get("hiring_request", run.request_data)
         run.run_notes = result.get("run_notes", [])
-        
-        interrupted = result.get("__interrupt__", [])
-        
         if interrupted:
             run.status = ScoutRun.Status.WAITING_FOR_INPUT
             run.pending_interrupt = interrupted[0].value
-        
         else:
             if not result.get("market_brief") or not result.get("brief_markdown"):
                 raise RuntimeError("Graph ended without a validated brief")
-        
             run.status = ScoutRun.Status.COMPLETED
             run.pending_interrupt = None
             run.result_json = result["market_brief"]
             run.result_markdown = result["brief_markdown"]
             run.finished_at = timezone.now()
-        
             ScoutRunPosting.objects.bulk_create(
                 [
                     ScoutRunPosting(
@@ -103,22 +122,70 @@ def execute(run, graph_input):
                 ],
                 ignore_conflicts=True,
             )
-    
-    except (TypeError, ValueError, RuntimeError, TimeoutError) as error:
+        run.save()
+    except GeneratorExit:
         run.status = ScoutRun.Status.FAILED
-        run.error_code = type(error).__name__
-        run.error_message = str(error)[:300]
+        run.pending_interrupt = None
+        run.error_code = "STREAM_DISCONNECTED"
+        run.error_message = (
+            "The connection closed before this run completed. Start a new search."
+        )
         run.finished_at = timezone.now()
-    
+        run.save()
+        raise
+    except Exception as error:
+        logging.getLogger(__name__).exception("Scout run %s failed", run.id)
+        run.status = ScoutRun.Status.FAILED
+        run.pending_interrupt = None
+        run.error_code = type(error).__name__
+        run.error_message = (
+            "The run exceeded its time limit. Start a new search."
+            if isinstance(error, TimeoutError)
+            else "The run could not complete. Start a new search."
+        )
+        run.finished_at = timezone.now()
+        run.save()
+        event = {
+            "task_id": "failure",
+            "stage": "run",
+            "node": "run",
+            "status": "failed",
+            "message": run.error_message,
+            "counts": {},
+        }
+        yield "activity", append_activity(run, event)
     finally:
         execution_deadline.reset(deadline_token)
-    
-    run.save()
-    
-    return run
+    yield (
+        "error" if run.status == ScoutRun.Status.FAILED else "result",
+        serialize_run(run),
+    )
+
+
+def execution_response(request, run, graph_input, response_status=200):
+    events = execute(run, graph_input)
+    if request.accepted_renderer.format == "sse":
+
+        def stream():
+            try:
+                for kind, payload in events:
+                    yield encode_event(kind, payload)
+            finally:
+                events.close()
+
+        response = StreamingHttpResponse(
+            stream(), content_type="text/event-stream", status=response_status
+        )
+        response["Cache-Control"] = "no-cache, no-transform"
+        response["X-Accel-Buffering"] = "no"
+        return response
+    for _ in events:
+        pass
+    return Response(serialize_run(run), status=response_status)
 
 
 @api_view(["POST"])
+@renderer_classes([JSONRenderer, EventStreamRenderer])
 def create_run(request):
     try:
         hiring_request = HiringRequest.model_validate(request.data).model_dump()
@@ -127,7 +194,8 @@ def create_run(request):
     run = ScoutRun.objects.create(
         owner_id=owner_id(request), request_data=hiring_request
     )
-    execute(
+    return execution_response(
+        request,
         run,
         {
             "run_id": str(run.id),
@@ -137,8 +205,8 @@ def create_run(request):
             "batch_analyses": [],
             "run_notes": [],
         },
+        status.HTTP_201_CREATED,
     )
-    return Response(serialize_run(run), status=status.HTTP_201_CREATED)
 
 
 @api_view(["GET"])
@@ -150,15 +218,25 @@ def get_run(request, run_id):
         and run.lease_expires_at < timezone.now()
     ):
         run.status = ScoutRun.Status.FAILED
+        run.pending_interrupt = None
         run.error_code = "STALE_RUN"
         run.error_message = (
             "The worker stopped before this run completed. Start a new run."
         )
-        run.save(update_fields=["status", "error_code", "error_message", "updated_at"])
+        run.save(
+            update_fields=[
+                "status",
+                "pending_interrupt",
+                "error_code",
+                "error_message",
+                "updated_at",
+            ]
+        )
     return Response(serialize_run(run))
 
 
 @api_view(["POST"])
+@renderer_classes([JSONRenderer, EventStreamRenderer])
 def resume_run(request, run_id):
     run = get_object_or_404(ScoutRun, id=run_id, owner_id=owner_id(request))
     if not run.pending_interrupt:
@@ -200,5 +278,4 @@ def resume_run(request, run_id):
             {"error": "Run is not waiting for input"}, status=status.HTTP_409_CONFLICT
         )
     run.refresh_from_db()
-    execute(run, Command(resume=dict(request.data)))
-    return Response(serialize_run(run))
+    return execution_response(request, run, Command(resume=dict(request.data)))
