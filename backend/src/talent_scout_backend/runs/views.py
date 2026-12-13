@@ -30,6 +30,12 @@ def serialize_run(run):
                 "id": item.source_job_id,
                 "title": item.posting.get("title"),
                 "company": item.posting.get("company"),
+                "location": item.posting.get("location"),
+                "created": item.posting.get("created"),
+                "salary_min": item.posting.get("salary_min"),
+                "salary_max": item.posting.get("salary_max"),
+                "salary_currency": item.posting.get("salary_currency"),
+                "salary_period": item.posting.get("salary_period"),
                 "url": item.posting.get("url"),
             }
             for item in run.postings.all()

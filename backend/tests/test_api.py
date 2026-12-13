@@ -16,6 +16,10 @@ def test_run_owner_and_resume(client, monkeypatch):
         "location": "Bangalore",
         "description": "Python SQL",
         "created": "2026-12-12T00:00:00+00:00",
+        "salary_min": 900000,
+        "salary_max": 1200000,
+        "salary_currency": "INR",
+        "salary_period": "year",
         "url": "https://example.com",
     }
     graph = build_graph(
@@ -47,6 +51,9 @@ def test_run_owner_and_resume(client, monkeypatch):
     )
     assert completed.status_code == 200
     assert completed.json()["status"] == "COMPLETED"
+    assert completed.json()["evidence"][0]["location"] == "Bangalore"
+    assert completed.json()["evidence"][0]["created"] == posting["created"]
+    assert completed.json()["evidence"][0]["salary_min"] == 900000
     assert (
         client.post(
             run_url + "resume/", {"action": "approve"}, content_type="application/json"
