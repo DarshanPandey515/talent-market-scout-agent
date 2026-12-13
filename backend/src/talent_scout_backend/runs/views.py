@@ -1,0 +1,198 @@
+import os
+import time
+from datetime import timedelta
+
+from django.db import transaction
+from django.shortcuts import get_object_or_404
+from django.utils import timezone
+from langgraph.types import Command
+from rest_framework import status
+from rest_framework.decorators import api_view
+from rest_framework.response import Response
+from talent_scout_agent.budget import execution_deadline
+from talent_scout_agent.graph import country_for_location
+from talent_scout_agent.schemas import HiringRequest, SearchPlan
+
+from .models import ScoutRun, ScoutRunPosting
+from .runtime import get_graph
+
+
+def owner_id(request):
+    if not request.session.session_key:
+        request.session.create()
+    return request.session.session_key
+
+
+def serialize_run(run):
+    evidence = (
+        [
+            {
+                "id": item.source_job_id,
+                "title": item.posting.get("title"),
+                "company": item.posting.get("company"),
+                "url": item.posting.get("url"),
+            }
+            for item in run.postings.all()
+        ]
+        if run.status == ScoutRun.Status.COMPLETED
+        else []
+    )
+    return {
+        "id": str(run.id),
+        "status": run.status,
+        "request": run.request_data,
+        "pending_interrupt": run.pending_interrupt,
+        "result_json": run.result_json,
+        "result_markdown": run.result_markdown,
+        "run_notes": run.run_notes,
+        "evidence": evidence,
+        "error_code": run.error_code,
+        "error_message": run.error_message,
+    }
+
+
+def execute(run, graph_input):
+    budget_seconds = int(os.getenv("RUN_EXECUTION_BUDGET_SECONDS", "90"))
+    
+    run.status = ScoutRun.Status.RUNNING
+    run.started_at = run.started_at or timezone.now()
+    run.lease_expires_at = timezone.now() + timedelta(seconds=budget_seconds)
+    run.save(update_fields=["status", "started_at", "lease_expires_at", "updated_at"])
+    
+    deadline_token = execution_deadline.set(time.monotonic() + budget_seconds)
+    
+    try:
+        result = get_graph().invoke(
+            graph_input,
+            {
+                "configurable": {"thread_id": str(run.thread_id)},
+                "max_concurrency": int(os.getenv("MAX_LLM_CONCURRENCY", "3")),
+            },
+        )
+        run.request_data = result.get("hiring_request", run.request_data)
+        run.run_notes = result.get("run_notes", [])
+        
+        interrupted = result.get("__interrupt__", [])
+        
+        if interrupted:
+            run.status = ScoutRun.Status.WAITING_FOR_INPUT
+            run.pending_interrupt = interrupted[0].value
+        
+        else:
+            if not result.get("market_brief") or not result.get("brief_markdown"):
+                raise RuntimeError("Graph ended without a validated brief")
+        
+            run.status = ScoutRun.Status.COMPLETED
+            run.pending_interrupt = None
+            run.result_json = result["market_brief"]
+            run.result_markdown = result["brief_markdown"]
+            run.finished_at = timezone.now()
+        
+            ScoutRunPosting.objects.bulk_create(
+                [
+                    ScoutRunPosting(
+                        run=run, source_job_id=posting["id"], posting=posting
+                    )
+                    for posting in result.get("postings", [])
+                ],
+                ignore_conflicts=True,
+            )
+    
+    except (TypeError, ValueError, RuntimeError, TimeoutError) as error:
+        run.status = ScoutRun.Status.FAILED
+        run.error_code = type(error).__name__
+        run.error_message = str(error)[:300]
+        run.finished_at = timezone.now()
+    
+    finally:
+        execution_deadline.reset(deadline_token)
+    
+    run.save()
+    
+    return run
+
+
+@api_view(["POST"])
+def create_run(request):
+    try:
+        hiring_request = HiringRequest.model_validate(request.data).model_dump()
+    except ValueError as error:
+        return Response({"error": str(error)}, status=status.HTTP_400_BAD_REQUEST)
+    run = ScoutRun.objects.create(
+        owner_id=owner_id(request), request_data=hiring_request
+    )
+    execute(
+        run,
+        {
+            "run_id": str(run.id),
+            "owner_id": run.owner_id,
+            "hiring_request": hiring_request,
+            "postings": [],
+            "batch_analyses": [],
+            "run_notes": [],
+        },
+    )
+    return Response(serialize_run(run), status=status.HTTP_201_CREATED)
+
+
+@api_view(["GET"])
+def get_run(request, run_id):
+    run = get_object_or_404(ScoutRun, id=run_id, owner_id=owner_id(request))
+    if (
+        run.status == ScoutRun.Status.RUNNING
+        and run.lease_expires_at
+        and run.lease_expires_at < timezone.now()
+    ):
+        run.status = ScoutRun.Status.FAILED
+        run.error_code = "STALE_RUN"
+        run.error_message = (
+            "The worker stopped before this run completed. Start a new run."
+        )
+        run.save(update_fields=["status", "error_code", "error_message", "updated_at"])
+    return Response(serialize_run(run))
+
+
+@api_view(["POST"])
+def resume_run(request, run_id):
+    run = get_object_or_404(ScoutRun, id=run_id, owner_id=owner_id(request))
+    if not run.pending_interrupt:
+        return Response(
+            {"error": "Run is not waiting for input"}, status=status.HTTP_409_CONFLICT
+        )
+    if run.pending_interrupt.get("kind") == "clarification":
+        try:
+            HiringRequest.model_validate({**run.request_data, **dict(request.data)})
+        except ValueError as error:
+            return Response({"error": str(error)}, status=status.HTTP_400_BAD_REQUEST)
+    if run.pending_interrupt.get("kind") == "plan_approval" and request.data.get(
+        "action"
+    ) not in {"approve", "edit"}:
+        return Response(
+            {"error": "Expected approve or edit action"},
+            status=status.HTTP_400_BAD_REQUEST,
+        )
+    if (
+        run.pending_interrupt
+        and run.pending_interrupt.get("kind") == "plan_approval"
+        and request.data.get("action") == "edit"
+    ):
+        try:
+            plan = SearchPlan.model_validate(request.data.get("plan"))
+            if (
+                country_for_location(plan.location)
+                and country_for_location(plan.location) != plan.country_code
+            ):
+                raise ValueError("Search plan country code conflicts with the location")
+        except ValueError as error:
+            return Response({"error": str(error)}, status=status.HTTP_400_BAD_REQUEST)
+    with transaction.atomic():
+        updated = ScoutRun.objects.filter(
+            id=run.id, status=ScoutRun.Status.WAITING_FOR_INPUT
+        ).update(status=ScoutRun.Status.RUNNING)
+    if not updated:
+        return Response(
+            {"error": "Run is not waiting for input"}, status=status.HTTP_409_CONFLICT
+        )
+    run.refresh_from_db()
+    execute(run, Command(resume=dict(request.data)))
+    return Response(serialize_run(run))

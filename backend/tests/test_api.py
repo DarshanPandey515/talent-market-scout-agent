@@ -1,0 +1,92 @@
+import pytest
+from langgraph.checkpoint.memory import InMemorySaver
+from talent_scout_agent.analysis import extract_skills
+from talent_scout_agent.graph import build_graph
+from talent_scout_agent.schemas import BatchAnalysis
+from talent_scout_backend.runs import views
+
+
+@pytest.mark.django_db
+def test_run_owner_and_resume(client, monkeypatch):
+    monkeypatch.setenv("MINIMUM_RELEVANT_POSTINGS", "1")
+    posting = {
+        "id": "1",
+        "title": "Data Analyst",
+        "company": "Example",
+        "location": "Bangalore",
+        "description": "Python SQL",
+        "created": "2026-12-12T00:00:00+00:00",
+        "url": "https://example.com",
+    }
+    graph = build_graph(
+        InMemorySaver(),
+        search_executor=lambda plan, budget: ([posting], 1),
+        summary_writer=lambda metrics: "One relevant posting was found.",
+        batch_analyzer=lambda batch_id, postings: BatchAnalysis(
+            batch_id=batch_id, extractions=[extract_skills(item) for item in postings]
+        ),
+    )
+    monkeypatch.setattr(views, "get_graph", lambda: graph)
+
+    created = client.post(
+        "/api/runs/",
+        {"role": "Data Analyst", "location": "Bangalore"},
+        content_type="application/json",
+    )
+    assert created.status_code == 201
+    run = created.json()
+    assert run["pending_interrupt"]["kind"] == "plan_approval"
+    run_url = f"/api/runs/{run['id']}/"
+    assert client.get(run_url).json()["status"] == "WAITING_FOR_INPUT"
+
+    from django.test import Client
+
+    assert Client().get(run_url).status_code == 404
+    completed = client.post(
+        run_url + "resume/", {"action": "approve"}, content_type="application/json"
+    )
+    assert completed.status_code == 200
+    assert completed.json()["status"] == "COMPLETED"
+    assert (
+        client.post(
+            run_url + "resume/", {"action": "approve"}, content_type="application/json"
+        ).status_code
+        == 409
+    )
+
+
+@pytest.mark.django_db
+def test_clarification_and_invalid_plan_edit_stay_waiting(client, monkeypatch):
+    graph = build_graph(
+        InMemorySaver(),
+        search_executor=lambda plan, budget: ([], 1),
+        summary_writer=lambda metrics: "No postings were found.",
+        batch_analyzer=lambda batch_id, postings: BatchAnalysis(
+            batch_id=batch_id, extractions=[]
+        ),
+    )
+    monkeypatch.setattr(views, "get_graph", lambda: graph)
+    created = client.post(
+        "/api/runs/",
+        {"role": "Engineer", "location": "Texas"},
+        content_type="application/json",
+    ).json()
+    assert created["pending_interrupt"]["kind"] == "clarification"
+    run_url = f"/api/runs/{created['id']}/"
+    clarified = client.post(
+        run_url + "resume/",
+        {"role": "Software Engineer"},
+        content_type="application/json",
+    ).json()
+    assert clarified["pending_interrupt"]["kind"] == "plan_approval"
+    assert client.get(run_url).json()["status"] == "WAITING_FOR_INPUT"
+    invalid = client.post(
+        run_url + "resume/",
+        {
+            "action": "edit",
+            "plan": {"title_variants": [], "location": "Texas", "country_code": "in"},
+        },
+        content_type="application/json",
+    )
+    assert invalid.status_code == 400
+    assert client.get(run_url).json()["status"] == "WAITING_FOR_INPUT"
