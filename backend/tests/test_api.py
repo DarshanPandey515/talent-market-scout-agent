@@ -118,11 +118,7 @@ def test_original_preferences_survive_get_clarification_and_plan_edit(
     url = f"/api/runs/{created['id']}/"
     assert created["request"]["raw_request"] == original
     assert created["request"]["currency"] == "INR"
-    pending = client.post(
-        url + "resume/",
-        {"remote_scope": "candidate_location"},
-        content_type="application/json",
-    ).json()
+    pending = created
     assert pending["pending_interrupt"]["plan"]["seniority"] == "senior"
     plan = {**pending["pending_interrupt"]["plan"], "currency": "USD"}
     completed = client.post(
@@ -134,5 +130,142 @@ def test_original_preferences_survive_get_clarification_and_plan_edit(
     restored = client.get(url).json()
     assert restored["request"]["raw_request"] == original
     assert restored["result_json"]["request_context"]["currency"] == "USD"
-    assert "Question:" in restored["result_markdown"]
-    assert "candidate_location" in restored["result_markdown"]
+    assert restored["result_json"]["run_notes"]["clarification_history"] == []
+    assert restored["request"]["remote_scope"] == ""
+
+
+@pytest.mark.django_db
+def test_question_ids_partial_answers_and_rejected_unasked_fields(client, monkeypatch):
+    def interpret(request):
+        questions = (
+            []
+            if request["role"] == "Accountant"
+            else [
+                {
+                    "field": field,
+                    "text": f"Clarify {field}",
+                    "reason": "Material ambiguity",
+                    "necessity": "ambiguous_meaning",
+                }
+                for field in ["role", "country_code"]
+            ]
+        )
+        return {
+            "role": request["role"],
+            "location": request["location"],
+            "country_code": "us",
+            "title_variants": [request["role"]],
+            "is_search_ready": not questions,
+            "questions": questions,
+        }
+
+    graph = build_graph(
+        InMemorySaver(),
+        request_interpreter=interpret,
+        search_executor=lambda *a: ([], 1),
+    )
+    monkeypatch.setattr(views, "get_graph", lambda: graph)
+    created = client.post(
+        "/api/runs/",
+        {"role": "Unknown", "location": "Texas"},
+        content_type="application/json",
+    ).json()
+    url = f"/api/runs/{created['id']}/"
+    items = created["pending_interrupt"]["question_items"]
+    assert (
+        client.post(
+            url + "resume/", {"seniority": "senior"}, content_type="application/json"
+        ).status_code
+        == 400
+    )
+    partial = client.post(
+        url + "resume/",
+        {"answers": {items[0]["id"]: "Accountant"}},
+        content_type="application/json",
+    ).json()
+    assert [q["id"] for q in partial["pending_interrupt"]["question_items"]] == [
+        items[1]["id"]
+    ]
+    assert client.get(url).json()["pending_interrupt"] == partial["pending_interrupt"]
+    assert (
+        client.post(
+            url + "resume/",
+            {"answers": {items[0]["id"]: "Other"}},
+            content_type="application/json",
+        ).status_code
+        == 400
+    )
+    ready = client.post(
+        url + "resume/",
+        {"answers": {items[1]["id"]: "us"}},
+        content_type="application/json",
+    ).json()
+    assert ready["pending_interrupt"]["kind"] == "plan_approval"
+    assert ready["request"]["seniority"] == ""
+
+
+@pytest.mark.django_db
+def test_retry_requires_explicit_action_and_keeps_thread(client, monkeypatch):
+    from talent_scout_backend.runs.models import ScoutRun
+
+    calls = []
+
+    def interpret(request):
+        calls.append(request)
+        if len(calls) == 1:
+            raise RuntimeError("Unavailable")
+        return {
+            "role": request["role"],
+            "location": request["location"],
+            "country_code": "us",
+            "is_search_ready": True,
+            "title_variants": [request["role"]],
+        }
+
+    graph = build_graph(
+        InMemorySaver(),
+        request_interpreter=interpret,
+        search_executor=lambda *a: ([], 1),
+    )
+    monkeypatch.setattr(views, "get_graph", lambda: graph)
+    created = client.post(
+        "/api/runs/",
+        {"role": "Accountant", "location": "Texas"},
+        content_type="application/json",
+    ).json()
+    thread = ScoutRun.objects.get(id=created["id"]).thread_id
+    url = f"/api/runs/{created['id']}/resume/"
+    assert created["pending_interrupt"]["kind"] == "interpretation_retry"
+    assert (
+        client.post(
+            url, {"action": "approve"}, content_type="application/json"
+        ).status_code
+        == 400
+    )
+    ready = client.post(
+        url, {"action": "retry"}, content_type="application/json"
+    ).json()
+    assert ready["pending_interrupt"]["kind"] == "plan_approval"
+    assert ScoutRun.objects.get(id=created["id"]).thread_id == thread
+
+
+@pytest.mark.django_db
+def test_sse_retry_interrupt_uses_same_contract(client, monkeypatch):
+    graph = build_graph(
+        InMemorySaver(),
+        request_interpreter=lambda _: (_ for _ in ()).throw(
+            RuntimeError("private prompt secret")
+        ),
+        search_executor=lambda *a: ([], 1),
+    )
+    monkeypatch.setattr(views, "get_graph", lambda: graph)
+    response = client.post(
+        "/api/runs/",
+        {"role": "Unfamiliar", "location": "Texas"},
+        content_type="application/json",
+        HTTP_ACCEPT="text/event-stream",
+    )
+    body = b"".join(response.streaming_content).decode()
+    assert "interpretation_retry" in body and "unknown" in body
+    assert "private prompt secret" not in body
+    assert "event: result" in body
