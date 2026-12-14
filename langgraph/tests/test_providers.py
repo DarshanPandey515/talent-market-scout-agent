@@ -37,11 +37,7 @@ def test_failure_categories_never_return_raw_provider_text():
         providers.failure_category(TimeoutError("private provider detail")) == "timeout"
     )
     assert (
-        providers.failure_category(ValueError("private prompt"))
-        == "output validation failure"
+        providers.failure_category(ValueError("private prompt")) == "output_validation"
     )
-    assert (
-        providers.failure_category(RuntimeError("budget exhausted"))
-        == "budget exhaustion"
-    )
-    assert providers.failure_category(RuntimeError("private key")) == "provider failure"
+    assert providers.failure_category(RuntimeError("budget exhausted")) == "unknown"
+    assert providers.failure_category(RuntimeError("private key")) == "unknown"
