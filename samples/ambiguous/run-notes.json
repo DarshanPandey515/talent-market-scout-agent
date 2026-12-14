@@ -1,41 +1,125 @@
 {
+  "execution_trace": [
+    {
+      "thread_id": "ef3efbe0-78c1-49d5-8826-8cc0a05feba7",
+      "kind": "clarification",
+      "category": null,
+      "questions": [
+        {
+          "field": "role",
+          "text": "What specific discipline or function does the Engineer role refer to?",
+          "reason": "Role 'Engineer' is ambiguous across multiple disciplines.",
+          "necessity": "required_field",
+          "answer_unresolved": false,
+          "id": "q1-role",
+          "round": 1,
+          "status": "pending",
+          "answer": null,
+          "answer_history": []
+        },
+        {
+          "field": "country_code",
+          "text": "What is the ISO country code for the location?",
+          "reason": "Country code not specified.",
+          "necessity": "required_field",
+          "answer_unresolved": false,
+          "id": "q1-country_code",
+          "round": 1,
+          "status": "pending",
+          "answer": null,
+          "answer_history": []
+        }
+      ]
+    },
+    {
+      "thread_id": "ef3efbe0-78c1-49d5-8826-8cc0a05feba7",
+      "action": "Command(resume)",
+      "answers": {
+        "q1-role": "Software Engineer",
+        "q1-country_code": "us"
+      }
+    },
+    {
+      "thread_id": "ef3efbe0-78c1-49d5-8826-8cc0a05feba7",
+      "kind": "plan_approval",
+      "category": null,
+      "questions": []
+    },
+    {
+      "thread_id": "ef3efbe0-78c1-49d5-8826-8cc0a05feba7",
+      "action": "Command(resume)",
+      "approval": true
+    }
+  ],
+  "clarification_history": [
+    {
+      "field": "role",
+      "text": "What specific discipline or function does the Engineer role refer to?",
+      "reason": "Role 'Engineer' is ambiguous across multiple disciplines.",
+      "necessity": "required_field",
+      "answer_unresolved": false,
+      "id": "q1-role",
+      "round": 1,
+      "status": "answered",
+      "answer": "Software Engineer",
+      "answer_history": [
+        "Software Engineer"
+      ]
+    },
+    {
+      "field": "country_code",
+      "text": "What is the ISO country code for the location?",
+      "reason": "Country code not specified.",
+      "necessity": "required_field",
+      "answer_unresolved": false,
+      "id": "q1-country_code",
+      "round": 1,
+      "status": "answered",
+      "answer": "us",
+      "answer_history": [
+        "us"
+      ]
+    }
+  ],
   "questions_and_answers": [
-    "Question: What seniority level is desired? (seniority)",
-    "Question: What is the remote scope for the role? (remote_scope)",
-    "Question: Which specific role or specialty are you hiring for?",
-    "Answer: role=Software Engineer",
-    "Answer: country_code=us"
+    "Question [q1-role]: What specific discipline or function does the Engineer role refer to?",
+    "Answer [q1-role]: Software Engineer",
+    "Question [q1-country_code]: What is the ISO country code for the location?",
+    "Answer [q1-country_code]: us"
   ],
   "postings_retrieved": 100,
-  "postings_analysed": 30,
+  "postings_analysed": 29,
   "failed_batches": [
     "0",
     "1",
     "2",
-    "3",
     "4",
     "5"
   ],
   "assumptions": [
+    "Assumption: Insufficient evidence for a comparative hiring outlook. Competitive is an unassessed schema placeholder, not a supported conclusion about hiring conditions. The retained analysis sample contains 29 postings across 15 employers, indicating platform-specific demand breadth. Adzuna reported 4038, 6056 matching advertisements for the recorded queries; these counts include unassessed results and must not be added across overlapping searches. Posting recency is descriptive of the selected date windows, not independent evidence of unusually high demand. No comparative demand benchmark, candidate-supply, or time-to-hire evidence is available.",
     "Retrieved postings are a bounded sample, not the total number of open jobs.",
     "Role relevance and preference compatibility are independent. Unknown seniority, arrangement and candidate eligibility are not confirmed matches; retained analysis includes unknowns but excludes known conflicts.",
     "Salary percentiles describe disclosed range midpoints in one currency and period; predicted and unknown-provenance pay are excluded.",
-    "No currency conversion is performed. Candidate supply and time-to-hire are not measured."
+    "No currency conversion is performed. Candidate supply and time-to-hire are not measured.",
+    "Target of 30 relevant postings was not reached; analysis uses available evidence."
   ],
   "search_changes": [
-    "Search: Software Engineer in Texas, page 1, last 30 days; returned 50, provider matching count 4083 (not additive across searches)",
-    "Search: Software Development Engineer in Texas, page 1, last 30 days; returned 50, provider matching count 902 (not additive across searches)"
+    "Search: Software Engineer in Texas, page 1, last 30 days; returned 50, provider matching count 4038 (not additive across searches)",
+    "Search: expanded age window to 60 days",
+    "Search: Software Engineer in Texas, page 1, last 60 days; returned 50, provider matching count 6056 (not additive across searches)",
+    "Search: Software Engineer in Texas, page 2, last 60 days; returned 50, provider matching count 6056 (not additive across searches)"
   ],
   "provider_errors": [
-    "Error: semantic relevance evaluation unavailable after budget exhaustion",
-    "Error: semantic relevance evaluation unavailable after budget exhaustion",
-    "Error: semantic relevance evaluation unavailable after budget exhaustion",
-    "Error: analysis batch 0 used deterministic skill extraction after budget exhaustion",
-    "Error: analysis batch 1 used deterministic skill extraction after budget exhaustion",
-    "Error: analysis batch 2 used deterministic skill extraction after budget exhaustion",
-    "Error: analysis batch 3 used deterministic skill extraction after budget exhaustion",
-    "Error: analysis batch 4 used deterministic skill extraction after budget exhaustion",
-    "Error: analysis batch 5 used deterministic skill extraction after budget exhaustion",
-    "Error: brief used validated deterministic fallback after budget exhaustion"
+    "Error: semantic relevance evaluation unavailable after timeout",
+    "Error: semantic relevance evaluation unavailable after timeout",
+    "Error: semantic relevance evaluation unavailable after timeout",
+    "Error: analysis batch 0 used deterministic skill extraction after timeout",
+    "Error: analysis batch 1 used deterministic skill extraction after timeout",
+    "Error: analysis batch 2 rejected 15 unsupported skill claims; retained independently validated skills",
+    "Error: analysis batch 4 used deterministic skill extraction after timeout",
+    "Error: analysis batch 5 rejected 5 unsupported skill claims; retained independently validated skills",
+    "Error: skill classification unavailable after timeout; unclassified terms are not recommended",
+    "Error: brief used validated deterministic fallback after output_validation"
   ]
 }

@@ -1,6 +1,6 @@
 # Talent market brief
 
-For Software Engineer in Texas: The retrieved sample contains 30 role-relevant postings among 100 unique postings; 30 remain for analysis after known preference conflicts are excluded. Of these, 30 were posted within 30 days; 19 employers appear in the retained relevant analysis sample. No comparable disclosed salary band is available.
+For Software Engineer in Texas: The retrieved sample contains 29 role-relevant postings among 100 unique postings; 29 remain for analysis after known preference conflicts are excluded. Of these, 24 were posted within 30 days; 15 employers appear in the retained relevant analysis sample. No comparable disclosed salary band is available.
 
 ## Hiring context
 
@@ -16,128 +16,181 @@ For Software Engineer in Texas: The retrieved sample contains 30 role-relevant p
 ## Market evidence
 
 - Retrieved unique postings: 100
-- Role-relevant postings before preference conflicts: 30
-- Retained analysis sample (unknown compatibility included): 30
+- Role-relevant postings before preference conflicts: 29
+- Retained analysis sample (unknown compatibility included): 29
 - Confirmed preference matches: 0
 - Preference conflicts among role-relevant postings: 0
 - Unknown preference compatibility among role-relevant postings: 0
-- Role-relevant postings with no preferences requested: 30
-- Recency calculated as of: 2026-12-13T19:08:31.951923+00:00
-- Posted in 7 / 14 / 30 days: 21 / 26 / 30
-- Distinct employers in the retained analysis sample: 19
-- Top employers: Judge Group, Inc. (4), Housecall Pro (3), dbt Labs (3), Charles Schwab (2), Cotality (2), GM Financial (2), Jobot (2), Actalent (1), Apex Systems (1), CVS Health (1)
-- Employer-disclosed pay: 4/30 (13.3%)
-- Comparable salary: Insufficient comparable salary data (n=0; 4 ambiguous, 26 predicted, 0 unknown provenance)
+- Role-relevant postings with no preferences requested: 29
+- Recency calculated as of: 2026-12-14T08:47:16.985482+00:00
+- Posted in 7 / 14 / 30 days: 15 / 20 / 24
+- Distinct employers in the retained analysis sample: 15
+- Top employers: Judge Group, Inc. (6), Apex Systems (3), Housecall Pro (3), Maximus Inc. (3), dbt Labs (3), Jobot (2), AGM Tech Solutions, LLC (1), Actalent (1), Career Soft Solutions Inc (1), Discover Financial Services (1)
+- Employer-disclosed pay: 2/29 (6.9%)
+- Comparable salary: Insufficient comparable salary data (n=0; 2 ambiguous, 27 predicted, 0 unknown provenance)
 
 ## Insights
 
-- The retained analysis sample contains 30 role-relevant postings without known preference conflicts; 30 were posted within 30 days. Unknown compatibility is not a confirmed preference match. Confidence: high; evidence: 30 posting IDs (5975947797, 5989969751, 5989970167, 5998828794, 5996233668, 5996233695, 5996234394, 5994422570, 5998542776, 5998828680, 5989969575, 6000488072, 5998727785, 5994772122, 5994772126, 5994772110, 5973258212, 5989973410, 5996234033, 6000755058, 5992874280, 5998964466, 5997949172, 5999138168, 5975255766, 5988282721, 5998078449, 5969967401, 5998074900, 5997889802). Verified unique posting IDs and available dates; confidence applies to this sample, not market coverage.
-- artificial intelligence is evidenced in 2 of 30 analysed relevant posting snippets. Confidence: low; evidence: 2 posting IDs (5975255766, 5999138168). Exact supporting text; 30/30 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.
-- aws is evidenced in 1 of 30 analysed relevant posting snippets. Confidence: low; evidence: 1 posting IDs (6000488072). Exact supporting text; 30/30 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.
-- react is evidenced in 1 of 30 analysed relevant posting snippets. Confidence: low; evidence: 1 posting IDs (5989970167). Exact supporting text; 30/30 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.
-- typescript is evidenced in 1 of 30 analysed relevant posting snippets. Confidence: low; evidence: 1 posting IDs (5975947797). Exact supporting text; 30/30 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.
+- The retained analysis sample contains 29 role-relevant postings without known preference conflicts; 24 were posted within 30 days. Unknown compatibility is not a confirmed preference match. Confidence: medium; evidence: 29 posting IDs (5975947797, 5989969751, 5989970167, 5998828794, 5996234394, 5996233668, 5996233695, 5994422570, 5977494866, 5996370863, 5998542776, 5998828680, 5989969575, 6000488072, 5998727785, 5994772122, 5994772126, 5994772110, 5973258212, 5952541740, 5953335389, 5953315281, 5953316538, 5989973410, 5977571764, 5998415936, 5998405533, 5989976703, 5948638285). Verified unique posting IDs and available dates; confidence applies to this sample, not market coverage.
+- react is evidenced in 2 of 29 analysed relevant posting snippets. Confidence: low; evidence: 2 posting IDs (5977571764, 5989970167). Exact supporting text; 29/29 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.
+- automation is evidenced in 1 of 29 analysed relevant posting snippets. Confidence: low; evidence: 1 posting IDs (5998727785). Exact supporting text; 29/29 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.
+- c++ is evidenced in 1 of 29 analysed relevant posting snippets. Confidence: low; evidence: 1 posting IDs (5998542776). Exact supporting text; 29/29 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.
+- cloud-based solutions is evidenced in 1 of 29 analysed relevant posting snippets. Confidence: low; evidence: 1 posting IDs (5998727785). Exact supporting text; 29/29 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.
+- cloud-native is evidenced in 1 of 29 analysed relevant posting snippets. Confidence: low; evidence: 1 posting IDs (6000488072). Exact supporting text; 29/29 relevant postings analysed. Some batches required fallback or rejection of unsupported skill claims.
 
 ## Recommendation
 
 - Suggested title: Software Engineer
-- Lead skills (low confidence): artificial intelligence, aws, react, typescript
-- Salary band: Insufficient comparable salary data (n=0; 4 ambiguous, 26 predicted, 0 unknown provenance)
+- Lead skills (low confidence): Insufficient evidence
+- Salary band: Insufficient comparable salary data (n=0; 2 ambiguous, 27 predicted, 0 unknown provenance)
 - Rationale: Use the approved role Software Engineer; prioritize only the skills evidenced below for Texas. Obtain comparable employer-disclosed pay before recommending compensation.
-- Hiring outlook: Competitive. Insufficient evidence for a comparative hiring outlook. Competitive is an unassessed schema placeholder, not a supported conclusion about hiring conditions. The retained analysis sample contains 30 postings across 19 employers, indicating platform-specific demand breadth. Adzuna reported 4083, 902 matching advertisements for the recorded queries; these counts include unassessed results and must not be added across overlapping searches. Posting recency is descriptive of the selected date windows, not independent evidence of unusually high demand. No comparative demand benchmark, candidate-supply, or time-to-hire evidence is available.
+- Hiring outlook: Hiring difficulty unassessed. Insufficient comparable market and candidate-supply data; hiring difficulty remains unassessed.
 - Outlook evidence sufficient: no
 
 ## Run notes
 
 - Postings retrieved: 100
-- Postings analysed: 30
-- Degraded analysis batches: 0, 1, 2, 3, 4, 5
+- Postings analysed: 29
+- Degraded analysis batches: 0, 1, 2, 4, 5
 
 ### Clarification history
 
-- Question: What seniority level is desired? (seniority)
-- Question: What is the remote scope for the role? (remote_scope)
-- Question: Which specific role or specialty are you hiring for?
-- Answer: role=Software Engineer
-- Answer: country_code=us
+- Question [q1-role]: What specific discipline or function does the Engineer role refer to?
+- Answer [q1-role]: Software Engineer
+- Question [q1-country_code]: What is the ISO country code for the location?
+- Answer [q1-country_code]: us
 
 ### Search changes
 
-- Search: Software Engineer in Texas, page 1, last 30 days; returned 50, provider matching count 4083 (not additive across searches)
-- Search: Software Development Engineer in Texas, page 1, last 30 days; returned 50, provider matching count 902 (not additive across searches)
+- Search: Software Engineer in Texas, page 1, last 30 days; returned 50, provider matching count 4038 (not additive across searches)
+- Search: expanded age window to 60 days
+- Search: Software Engineer in Texas, page 1, last 60 days; returned 50, provider matching count 6056 (not additive across searches)
+- Search: Software Engineer in Texas, page 2, last 60 days; returned 50, provider matching count 6056 (not additive across searches)
 
 ### Assumptions and limitations
 
+- Assumption: Insufficient evidence for a comparative hiring outlook. Competitive is an unassessed schema placeholder, not a supported conclusion about hiring conditions. The retained analysis sample contains 29 postings across 15 employers, indicating platform-specific demand breadth. Adzuna reported 4038, 6056 matching advertisements for the recorded queries; these counts include unassessed results and must not be added across overlapping searches. Posting recency is descriptive of the selected date windows, not independent evidence of unusually high demand. No comparative demand benchmark, candidate-supply, or time-to-hire evidence is available.
 - Retrieved postings are a bounded sample, not the total number of open jobs.
 - Role relevance and preference compatibility are independent. Unknown seniority, arrangement and candidate eligibility are not confirmed matches; retained analysis includes unknowns but excludes known conflicts.
 - Salary percentiles describe disclosed range midpoints in one currency and period; predicted and unknown-provenance pay are excluded.
 - No currency conversion is performed. Candidate supply and time-to-hire are not measured.
+- Target of 30 relevant postings was not reached; analysis uses available evidence.
 
 ### Processing failures
 
-- Error: semantic relevance evaluation unavailable after budget exhaustion
-- Error: semantic relevance evaluation unavailable after budget exhaustion
-- Error: semantic relevance evaluation unavailable after budget exhaustion
-- Error: analysis batch 0 used deterministic skill extraction after budget exhaustion
-- Error: analysis batch 1 used deterministic skill extraction after budget exhaustion
-- Error: analysis batch 2 used deterministic skill extraction after budget exhaustion
-- Error: analysis batch 3 used deterministic skill extraction after budget exhaustion
-- Error: analysis batch 4 used deterministic skill extraction after budget exhaustion
-- Error: analysis batch 5 used deterministic skill extraction after budget exhaustion
-- Error: brief used validated deterministic fallback after budget exhaustion
+- Error: semantic relevance evaluation unavailable after timeout
+- Error: semantic relevance evaluation unavailable after timeout
+- Error: semantic relevance evaluation unavailable after timeout
+- Error: analysis batch 0 used deterministic skill extraction after timeout
+- Error: analysis batch 1 used deterministic skill extraction after timeout
+- Error: analysis batch 2 rejected 15 unsupported skill claims; retained independently validated skills
+- Error: analysis batch 4 used deterministic skill extraction after timeout
+- Error: analysis batch 5 rejected 5 unsupported skill claims; retained independently validated skills
+- Error: skill classification unavailable after timeout; unclassified terms are not recommended
+- Error: brief used validated deterministic fallback after output_validation
+
+## Skill classification
+
+- react: unknown; 2 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- automation: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- c++: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- cloud-based solutions: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- cloud-native: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- cross-functional teams: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- distributed software: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- efficiency: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- enterprise applications: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- high-performance backend: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- java: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- large-scale web applications: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- legacy applications: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- microsoft 365: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- platform governance: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- power platform: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- sharepoint online: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- software systems: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- technical lead: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- typescript: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- user support: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+- workflow solutions: unknown; 1 postings; extraction confidence low; classification confidence low; recommendation eligible: False
+
+## Clarification records
+
+- q1-role (role): What specific discipline or function does the Engineer role refer to? Status: answered; answer: Software Engineer; reason: Role 'Engineer' is ambiguous across multiple disciplines.
+- q1-country_code (country_code): What is the ISO country code for the location? Status: answered; answer: us; reason: Country code not specified.
+
+## Verification execution trace
+
+- {"thread_id": "ef3efbe0-78c1-49d5-8826-8cc0a05feba7", "kind": "clarification", "category": null, "questions": [{"field": "role", "text": "What specific discipline or function does the Engineer role refer to?", "reason": "Role 'Engineer' is ambiguous across multiple disciplines.", "necessity": "required_field", "answer_unresolved": false, "id": "q1-role", "round": 1, "status": "pending", "answer": null, "answer_history": []}, {"field": "country_code", "text": "What is the ISO country code for the location?", "reason": "Country code not specified.", "necessity": "required_field", "answer_unresolved": false, "id": "q1-country_code", "round": 1, "status": "pending", "answer": null, "answer_history": []}]}
+- {"thread_id": "ef3efbe0-78c1-49d5-8826-8cc0a05feba7", "action": "Command(resume)", "answers": {"q1-role": "Software Engineer", "q1-country_code": "us"}}
+- {"thread_id": "ef3efbe0-78c1-49d5-8826-8cc0a05feba7", "kind": "plan_approval", "category": null, "questions": []}
+- {"thread_id": "ef3efbe0-78c1-49d5-8826-8cc0a05feba7", "action": "Command(resume)", "approval": true}
 
 ## Sources
 
-- 5975947797: Software Engineer (Jobot) — posted 2026-11-23T03:56:45+00:00 — https://www.adzuna.com/land/ad/5975947797?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=552896D87FD9D60CFF2150A35E2C623E5F495EBB
+- 5975947797: Software Engineer (Jobot) — posted 2026-11-23T03:56:45+00:00 — https://www.adzuna.com/land/ad/5975947797?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=552896D87FD9D60CFF2150A35E2C623E5F495EBB
   - typescript: 'TypeScript Developer | Own Full-Stack Architecture in a High-Impact Consulting Environment This Jobot Job is hosted by: Andrew Nguyen Are you a fit? Easy Apply '
-- 5989969751: Software Engineer (Actalent) — posted 2026-12-04T15:14:43+00:00 — https://www.adzuna.com/land/ad/5989969751?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=7522CB0DBD7D6B07E2416DC50E9E22C7F7FDC0A0
-- 5989970167: Software Engineer (Judge Group, Inc.) — posted 2026-12-04T15:15:06+00:00 — https://www.adzuna.com/land/ad/5989970167?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=10A2E6C3AB0F1E3E8474374F42EC187C74FE81EE
+- 5989969751: Software Engineer (Actalent) — posted 2026-12-04T15:14:43+00:00 — https://www.adzuna.com/land/ad/5989969751?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=7522CB0DBD7D6B07E2416DC50E9E22C7F7FDC0A0
+- 5989970167: Software Engineer (Judge Group, Inc.) — posted 2026-12-04T15:15:06+00:00 — https://www.adzuna.com/land/ad/5989970167?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=10A2E6C3AB0F1E3E8474374F42EC187C74FE81EE
   - react: 'red Skills: 8 years of hands-on experience with React.js development Strong knowledge of JavaScript (ES6), HTML5, and CSS3 Experience with state management libr'
-- 5998828794: Software Engineer (Judge Group, Inc.) — posted 2026-12-10T21:42:31+00:00 — https://www.adzuna.com/land/ad/5998828794?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=94C65FF69F609C78EC31D7B1F4F914E446DB4CCE
-- 5996233668: Staff Software Engineer (dbt Labs) — posted 2026-12-09T11:10:59+00:00 — https://www.adzuna.com/land/ad/5996233668?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=3DEFFA7812012CFBA687245655CD15B220ED94EE
-- 5996233695: Staff Software Engineer (dbt Labs) — posted 2026-12-09T11:10:59+00:00 — https://www.adzuna.com/land/ad/5996233695?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=12832A1BE2E0A10983669854E037E8375D21D6E0
-- 5996234394: Staff Software Engineer (dbt Labs) — posted 2026-12-09T11:11:26+00:00 — https://www.adzuna.com/land/ad/5996234394?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=24DC0CECC322AD6A8C6089A758A29CC0C62A3571
-- 5994422570: Principal Software Engineer (Jobot) — posted 2026-12-08T05:28:05+00:00 — https://www.adzuna.com/land/ad/5994422570?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=63B44792F286656440A774E891C2791392ECF23C
-- 5998542776: Software Engineer (Apex Systems) — posted 2026-12-10T17:37:08+00:00 — https://www.adzuna.com/land/ad/5998542776?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=365F9732C33AF72EE8075C593657269AE9B5D57E
-- 5998828680: Software Engineer (Robert Half) — posted 2026-12-10T21:40:45+00:00 — https://www.adzuna.com/land/ad/5998828680?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=799627966D46E73F2C8FFE3963508FF72203FE4B
-- 5989969575: Senior Software Engineer (Judge Group, Inc.) — posted 2026-12-04T15:14:40+00:00 — https://www.adzuna.com/land/ad/5989969575?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=C9F6B5B40B5632C983C4DE66198C664B9C53FC70
-- 6000488072: Senior Software Engineer (Judge Group, Inc.) — posted 2026-12-11T21:45:42+00:00 — https://www.adzuna.com/land/ad/6000488072?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=40E9BD1EAE3B979290E007C69562293A1CB1508A
-  - aws: 'ertise in Java, Spring Boot, Microservices, and AWS Cloud technologies , with a proven track record of building secure, high-performance backend systems in ente'
-- 5998727785: Senior Software Engineer (Eliassen Group) — posted 2026-12-10T19:37:43+00:00 — https://www.adzuna.com/land/ad/5998727785?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=987D69E214E9461560E2FEDF23F89E709F31AF2B
-- 5994772122: Senior Staff Software Engineer (Housecall Pro) — posted 2026-12-08T11:15:53+00:00 — https://www.adzuna.com/land/ad/5994772122?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=8067AE7000ED22E1F99B961AA30ED77850BD9150
-- 5994772126: Senior Staff Software Engineer (Housecall Pro) — posted 2026-12-08T11:15:53+00:00 — https://www.adzuna.com/land/ad/5994772126?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=B14081EA222F3655A8E80195BA2BD0D1AD89608E
-- 5994772110: Senior Staff Software Engineer (Housecall Pro) — posted 2026-12-08T11:15:53+00:00 — https://www.adzuna.com/land/ad/5994772110?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=97887085BEC112416DB0D24549E99616FF4F57D8
-- 5973258212: Principal Software Engineer (Strategic Staffing Solutions) — posted 2026-11-20T16:01:49+00:00 — https://www.adzuna.com/land/ad/5973258212?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=DBD7C8D24BB15C5B287B332F6911D2DB009B2900
-- 5989973410: Software Engineer III (The Intersect Group) — posted 2026-12-04T15:16:12+00:00 — https://www.adzuna.com/land/ad/5989973410?se=fGKPkij38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=8221608DCD5385AC474BE04C196FDF87791101D8
-- 5996234033: Senior Manager, Software Development & Engineering (Charles Schwab) — posted 2026-12-09T11:11:12+00:00 — https://www.adzuna.com/land/ad/5996234033?se=zJVGlCj38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=75DBCB640B00014426F0107623C4253BD673DE2F
-- 6000755058: Software Development Engineer (McKesson) — posted 2026-12-12T01:43:20+00:00 — https://www.adzuna.com/details/6000755058?utm_medium=api&utm_source=edbaa342
-- 5992874280: Principal, Software Development Engineer (Cotality) — posted 2026-12-06T23:13:02+00:00 — https://www.adzuna.com/details/5992874280?utm_medium=api&utm_source=edbaa342
-- 5998964466: Principal, Software Development Engineer (Cotality) — posted 2026-12-10T23:20:32+00:00 — https://www.adzuna.com/details/5998964466?utm_medium=api&utm_source=edbaa342
-- 5997949172: Lead Software Development Engineer (Thomson Reuters) — posted 2026-12-10T09:05:28+00:00 — https://www.adzuna.com/details/5997949172?utm_medium=api&utm_source=edbaa342
-- 5999138168: Software Development Engineer III (GM Financial) — posted 2026-12-11T01:42:18+00:00 — https://www.adzuna.com/details/5999138168?utm_medium=api&utm_source=edbaa342
-  - artificial intelligence: 'Financial, it’s how we operate. From generative AI and cloud-native technologies to peer-led learning and hackathons, our tech teams are building real solutions'
-- 5975255766: Principal Software Development Engineer (Lumen) — posted 2026-11-22T11:57:05+00:00 — https://www.adzuna.com/details/5975255766?utm_medium=api&utm_source=edbaa342
-  - artificial intelligence: 'Lumen is the trusted network for the AI‑powered world, connecting people, data, and applications through our expansive fiber network and connected ecosystem. We'
-- 5988282721: Principal Software Development Engineer (Oracle) — posted 2026-12-03T11:48:52+00:00 — https://www.adzuna.com/details/5988282721?utm_medium=api&utm_source=edbaa342
-- 5998078449: Staff Software Development Engineer (CVS Health) — posted 2026-12-10T11:42:28+00:00 — https://www.adzuna.com/details/5998078449?utm_medium=api&utm_source=edbaa342
-- 5969967401: Intern - Software Development Engineer (GM Financial) — posted 2026-11-18T02:06:19+00:00 — https://www.adzuna.com/details/5969967401?utm_medium=api&utm_source=edbaa342
-- 5998074900: Senior Manager, Software Development & Engineering (Charles Schwab) — posted 2026-12-10T11:41:53+00:00 — https://www.adzuna.com/details/5998074900?utm_medium=api&utm_source=edbaa342
-- 5997889802: Sr. Manager - Software Development Engineering (Toyota) — posted 2026-12-10T08:21:03+00:00 — https://www.adzuna.com/details/5997889802?utm_medium=api&utm_source=edbaa342
+- 5998828794: Software Engineer (Judge Group, Inc.) — posted 2026-12-10T21:42:31+00:00 — https://www.adzuna.com/land/ad/5998828794?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=94C65FF69F609C78EC31D7B1F4F914E446DB4CCE
+- 5996234394: Staff Software Engineer (dbt Labs) — posted 2026-12-09T11:11:26+00:00 — https://www.adzuna.com/land/ad/5996234394?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=24DC0CECC322AD6A8C6089A758A29CC0C62A3571
+- 5996233668: Staff Software Engineer (dbt Labs) — posted 2026-12-09T11:10:59+00:00 — https://www.adzuna.com/land/ad/5996233668?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=3DEFFA7812012CFBA687245655CD15B220ED94EE
+- 5996233695: Staff Software Engineer (dbt Labs) — posted 2026-12-09T11:10:59+00:00 — https://www.adzuna.com/land/ad/5996233695?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=12832A1BE2E0A10983669854E037E8375D21D6E0
+- 5994422570: Principal Software Engineer (Jobot) — posted 2026-12-08T05:28:05+00:00 — https://www.adzuna.com/land/ad/5994422570?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=63B44792F286656440A774E891C2791392ECF23C
+- 5977494866: Software Engineer (Career Soft Solutions Inc) — posted 2026-11-24T14:20:29+00:00 — https://www.adzuna.com/land/ad/5977494866?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=216C86F6CB5D8FEF1621AC922FBECDC5DE6FA8A3
+- 5996370863: Software Engineer (Percient Inc.) — posted 2026-12-09T13:34:18+00:00 — https://www.adzuna.com/land/ad/5996370863?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=AAB8C321DCE5FD5D0CD6FA66D0FA96A8503F2C34
+- 5998542776: Software Engineer (Apex Systems) — posted 2026-12-10T17:37:08+00:00 — https://www.adzuna.com/land/ad/5998542776?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=365F9732C33AF72EE8075C593657269AE9B5D57E
+  - c++: 'perations. The ideal candidate will have strong C++ development experience, a background working with legacy applications, and the ability to independently anal'
+  - legacy applications: 'velopment experience, a background working with legacy applications, and the ability to independently analyze and modernize complex software systems with limite'
+  - software systems: ' to independently analyze and modernize complex software systems with limited documentation. Respon…'
+- 5998828680: Software Engineer (Robert Half) — posted 2026-12-10T21:40:45+00:00 — https://www.adzuna.com/land/ad/5998828680?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=799627966D46E73F2C8FFE3963508FF72203FE4B
+  - sharepoint online: ' This Long-term Contract position will focus on SharePoint Online administration, platform governance, user support, and the development of practical workflow s'
+  - microsoft 365: "loper to support and enhance the organization's Microsoft 365 collaboration environment in McKinney, Texas. This Long-term Contract position will focus on Share"
+  - power platform: 'velopment of practical workflow solutions using Power Platform tools. The role also partners with internal stakeholders to improve usability, maintain complianc'
+  - workflow solutions: ' user support, and the development of practical workflow solutions using Power Platform tools. The role also partners with internal stakeholders to improve usab'
+  - platform governance: 'will focus on SharePoint Online administration, platform governance, user support, and the development of practical workflow solutions using Power Platform tool'
+  - user support: 'int Online administration, platform governance, user support, and the development of practical workflow solutions using Power Platform tools. The role also part'
+- 5989969575: Senior Software Engineer (Judge Group, Inc.) — posted 2026-12-04T15:14:40+00:00 — https://www.adzuna.com/land/ad/5989969575?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=C9F6B5B40B5632C983C4DE66198C664B9C53FC70
+  - technical lead: ' currently seeking a Senior Software Engineer / Technical Lead Location: Austin, TX or Dallas, TX (Hybrid 4 days a week Onsite) Employment Type: Contract-to-Hir'
+  - distributed software: 'll architect, develop, and deliver high-volume, distributed software solutions that power core financial …'
+- 6000488072: Senior Software Engineer (Judge Group, Inc.) — posted 2026-12-11T21:45:42+00:00 — https://www.adzuna.com/land/ad/6000488072?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=40E9BD1EAE3B979290E007C69562293A1CB1508A
+  - java: 'e ideal candidate will have strong expertise in Java, Spring Boot, Microservices, and AWS Cloud technologies , with a proven track record of building secure, hi'
+  - cloud-native: 'neers to design, develop, and support scalable, cloud-native enterprise applications. The ideal candidate will have strong expertise in Java, Spring Boot, Micro'
+  - enterprise applications: 'gn, develop, and support scalable, cloud-native enterprise applications. The ideal candidate will have strong expertise in Java, Spring Boot, Microservices, and'
+  - high-performance backend: ' with a proven track record of building secure, high-performance backend systems in enterprise environments. This role requires hands-on development experienc…'
+- 5998727785: Senior Software Engineer (Eliassen Group) — posted 2026-12-10T19:37:43+00:00 — https://www.adzuna.com/land/ad/5998727785?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=987D69E214E9461560E2FEDF23F89E709F31AF2B
+  - large-scale web applications: 'will be developing, optimizing, and maintaining large-scale web applications supporting Fidelity managed accounts. You will be collaborating with cross-function'
+  - cloud-based solutions: 'ating with cross-functional teams, implementing cloud-based solutions, and driving automation to enhance efficiency and user experience. Join us in delivering i'
+  - automation: 'implementing cloud-based solutions, and driving automation to enhance efficiency and user experience. Join us in delivering innovative technology solutions that'
+  - cross-functional teams: 'anaged accounts. You will be collaborating with cross-functional teams, implementing cloud-based solutions, and driving automation to enhance efficiency and use'
+  - efficiency: 'ed solutions, and driving automation to enhance efficiency and user experience. Join us in delivering innovative technology solutions that empower advisors and '
+- 5994772122: Senior Staff Software Engineer (Housecall Pro) — posted 2026-12-08T11:15:53+00:00 — https://www.adzuna.com/land/ad/5994772122?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=8067AE7000ED22E1F99B961AA30ED77850BD9150
+- 5994772126: Senior Staff Software Engineer (Housecall Pro) — posted 2026-12-08T11:15:53+00:00 — https://www.adzuna.com/land/ad/5994772126?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=B14081EA222F3655A8E80195BA2BD0D1AD89608E
+- 5994772110: Senior Staff Software Engineer (Housecall Pro) — posted 2026-12-08T11:15:53+00:00 — https://www.adzuna.com/land/ad/5994772110?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=97887085BEC112416DB0D24549E99616FF4F57D8
+- 5973258212: Principal Software Engineer (Strategic Staffing Solutions) — posted 2026-11-20T16:01:49+00:00 — https://www.adzuna.com/land/ad/5973258212?se=iuav25r38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=DBD7C8D24BB15C5B287B332F6911D2DB009B2900
+- 5952541740: Senior Software Engineer (Judge Group, Inc.) — posted 2026-11-03T23:48:03+00:00 — https://www.adzuna.com/land/ad/5952541740?se=XuLs2Jr38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=7013DB6DA512E8D6887B04C1F6A3C77F1A58BA3F
+- 5953335389: Senior Software Engineering Manager (Maximus Inc.) — posted 2026-11-04T13:09:16+00:00 — https://www.adzuna.com/land/ad/5953335389?se=iuav25r38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=481086E22AD40D1A631DF8DFBCF9A54ABFB20BDF
+- 5953315281: Senior Software Engineering Manager (Maximus Inc.) — posted 2026-11-04T12:54:17+00:00 — https://www.adzuna.com/land/ad/5953315281?se=iuav25r38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=3386044A478DC699903E880098B5F7F6755E1412
+- 5953316538: Senior Software Engineering Manager (Maximus Inc.) — posted 2026-11-04T12:54:39+00:00 — https://www.adzuna.com/land/ad/5953316538?se=iuav25r38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=5E373669C0B56B17B552C711285B2CA901FAC33E
+- 5989973410: Software Engineer III (The Intersect Group) — posted 2026-12-04T15:16:12+00:00 — https://www.adzuna.com/land/ad/5989973410?se=iuav25r38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=8221608DCD5385AC474BE04C196FDF87791101D8
+- 5977571764: Software Engineer Lead (AGM Tech Solutions, LLC) — posted 2026-11-24T16:26:14+00:00 — https://www.adzuna.com/land/ad/5977571764?se=iuav25r38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=D2862A589CEC93F582AC9ECCD7E63046DA7A9693
+  - react: 'e / NoSQL databases CI/CD, Git & DevOps Angular/React is a plus Flowable / BPMN experience preferred Strong technical leadership, communication, and mentoring s'
+- 5998415936: Lead Software Engineer (Apex Systems) — posted 2026-12-10T15:39:50+00:00 — https://www.adzuna.com/land/ad/5998415936?se=iuav25r38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=420B5F97BC4DF77DE678B94678257936BB0F8319
+- 5998405533: Sr Software Engineer (Apex Systems) — posted 2026-12-10T15:36:52+00:00 — https://www.adzuna.com/land/ad/5998405533?se=iuav25r38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=98A72480C8DA2333576451513422CCBBD3B5DF11
+- 5989976703: Software Engineer (Mid-Level) (Judge Group, Inc.) — posted 2026-12-04T15:17:31+00:00 — https://www.adzuna.com/land/ad/5989976703?se=iuav25r38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=C212A706AA76CF4AF1595686847FF62EA482B131
+- 5948638285: Senior Director Software Engineering - CTO (Discover Financial Services) — posted 2026-11-01T00:42:20+00:00 — https://www.adzuna.com/land/ad/5948638285?se=iuav25r38RGSCe0hnxOY1A&utm_medium=api&utm_source=edbaa342&v=C1D29410AF4F1EC02F9449CFFF61DA49EA70CF2D
 
 ## Relevance decisions
 
-- 5996272986: Confluent - Staff Software Engineer - Infrastructure; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Confluent - Staff Software Engineer - Infrastructure'
-  - seniority: not_requested; evidence: Staff
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
 - 5996272974: Confluent - Staff Software Engineer - Infrastructure; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
   - title evidence: 'Confluent - Staff Software Engineer - Infrastructure'
   - seniority: not_requested; evidence: Staff
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5996272924: Confluent Senior Software Engineer II, Secure Compute; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Confluent Senior Software Engineer II, Secure Compute'
-  - seniority: not_requested; evidence: Senior
+- 5996272986: Confluent - Staff Software Engineer - Infrastructure; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Confluent - Staff Software Engineer - Infrastructure'
+  - seniority: not_requested; evidence: Staff
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
 - 5996272946: Confluent Senior Software Engineer II, Secure Compute; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
@@ -150,8 +203,28 @@ For Software Engineer in Texas: The retrieved sample contains 30 role-relevant p
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
+- 5994174524: Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Software Engineer (part-time work from home) - AI Trainer'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
 - 5975947797: Software Engineer; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
   - title evidence: 'Software Engineer'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5977898563: Data Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Data Software Engineer (part-time work from home) - AI Trainer'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5977900144: Full Stack Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Full Stack Software Engineer (part-time work from home) - AI Trainer'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5977580773: Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Software Engineer (part-time work from home) - AI Trainer'
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
@@ -170,12 +243,7 @@ For Software Engineer in Texas: The retrieved sample contains 30 role-relevant p
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5982537547: Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Engineer (part-time work from home) - AI Trainer'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5977898917: Full Stack Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+- 5977899075: Full Stack Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
   - title evidence: 'Full Stack Software Engineer (part-time work from home) - AI Trainer'
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
@@ -195,17 +263,17 @@ For Software Engineer in Texas: The retrieved sample contains 30 role-relevant p
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
+- 5996234394: Staff Software Engineer; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
+  - title evidence: 'Staff Software Engineer'
+  - seniority: not_requested; evidence: Staff
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
 - 5996233668: Staff Software Engineer; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
   - title evidence: 'Staff Software Engineer'
   - seniority: not_requested; evidence: Staff
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
 - 5996233695: Staff Software Engineer; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
-  - title evidence: 'Staff Software Engineer'
-  - seniority: not_requested; evidence: Staff
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5996234394: Staff Software Engineer; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
   - title evidence: 'Staff Software Engineer'
   - seniority: not_requested; evidence: Staff
   - work_arrangement: not_requested; evidence: not disclosed
@@ -220,6 +288,31 @@ For Software Engineer in Texas: The retrieved sample contains 30 role-relevant p
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: on site
   - candidate_eligibility: not_requested; evidence: not disclosed
+- 5982913948: Mobile Software Engineer (part time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Mobile Software Engineer (part time work from home) - AI Trainer'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5977494866: Software Engineer; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
+  - title evidence: 'Software Engineer'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5978612496: Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Software Engineer (part-time work from home) - AI Trainer'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5996370863: Software Engineer; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
+  - title evidence: 'Software Engineer'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5977577067: Mobile Software Engineer (part time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Mobile Software Engineer (part time work from home) - AI Trainer'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
 - 5998542776: Software Engineer; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
   - title evidence: 'Software Engineer'
   - seniority: not_requested; evidence: not disclosed
@@ -230,23 +323,23 @@ For Software Engineer in Texas: The retrieved sample contains 30 role-relevant p
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5978612978: Mobile Software Engineer (part time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Mobile Software Engineer (part time work from home) - AI Trainer'
+- 5981327295: Full Stack Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Full Stack Software Engineer (part-time work from home) - AI Trainer'
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5978909009: Mobile Software Engineer (part time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Mobile Software Engineer (part time work from home) - AI Trainer'
+- 5982115249: Full Stack Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Full Stack Software Engineer (part-time work from home) - AI Trainer'
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5979125278: Mobile Software Engineer (part time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Mobile Software Engineer (part time work from home) - AI Trainer'
+- 5982103521: Full Stack Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Full Stack Software Engineer (part-time work from home) - AI Trainer'
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5978103258: Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Engineer (part-time work from home) - AI Trainer'
+- 5992724184: Full Stack Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Full Stack Software Engineer (part-time work from home) - AI Trainer'
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
@@ -263,11 +356,6 @@ For Software Engineer in Texas: The retrieved sample contains 30 role-relevant p
 - 6000488072: Senior Software Engineer; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
   - title evidence: 'Senior Software Engineer'
   - seniority: not_requested; evidence: Senior
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5965013914: Software Engineer (Starship); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Engineer (Starship)'
-  - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
 - 5972180668: Software Engineer (Starship); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
@@ -295,11 +383,6 @@ For Software Engineer in Texas: The retrieved sample contains 30 role-relevant p
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5982102734: Data Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Data Software Engineer (part-time work from home) - AI Trainer'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
 - 5994772122: Senior Staff Software Engineer; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
   - title evidence: 'Senior Staff Software Engineer'
   - seniority: not_requested; evidence: Staff
@@ -320,33 +403,8 @@ For Software Engineer in Texas: The retrieved sample contains 30 role-relevant p
   - seniority: not_requested; evidence: Senior
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5981327295: Full Stack Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Full Stack Software Engineer (part-time work from home) - AI Trainer'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5978616161: Full Stack Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Full Stack Software Engineer (part-time work from home) - AI Trainer'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5981845576: Full Stack Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Full Stack Software Engineer (part-time work from home) - AI Trainer'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5993520265: Full Stack Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Full Stack Software Engineer (part-time work from home) - AI Trainer'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 6001738481: Full Stack Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Full Stack Software Engineer (part-time work from home) - AI Trainer'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5996474462: Full Stack Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Full Stack Software Engineer (part-time work from home) - AI Trainer'
+- 5979075444: Mobile Software Engineer (part time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Mobile Software Engineer (part time work from home) - AI Trainer'
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
@@ -360,6 +418,11 @@ For Software Engineer in Texas: The retrieved sample contains 30 role-relevant p
   - seniority: not_requested; evidence: Lead
   - work_arrangement: not_requested; evidence: on site
   - candidate_eligibility: not_requested; evidence: not disclosed
+- 5978096582: Full Stack Software Engineer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Full Stack Software Engineer (part-time work from home) - AI Trainer'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
 - 5973258212: Principal Software Engineer; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
   - title evidence: 'Principal Software Engineer'
   - seniority: not_requested; evidence: Principal
@@ -370,259 +433,254 @@ For Software Engineer in Texas: The retrieved sample contains 30 role-relevant p
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
+- 5960758520: Embedded Software Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Embedded Software Engineer'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5954920193: Software Engineer, Manufacturing; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Software Engineer, Manufacturing'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5965013914: Software Engineer (Starship); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Software Engineer (Starship)'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5952541740: Senior Software Engineer; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
+  - title evidence: 'Senior Software Engineer'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: Hybrid
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5953335389: Senior Software Engineering Manager; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
+  - title evidence: 'Senior Software Engineering Manager'
+  - seniority: not_requested; evidence: Manager
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5953315281: Senior Software Engineering Manager; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
+  - title evidence: 'Senior Software Engineering Manager'
+  - seniority: not_requested; evidence: Manager
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5953316538: Senior Software Engineering Manager; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
+  - title evidence: 'Senior Software Engineering Manager'
+  - seniority: not_requested; evidence: Manager
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
 - 5989973410: Software Engineer III; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
   - title evidence: 'Software Engineer III'
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5996234033: Senior Manager, Software Development & Engineering; role relevant: True; retained for analysis: True; matched variant: Software Development Engineer; rule: approved_title_variant; Title matches approved variant 'Software Development Engineer' after alias normalization
-  - title evidence: 'Senior Manager, Software Development & Engineering'
-  - seniority: not_requested; evidence: Manager
-  - work_arrangement: not_requested; evidence: on site
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5968003958: Software Development Engineer in Test; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Development Engineer in Test'
+- 5989975869: Wireless Software Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Wireless Software Engineer'
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5977493084: Software Development Engineer in Test (SDET); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Development Engineer in Test (SDET)'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5994772061: Senior Manager, Software Development & Engineering Lead (PL); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Senior Manager, Software Development & Engineering Lead (PL)'
-  - seniority: not_requested; evidence: Manager
-  - work_arrangement: not_requested; evidence: on site
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5989981270: Senior Software Development Engineer in Test (SDET); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Senior Software Development Engineer in Test (SDET)'
-  - seniority: not_requested; evidence: Senior
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5978996928: SDET- Software Developer Engineer Test - Mid-Level; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'SDET- Software Developer Engineer Test - Mid-Level'
-  - seniority: not_requested; evidence: Mid-Level
-  - work_arrangement: not_requested; evidence: Hybrid
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5994240755: Early Career NASA Spacecraft Flight Software Development Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Early Career NASA Spacecraft Flight Software Development Engineer'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 6000755058: Software Development Engineer; role relevant: True; retained for analysis: True; matched variant: Software Development Engineer; rule: approved_title_variant; Title matches approved variant 'Software Development Engineer' after alias normalization
-  - title evidence: 'Software Development Engineer'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5974910079: Software Developer Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Developer Engineer'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5999230667: AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: fully remote
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5999235716: AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: fully remote
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5999231817: AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: fully remote
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5999230678: AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: fully remote
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5999230702: AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: fully remote
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5999235713: AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: fully remote
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5999235839: AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'AI Coding Tools Expert Contributor - Software Developers & Engineers (Remote, Freelance)'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: fully remote
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5992874280: Principal, Software Development Engineer; role relevant: True; retained for analysis: True; matched variant: Software Development Engineer; rule: approved_title_variant; Title matches approved variant 'Software Development Engineer' after alias normalization
-  - title evidence: 'Principal, Software Development Engineer'
-  - seniority: not_requested; evidence: Principal
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5998964466: Principal, Software Development Engineer; role relevant: True; retained for analysis: True; matched variant: Software Development Engineer; rule: approved_title_variant; Title matches approved variant 'Software Development Engineer' after alias normalization
-  - title evidence: 'Principal, Software Development Engineer'
-  - seniority: not_requested; evidence: Principal
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5997949172: Lead Software Development Engineer; role relevant: True; retained for analysis: True; matched variant: Software Development Engineer; rule: approved_title_variant; Title matches approved variant 'Software Development Engineer' after alias normalization
-  - title evidence: 'Lead Software Development Engineer'
+- 5977571764: Software Engineer Lead; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
+  - title evidence: 'Software Engineer Lead'
   - seniority: not_requested; evidence: Lead
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5972736168: IT Software Development Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'IT Software Development Engineer'
+- 5998415936: Lead Software Engineer; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
+  - title evidence: 'Lead Software Engineer'
+  - seniority: not_requested; evidence: Lead
+  - work_arrangement: not_requested; evidence: Remote Role
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5998545403: LabVIEW Software Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'LabVIEW Software Engineer'
   - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: on-site
+  - work_arrangement: not_requested; evidence: On-site
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5999138168: Software Development Engineer III; role relevant: True; retained for analysis: True; matched variant: Software Development Engineer; rule: approved_title_variant; Title matches approved variant 'Software Development Engineer' after alias normalization
-  - title evidence: 'Software Development Engineer III'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5975255766: Principal Software Development Engineer; role relevant: True; retained for analysis: True; matched variant: Software Development Engineer; rule: approved_title_variant; Title matches approved variant 'Software Development Engineer' after alias normalization
-  - title evidence: 'Principal Software Development Engineer'
-  - seniority: not_requested; evidence: Principal
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5990582725: Strategic Software Development Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Strategic Software Development Engineer'
+- 5993735106: Wireless Software Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Wireless Software Engineer'
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5988282721: Principal Software Development Engineer; role relevant: True; retained for analysis: True; matched variant: Software Development Engineer; rule: approved_title_variant; Title matches approved variant 'Software Development Engineer' after alias normalization
-  - title evidence: 'Principal Software Development Engineer'
-  - seniority: not_requested; evidence: Principal
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5998078449: Staff Software Development Engineer; role relevant: True; retained for analysis: True; matched variant: Software Development Engineer; rule: approved_title_variant; Title matches approved variant 'Software Development Engineer' after alias normalization
-  - title evidence: 'Staff Software Development Engineer'
-  - seniority: not_requested; evidence: Staff
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5969967401: Intern - Software Development Engineer; role relevant: True; retained for analysis: True; matched variant: Software Development Engineer; rule: approved_title_variant; Title matches approved variant 'Software Development Engineer' after alias normalization
-  - title evidence: 'Intern - Software Development Engineer'
-  - seniority: not_requested; evidence: Intern
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5986008626: Senior Systems and Software Development Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Senior Systems and Software Development Engineer'
-  - seniority: not_requested; evidence: Senior
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5971557628: Software Development Engineer, Workshop Studio; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Development Engineer, Workshop Studio'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 6001190820: Software Development Engineer, Workshop Studio; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Development Engineer, Workshop Studio'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5979967308: Software Development Engineer in Test SDET; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Development Engineer in Test SDET'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: HYBRID
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5998074900: Senior Manager, Software Development & Engineering; role relevant: True; retained for analysis: True; matched variant: Software Development Engineer; rule: approved_title_variant; Title matches approved variant 'Software Development Engineer' after alias normalization
-  - title evidence: 'Senior Manager, Software Development & Engineering'
-  - seniority: not_requested; evidence: Manager
-  - work_arrangement: not_requested; evidence: on site
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5999313865: Software Development Engineer 3, Resi; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Development Engineer 3, Resi'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: Hybrid
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5992009157: Software Development Engineering in Test Associate; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Development Engineering in Test Associate'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5997889802: Sr. Manager - Software Development Engineering; role relevant: True; retained for analysis: True; matched variant: Software Development Engineer; rule: approved_title_variant; Title matches approved variant 'Software Development Engineer' after alias normalization
-  - title evidence: 'Sr. Manager - Software Development Engineering'
-  - seniority: not_requested; evidence: Manager
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 6001209512: Senior Audio Software Development Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Senior Audio Software Development Engineer'
-  - seniority: not_requested; evidence: Senior
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5971432942: Software Development Engineer, ROBOTICS - 2027; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Development Engineer, ROBOTICS - 2027'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5987531375: Senior Software Development Engineer in Test; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Senior Software Development Engineer in Test'
-  - seniority: not_requested; evidence: Senior
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5992220861: Software Development Engineer II, System Health; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Development Engineer II, System Health'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5973565856: Software Development Engineer - Silicon Development Infrastructure; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Development Engineer - Silicon Development Infrastructure'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5986396588: Software Development Engineer in Test (SDET) (on-site); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Development Engineer in Test (SDET) (on-site)'
-  - seniority: not_requested; evidence: not disclosed
-  - work_arrangement: not_requested; evidence: on-site
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5964058551: Manager, Software Development Engineering, CoCounsel FDE; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Manager, Software Development Engineering, CoCounsel FDE'
-  - seniority: not_requested; evidence: Manager
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5966768755: Sr. Software Development Engineer, AWS Transform; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Sr. Software Development Engineer, AWS Transform'
+- 5998405533: Sr Software Engineer; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
+  - title evidence: 'Sr Software Engineer'
   - seniority: not_requested; evidence: Sr
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5996249858: Principal Software Development Engineer (AI Architecture); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Principal Software Development Engineer (AI Architecture)'
-  - seniority: not_requested; evidence: Principal
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5997464678: Principal Software Development Engineer (AI Architecture); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Principal Software Development Engineer (AI Architecture)'
-  - seniority: not_requested; evidence: Principal
-  - work_arrangement: not_requested; evidence: not disclosed
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 6001163642: Software Development Engineer III - C# and Azure; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Development Engineer III - C# and Azure'
+- 5989978241: Wireless Software Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Wireless Software Engineer'
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5966766929: NASA Embedded Sensor Software Development Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'NASA Embedded Sensor Software Development Engineer'
+- 6000213353: AWS Software Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'AWS Software Engineer'
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5991063149: Software Development Engineering in Test Senior Associate; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Development Engineering in Test Senior Associate'
+- 5981138323: Software Engineer, Flight Software (Starship); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Software Engineer, Flight Software (Starship)'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5973283854: Software Engineer, Design Software (Starship); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Software Engineer, Design Software (Starship)'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5982681805: Mobile Software Engineer (part time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Mobile Software Engineer (part time work from home) - AI Trainer'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5990067124: Lead, Software Engineering (Embedded); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Lead, Software Engineering (Embedded)'
+  - seniority: not_requested; evidence: Lead
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5989976703: Software Engineer (Mid-Level); role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
+  - title evidence: 'Software Engineer (Mid-Level)'
+  - seniority: not_requested; evidence: Mid-Level
+  - work_arrangement: not_requested; evidence: Hybrid
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5948392070: Software Engineer | Aerospace & Defense; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Software Engineer | Aerospace & Defense'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5990076580: Specialist, Software Engineering (Embedded); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Specialist, Software Engineering (Embedded)'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5990076612: Senior Associate Software Engineering; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Senior Associate Software Engineering'
   - seniority: not_requested; evidence: Senior
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5998074904: Senior Developer, SFMC and Software Development Engineering; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Senior Developer, SFMC and Software Development Engineering'
-  - seniority: not_requested; evidence: Senior
-  - work_arrangement: not_requested; evidence: on site
-  - candidate_eligibility: not_requested; evidence: not disclosed
-- 5999248328: Software Development Engineer- Product Reliability Engineering; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Development Engineer- Product Reliability Engineering'
+- 5989978863: GNC Software Engineer (Starship); role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'GNC Software Engineer (Starship)'
   - seniority: not_requested; evidence: not disclosed
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
-- 5992068209: Software Development Engineer, Flex Offer Journey; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
-  - title evidence: 'Software Development Engineer, Flex Offer Journey'
+- 5973283770: Principal Application Software Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Principal Application Software Engineer'
+  - seniority: not_requested; evidence: Principal
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5982147581: Principal Propulsion Software Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Principal Propulsion Software Engineer'
+  - seniority: not_requested; evidence: Principal
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5998729090: Specialist, GNC Software Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Specialist, GNC Software Engineer'
   - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5977597160: Senior Associate, Software Engineering; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Senior Associate, Software Engineering'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5989973342: Principal Platform Software Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Principal Platform Software Engineer'
+  - seniority: not_requested; evidence: Principal
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5936669244: Software Engineer - Charles Schwab; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Software Engineer - Charles Schwab'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5977596739: Senior Specialist, Software Engineering; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Senior Specialist, Software Engineering'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5948638285: Senior Director Software Engineering - CTO; role relevant: True; retained for analysis: True; matched variant: Software Engineer; rule: approved_title_variant; Title matches approved variant 'Software Engineer' after alias normalization
+  - title evidence: 'Senior Director Software Engineering - CTO'
+  - seniority: not_requested; evidence: CTO
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5993502107: Principal Software Engineer - Search Infra; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Principal Software Engineer - Search Infra'
+  - seniority: not_requested; evidence: Principal
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5993502164: Principal Software Engineer - Search Infra; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Principal Software Engineer - Search Infra'
+  - seniority: not_requested; evidence: Principal
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5993502432: Principal Software Engineer - Search Infra; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Principal Software Engineer - Search Infra'
+  - seniority: not_requested; evidence: Principal
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5983861164: Senior Principal Software Engineer, Ruby; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Senior Principal Software Engineer, Ruby'
+  - seniority: not_requested; evidence: Principal
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5989981226: Network Automation Software Engineer or Telecom OSS/BSS Software Engineer; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Network Automation Software Engineer or Telecom OSS/BSS Software Engineer'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5983862005: Senior Software Engineer, AI Platform; role relevant: False; retained for analysis: False; matched variant: none; rule: unresolved_title; Title does not match an approved equivalent role; semantic evaluation unavailable, excluded conservatively
+  - title evidence: 'Senior Software Engineer, AI Platform'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5993502122: Principal Software Engineer - Vector Search; role relevant: False; retained for analysis: False; matched variant: none; rule: semantic_role_equivalence; Adjacent or unrelated role is not an approved equivalent: Principal title higher seniority than target
+  - title evidence: 'Principal Software Engineer - Vector Search'
+  - seniority: not_requested; evidence: Principal
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5993502929: Principal Software Engineer - Vector Search; role relevant: False; retained for analysis: False; matched variant: none; rule: semantic_role_equivalence; Adjacent or unrelated role is not an approved equivalent: Principal title higher seniority than target
+  - title evidence: 'Principal Software Engineer - Vector Search'
+  - seniority: not_requested; evidence: Principal
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5993502139: Principal Software Engineer - Vector Search; role relevant: False; retained for analysis: False; matched variant: none; rule: semantic_role_equivalence; Adjacent or unrelated role is not an approved equivalent: Principal title higher seniority than target
+  - title evidence: 'Principal Software Engineer - Vector Search'
+  - seniority: not_requested; evidence: Principal
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5983861431: Principal Software Engineer - Infrastructure Platform; role relevant: False; retained for analysis: False; matched variant: none; rule: semantic_role_equivalence; Adjacent or unrelated role is not an approved equivalent: Principal title higher seniority than target
+  - title evidence: 'Principal Software Engineer - Infrastructure Platform'
+  - seniority: not_requested; evidence: Principal
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5978715858: Full Stack Software Developer (part-time work from home) - AI Trainer; role relevant: False; retained for analysis: False; matched variant: none; rule: semantic_role_equivalence; Adjacent or unrelated role is not an approved equivalent: Title differs (Software Developer) and not matched variant
+  - title evidence: 'Full Stack Software Developer (part-time work from home) - AI Trainer'
+  - seniority: not_requested; evidence: not disclosed
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5993502311: Senior Software Engineer - Performance Tuning; role relevant: False; retained for analysis: False; matched variant: none; rule: semantic_role_equivalence; Adjacent or unrelated role is not an approved equivalent: Senior title higher seniority than target
+  - title evidence: 'Senior Software Engineer - Performance Tuning'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5993502952: Senior Software Engineer - Performance Tuning; role relevant: False; retained for analysis: False; matched variant: none; rule: semantic_role_equivalence; Adjacent or unrelated role is not an approved equivalent: Senior title higher seniority than target
+  - title evidence: 'Senior Software Engineer - Performance Tuning'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5993502863: Senior Software Engineer - Performance Tuning; role relevant: False; retained for analysis: False; matched variant: none; rule: semantic_role_equivalence; Adjacent or unrelated role is not an approved equivalent: Senior title higher seniority than target
+  - title evidence: 'Senior Software Engineer - Performance Tuning'
+  - seniority: not_requested; evidence: Senior
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5993502173: Principal Software Engineer - Performance Tuning; role relevant: False; retained for analysis: False; matched variant: none; rule: semantic_role_equivalence; Adjacent or unrelated role is not an approved equivalent: Principal title higher seniority than target
+  - title evidence: 'Principal Software Engineer - Performance Tuning'
+  - seniority: not_requested; evidence: Principal
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5993502930: Principal Software Engineer - Performance Tuning; role relevant: False; retained for analysis: False; matched variant: none; rule: semantic_role_equivalence; Adjacent or unrelated role is not an approved equivalent: Principal title higher seniority than target
+  - title evidence: 'Principal Software Engineer - Performance Tuning'
+  - seniority: not_requested; evidence: Principal
+  - work_arrangement: not_requested; evidence: not disclosed
+  - candidate_eligibility: not_requested; evidence: not disclosed
+- 5993502156: Principal Software Engineer - Performance Tuning; role relevant: False; retained for analysis: False; matched variant: none; rule: semantic_role_equivalence; Adjacent or unrelated role is not an approved equivalent: Principal title higher seniority than target
+  - title evidence: 'Principal Software Engineer - Performance Tuning'
+  - seniority: not_requested; evidence: Principal
   - work_arrangement: not_requested; evidence: not disclosed
   - candidate_eligibility: not_requested; evidence: not disclosed
 
