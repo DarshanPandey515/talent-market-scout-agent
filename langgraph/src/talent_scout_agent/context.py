@@ -33,9 +33,18 @@ def request_context(request: dict) -> dict:
             key: value for key, value in request.items() if key != "raw_request"
         }
     level, _ = seniority_level(data["role"])
-    if not data["seniority"] and level:
+    if not data["seniority"] and level in {
+        "entry",
+        "mid",
+        "senior",
+        "principal",
+        "staff",
+        "lead",
+    }:
         data["seniority"] = level
-    if not data["work_mode"] and re.search(r"\bremote\b", data["role"], re.IGNORECASE):
+    if not data["work_mode"] and re.search(
+        r"(?:\(remote\)|[-–—]\s*remote)$", data["role"].strip(), re.IGNORECASE
+    ):
         data["work_mode"] = "remote"
     return data
 
