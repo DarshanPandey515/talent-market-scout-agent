@@ -63,6 +63,9 @@ def verify(name):
         if not result.get("__interrupt__"):
             break
         pending = result["__interrupt__"][0].value
+        (Path(tempfile.gettempdir()) / f"scout-pending-{name}.json").write_text(
+            json.dumps(pending, default=str)
+        )
         events.append(
             {
                 "thread_id": thread,
