@@ -12,7 +12,7 @@ from django.shortcuts import get_object_or_404
 from django.utils import timezone
 from langgraph.types import Command
 from rest_framework import status
-from rest_framework.decorators import api_view, renderer_classes
+from rest_framework.decorators import api_view, renderer_classes, throttle_classes
 from rest_framework.renderers import JSONRenderer
 from rest_framework.response import Response
 from talent_scout_agent.budget import execution_deadline
@@ -24,6 +24,7 @@ from talent_scout_agent.schemas import HiringRequest, SearchPlan
 from .models import ScoutRun, ScoutRunPosting
 from .runtime import get_graph
 from .streaming import EventStreamRenderer, encode_event, task_activity
+from .throttles import RunCreateThrottle, RunResumeThrottle
 
 HEARTBEAT_SECONDS = 15
 
@@ -232,6 +233,7 @@ def execution_response(request, run, graph_input, response_status=200):
 
 
 @api_view(["POST"])
+@throttle_classes([RunCreateThrottle])
 @renderer_classes([JSONRenderer, EventStreamRenderer])
 def create_run(request):
     try:
@@ -287,6 +289,7 @@ def get_run(request, run_id):
 
 
 @api_view(["POST"])
+@throttle_classes([RunResumeThrottle])
 @renderer_classes([JSONRenderer, EventStreamRenderer])
 def resume_run(request, run_id):
     run = get_object_or_404(ScoutRun, id=run_id, owner_id=owner_id(request))
