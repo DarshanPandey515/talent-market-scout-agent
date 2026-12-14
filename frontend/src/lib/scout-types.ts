@@ -30,11 +30,20 @@ export type Run = {
     | {
         kind: "clarification";
         questions: string[];
+        question_items?: {
+          id: string;
+          field: string;
+          text: string;
+          reason: string;
+          status: string;
+        }[];
       }
     | {
         kind: "plan_approval";
         plan: Plan;
       }
+    | { kind: "interpretation_retry"; category: string; message: string }
+    | { kind: "intake_incomplete"; message: string }
     | null;
   result_json: {
     summary: string;

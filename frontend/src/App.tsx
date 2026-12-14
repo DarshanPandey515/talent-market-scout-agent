@@ -31,15 +31,6 @@ import { PlanEditor } from "@/components/scout/plan-editor";
 import { getRun, sendRun } from "@/lib/scout-api";
 import type { Activity, Run } from "@/lib/scout-types";
 
-const answerKey = (question: string) =>
-  question.includes("remote_scope")
-    ? "remote_scope"
-    : question.toLowerCase().includes("role")
-      ? "role"
-      : question.toLowerCase().includes("country")
-        ? "country_code"
-        : "location";
-
 export function App() {
   const [run, setRun] = useState<Run | null>(null);
   const [role, setRole] = useState("");
@@ -267,59 +258,85 @@ export function App() {
                     status={busy ? "submitting" : "pending"}
                     approveLabel="Continue"
                     onApprove={() => {
-                      if (
-                        pending.questions.some(
-                          (question) => !answers[answerKey(question)]?.trim(),
-                        )
-                      ) {
-                        setError(
-                          "Please answer each question before continuing.",
-                        );
+                      const supplied = Object.fromEntries(
+                        (pending.question_items ?? [])
+                          .filter((q) => answers[q.id]?.trim())
+                          .map((q) => [q.id, answers[q.id]]),
+                      );
+                      if (!Object.keys(supplied).length) {
+                        setError("Please answer at least one question.");
                         return;
                       }
-                      act(`/api/runs/${run!.id}/resume/`, answers);
+                      act(`/api/runs/${run!.id}/resume/`, {
+                        answers: supplied,
+                      });
                     }}
                   >
                     <div className="clarification-fields">
-                      {pending.questions.map((question) =>
-                        answerKey(question) === "remote_scope" ? (
+                      {(pending.question_items ?? []).map((question) =>
+                        question.field === "remote_scope" ? (
                           <RemoteMarket
-                            key={question}
-                            value={answers.remote_scope || ""}
+                            key={question.id}
+                            value={answers[question.id] || ""}
                             onChange={(value) =>
                               setAnswers((current) => ({
                                 ...current,
-                                remote_scope: value,
+                                [question.id]: value,
                               }))
                             }
                             disabled={busy}
                           />
                         ) : (
                           <Input
-                            key={question}
+                            key={question.id}
                             label={
-                              answerKey(question) === "country_code"
-                                ? `${question} Use a two-letter country code.`
-                                : question
+                              question.field === "country_code"
+                                ? `${question.text} Use a two-letter country code.`
+                                : question.text
                             }
-                            value={answers[answerKey(question)] || ""}
+                            value={answers[question.id] || ""}
                             onChange={(value) =>
                               setAnswers((current) => ({
                                 ...current,
-                                [answerKey(question)]:
-                                  answerKey(question) === "country_code"
+                                [question.id]:
+                                  question.field === "country_code"
                                     ? value.toLowerCase()
                                     : value,
                               }))
                             }
                             disabled={busy}
-                            required
                           />
                         ),
+                      )}
+                      {!pending.question_items?.length && (
+                        <p>
+                          This saved clarification uses an older format. Start a
+                          new request to continue safely.
+                        </p>
                       )}
                     </div>
                   </ApprovalCard>
                 </MessageContent>
+              </Message>
+            )}
+            {pending?.kind === "interpretation_retry" && (
+              <Message from="assistant" id="interpretation-retry">
+                <MessageContent>
+                  <ApprovalCard
+                    title="Interpretation unavailable"
+                    description={pending.message}
+                    status={busy ? "submitting" : "pending"}
+                    approveLabel="Retry interpretation"
+                    onApprove={() =>
+                      act(`/api/runs/${run!.id}/resume/`, { action: "retry" })
+                    }
+                  />
+                </MessageContent>
+              </Message>
+            )}
+            {pending?.kind === "intake_incomplete" && (
+              <Message from="assistant" id="intake-incomplete">
+                <MessageContent>{pending.message}</MessageContent>
               </Message>
             )}
             {approval && (
