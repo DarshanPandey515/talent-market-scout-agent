@@ -36,7 +36,7 @@ def get_graph():
     pool = ConnectionPool(
         conninfo=os.environ["DATABASE_URL"],
         min_size=1,
-        max_size=5,
+        max_size=int(os.getenv("DB_POOL_MAX_SIZE", "5")),
         kwargs={"autocommit": True, "row_factory": dict_row},
     )
     atexit.register(pool.close)
