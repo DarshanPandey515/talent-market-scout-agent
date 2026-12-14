@@ -185,12 +185,14 @@ def execution_response(request, run, graph_input, response_status=200):
         response = StreamingHttpResponse(
             stream(), content_type="text/event-stream", status=response_status
         )
-        response["Cache-Control"] = "no-cache, no-transform"
+        response["Cache-Control"] = "no-store, no-cache, no-transform"
         response["X-Accel-Buffering"] = "no"
         return response
     for _ in events:
         pass
-    return Response(serialize_run(run), status=response_status)
+    response = Response(serialize_run(run), status=response_status)
+    response["Cache-Control"] = "no-store"
+    return response
 
 
 @api_view(["POST"])
@@ -243,7 +245,9 @@ def get_run(request, run_id):
                 "updated_at",
             ]
         )
-    return Response(serialize_run(run))
+    response = Response(serialize_run(run))
+    response["Cache-Control"] = "no-store"
+    return response
 
 
 @api_view(["POST"])
