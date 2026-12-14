@@ -118,6 +118,10 @@ def verify(name):
     diagnostic_path.write_text(
         json.dumps({"state": result, "events": events}, default=str)
     )
+    write_verified_result(name, result, events)
+
+
+def write_verified_result(name, result, events):
     brief = MarketBrief.model_validate(result["market_brief"])
     assert brief.request_context["raw_request"] == CASES[name], (
         "Original request changed"
