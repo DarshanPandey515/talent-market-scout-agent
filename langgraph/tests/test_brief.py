@@ -44,8 +44,8 @@ def test_zero_evidence_is_not_favourable():
     brief, metrics = report()
     assert brief.hiring_outlook.label == "Competitive"
     assert not brief.hiring_outlook.evidence_sufficient
-    assert "Insufficient evidence" in brief.hiring_outlook.reason
-    assert "placeholder" in brief.hiring_outlook.reason
+    assert "Insufficient comparable" in brief.hiring_outlook.reason
+    assert "unassessed" in brief.hiring_outlook.reason
     assert brief.recommendations.salary_band.low is None
     assert "Insufficient evidence" in render_markdown(brief, metrics)
 
@@ -85,6 +85,9 @@ def test_interpretation_cannot_invent_claims_or_skills():
         "suggested_title": "ML Engineer",
         "lead_skills": ["python"],
     }
+    from talent_scout_agent.skills import classify_candidates
+
+    brief = classify_candidates(brief)
     result = apply_interpretation(brief, selection, facts, ["ML Engineer"])
     assert facts[0] in result.summary
     with pytest.raises(ValueError):
@@ -126,9 +129,9 @@ def test_date_selected_sample_does_not_establish_hiring_difficulty():
     )
     assert result.hiring_outlook.label == "Competitive"
     assert not result.hiring_outlook.evidence_sufficient
-    assert "197" in result.hiring_outlook.reason
-    assert "not independent evidence" in result.hiring_outlook.reason
-    assert "comparative demand benchmark" in result.hiring_outlook.reason
+    assert "197" in " ".join(result.run_notes.assumptions)
+    assert "not independent evidence" in " ".join(result.run_notes.assumptions)
+    assert "comparative demand benchmark" in " ".join(result.run_notes.assumptions)
 
 
 def test_exports_retain_skill_excerpts_dates_and_recommendation_confidence():
