@@ -13,7 +13,9 @@ from rest_framework.decorators import api_view, renderer_classes
 from rest_framework.renderers import JSONRenderer
 from rest_framework.response import Response
 from talent_scout_agent.budget import execution_deadline
+from talent_scout_agent.failures import classify
 from talent_scout_agent.graph import country_for_location
+from talent_scout_agent.intake import validate_answers
 from talent_scout_agent.schemas import HiringRequest, SearchPlan
 
 from .models import ScoutRun, ScoutRunPosting
@@ -133,8 +135,15 @@ def execute(run, graph_input):
         run.finished_at = timezone.now()
         run.save()
         raise
-    except Exception as error:
-        logging.getLogger(__name__).exception("Scout run %s failed", run.id)
+    except Exception as error:  # noqa: BLE001 - persist all terminal failures without logging sensitive exception bodies
+        logging.getLogger(__name__).error(
+            "Scout run failed",
+            extra={
+                "run_id": str(run.id),
+                "exception_type": type(error).__name__,
+                "category": classify(error),
+            },
+        )
         run.status = ScoutRun.Status.FAILED
         run.pending_interrupt = None
         run.error_code = type(error).__name__
@@ -247,9 +256,21 @@ def resume_run(request, run_id):
         )
     if run.pending_interrupt.get("kind") == "clarification":
         try:
-            HiringRequest.model_validate({**run.request_data, **dict(request.data)})
+            validate_answers(
+                dict(request.data),
+                run.pending_interrupt.get("question_items", []),
+                run.request_data,
+            )
         except ValueError as error:
             return Response({"error": str(error)}, status=status.HTTP_400_BAD_REQUEST)
+    if run.pending_interrupt.get("kind") == "interpretation_retry" and dict(
+        request.data
+    ) != {"action": "retry"}:
+        return Response({"error": "Expected an explicit retry action"}, status=400)
+    if run.pending_interrupt.get("kind") == "intake_incomplete":
+        return Response(
+            {"error": "Intake is incomplete; start a new request"}, status=409
+        )
     if run.pending_interrupt.get("kind") == "plan_approval" and request.data.get(
         "action"
     ) not in {"approve", "edit"}:

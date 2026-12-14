@@ -15,6 +15,8 @@ def encode_event(kind, payload):
 STAGES = {
     "load_preferences": ("understand", "Loading saved preferences"),
     "assess_request": ("understand", "Understanding the hiring request"),
+    "retry_interpretation": ("understand", "Waiting to retry request interpretation"),
+    "incomplete_intake": ("understand", "Request needs more detail"),
     "ask_clarification": ("understand", "Clarifying the hiring request"),
     "draft_plan": ("plan", "Preparing the search plan"),
     "approve_plan": ("plan", "Reviewing search permission"),
