@@ -142,3 +142,16 @@ def test_context_failure_splits_batch_once_and_preserves_evidence(monkeypatch):
     assert result["market_metrics"]["analysed_count"] == 4
     assert result["market_brief"]["run_notes"]["failed_batches"] == ["0"]
     assert "context_limit" in result["brief_markdown"]
+
+
+def test_timeout_without_response_preserves_category(monkeypatch):
+    from pydantic_ai.exceptions import RunTimedOut
+
+    calls = setup_provider(
+        monkeypatch, [RunTimedOut("timeout"), RunTimedOut("timeout")]
+    )
+    with pytest.raises(ProviderFailures) as caught:
+        providers.run_structured("data", str)
+    assert len(calls) == 2
+    assert classify(caught.value) == "timeout"
+    assert all(isinstance(error, RunTimedOut) for error in caught.value.errors)

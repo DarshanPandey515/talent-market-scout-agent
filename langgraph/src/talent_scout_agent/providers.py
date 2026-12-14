@@ -4,6 +4,7 @@ import os
 import random
 import time
 
+import httpx
 from pydantic_ai import Agent, ModelRetry, NativeOutput, Tool, UsageLimits
 from pydantic_ai.models import infer_model
 
@@ -112,8 +113,10 @@ def run_structured(
                     break
                 retry_after = getattr(error, "retry_after", None)
                 if retry_after is None:
-                    headers = getattr(error, "headers", None) or getattr(
-                        getattr(error, "response", None), "headers", {}
+                    headers = getattr(error, "headers", None) or (
+                        error.response.headers
+                        if isinstance(error, httpx.HTTPStatusError)
+                        else {}
                     )
                     try:
                         retry_after = float(headers.get("retry-after", ""))
