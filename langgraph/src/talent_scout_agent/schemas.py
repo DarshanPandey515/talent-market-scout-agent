@@ -134,21 +134,60 @@ class BriefInterpretation(BaseModel):
     recommendation_fact_ids: list[int] = Field(min_length=1, max_length=3)
 
 
+class ClarificationQuestion(BaseModel):
+    field: Literal[
+        "role",
+        "location",
+        "country_code",
+        "seniority",
+        "work_mode",
+        "currency",
+        "remote_scope",
+    ]
+    text: str = Field(min_length=1, max_length=300)
+    reason: str = Field(min_length=1, max_length=400)
+    necessity: Literal[
+        "ambiguous_meaning",
+        "required_field",
+        "unsupported_market",
+        "optional_preference",
+    ]
+    answer_unresolved: bool = False
+
+
 class RequestInterpretation(BaseModel):
+    is_search_ready: bool
+    ambiguity_reason: str | None = None
     role: str
+    location: str
+    country_code: str = Field(default="", pattern=r"^$|^[a-z]{2}$")
     title_variants: list[str] = Field(min_length=1, max_length=5)
     inclusions: list[str] = Field(default_factory=list)
     exclusions: list[str] = Field(default_factory=list)
-    questions: list[str] = Field(default_factory=list, max_length=3)
+    questions: list[ClarificationQuestion] = Field(default_factory=list, max_length=3)
 
 
 class HiringOutlook(BaseModel):
     label: Literal["Favourable", "Competitive", "Hard to fill"]
-    reason: str
+    reason: str = Field(min_length=1, max_length=160)
     evidence_sufficient: bool = False
+
+    @field_validator("reason")
+    @classmethod
+    def concise_reason(cls, value):
+        if (
+            not value.strip()
+            or "\n" in value
+            or "\r" in value
+            or len(value.split()) > 25
+        ):
+            raise ValueError("Outlook reason must be one line of at most 25 words")
+        return value
 
 
 class RunNotes(BaseModel):
+    execution_trace: list[dict] = Field(default_factory=list)
+    clarification_history: list[dict] = Field(default_factory=list)
     questions_and_answers: list[str]
     postings_retrieved: int
     postings_analysed: int
@@ -158,7 +197,28 @@ class RunNotes(BaseModel):
     provider_errors: list[str]
 
 
+class SkillClassification(BaseModel):
+    canonical_name: str
+    category: Literal[
+        "technical_skill",
+        "tool",
+        "methodology",
+        "professional_competency",
+        "domain_context",
+        "role_label",
+        "generic_term",
+        "unknown",
+    ]
+    confidence: Literal["high", "medium", "low"]
+    evidence_posting_ids: list[str] = Field(min_length=1)
+
+
+class SkillClassifications(BaseModel):
+    candidates: list[SkillClassification]
+
+
 class MarketBrief(BaseModel):
+    skill_candidates: list[dict] = Field(default_factory=list)
     summary: str
     request_context: dict = Field(default_factory=dict)
     search_context: dict = Field(default_factory=dict)
