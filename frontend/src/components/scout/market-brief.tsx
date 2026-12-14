@@ -143,7 +143,11 @@ export function MarketBrief({ run }: { run: Run }) {
             <div className="brief-metrics">
               <div>
                 <span>Hiring outlook</span>
-                <strong>{brief.hiring_outlook.label}</strong>
+                <strong>
+                  {brief.hiring_outlook.evidence_sufficient === false
+                    ? "Hiring difficulty unassessed"
+                    : brief.hiring_outlook.label}
+                </strong>
               </div>
               <div>
                 <span>Salary sample</span>
