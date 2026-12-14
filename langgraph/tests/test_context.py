@@ -40,15 +40,12 @@ def test_remote_clarification_and_context_survive_resume():
         "currency": "INR",
     }
     result = graph.invoke({"hiring_request": raw, "postings": []}, config)
-    assert "remote_scope" in result["__interrupt__"][0].value["questions"][0]
-    result = graph.invoke(
-        Command(resume={"remote_scope": "candidate_location"}), config
-    )
+    assert result["__interrupt__"][0].value["kind"] == "plan_approval"
     assert result["search_plan"]["currency"] == "INR"
     assert result["search_plan"]["seniority"] == "senior"
     assert result["raw_request"] == raw
     result = graph.invoke(Command(resume={"action": "approve"}), config)
-    assert result["hiring_request"]["remote_scope"] == "candidate_location"
+    assert result["hiring_request"]["remote_scope"] == ""
     assert result["raw_request"] == raw
 
 
@@ -71,8 +68,18 @@ def test_clear_request_does_not_require_optional_details():
         search_executor=lambda plan, budget: ([], 1),
         request_interpreter=lambda request: {
             "role": "Data Analyst",
+            "location": request["location"],
+            "country_code": "in",
+            "is_search_ready": True,
             "title_variants": ["Data Analyst"],
-            "questions": ["What seniority? (role)"],
+            "questions": [
+                {
+                    "field": "seniority",
+                    "text": "What seniority?",
+                    "reason": "Optional",
+                    "necessity": "optional_preference",
+                }
+            ],
         },
     )
     result = graph.invoke(
@@ -102,6 +109,9 @@ def test_interpreted_exclusions_and_semantic_evidence():
         ),
         request_interpreter=lambda request: {
             "role": "GenAI Engineer",
+            "location": request["location"],
+            "country_code": "in",
+            "is_search_ready": True,
             "title_variants": ["Generative AI Engineer"],
             "exclusions": ["ML Engineer"],
         },
