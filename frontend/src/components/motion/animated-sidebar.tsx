@@ -113,6 +113,7 @@ export function AnimatedSidebarProvider({
   }, [desktopOpen, isMobile, mobileOpen, setOpen, setOpenMobile]);
   useEffect(() => {
     const handleShortcut = (event: KeyboardEvent) => {
+      if (typeof event.key !== "string") return;
       if (
         event.key.toLowerCase() === SIDEBAR_KEYBOARD_SHORTCUT &&
         (event.metaKey || event.ctrlKey)
