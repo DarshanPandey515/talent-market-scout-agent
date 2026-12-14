@@ -9,6 +9,8 @@ class EventStreamRenderer(JSONRenderer):
 
 
 def encode_event(kind, payload):
+    if kind == "keepalive":
+        return ": keepalive\n\n"
     return f"event: {kind}\ndata: {json.dumps(payload, ensure_ascii=False)}\n\n"
 
 

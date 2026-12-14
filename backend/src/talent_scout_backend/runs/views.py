@@ -1,9 +1,12 @@
 import logging
 import os
+import queue
+import threading
 import time
+from contextvars import copy_context
 from datetime import timedelta
 
-from django.db import transaction
+from django.db import close_old_connections, transaction
 from django.http import StreamingHttpResponse
 from django.shortcuts import get_object_or_404
 from django.utils import timezone
@@ -21,6 +24,8 @@ from talent_scout_agent.schemas import HiringRequest, SearchPlan
 from .models import ScoutRun, ScoutRunPosting
 from .runtime import get_graph
 from .streaming import EventStreamRenderer, encode_event, task_activity
+
+HEARTBEAT_SECONDS = 15
 
 
 def owner_id(request):
@@ -91,17 +96,48 @@ def execute(run, graph_input):
         }
         result = {}
         interrupted = []
-        for mode, data in graph.stream(
-            graph_input, config, stream_mode=["tasks", "values", "updates"]
-        ):
-            if mode == "tasks":
-                event = task_activity(data)
-                if event:
-                    yield "activity", append_activity(run, event)
-            elif mode == "values":
-                result = data
-            elif mode == "updates" and "__interrupt__" in data:
-                interrupted = data["__interrupt__"]
+        pending = queue.Queue()
+        stop = threading.Event()
+
+        def pump():
+            stream = graph.stream(
+                graph_input, config, stream_mode=["tasks", "values", "updates"]
+            )
+            try:
+                for item in stream:
+                    if stop.is_set():
+                        break
+                    pending.put(item)
+            except Exception as error:  # noqa: BLE001
+                pending.put((None, error))
+            finally:
+                stream.close()
+                close_old_connections()
+                pending.put((None, None))
+
+        context = copy_context()
+        threading.Thread(target=context.run, args=(pump,), daemon=True).start()
+        try:
+            while True:
+                try:
+                    mode, data = pending.get(timeout=HEARTBEAT_SECONDS)
+                except queue.Empty:
+                    yield "keepalive", None
+                    continue
+                if mode is None:
+                    if data is not None:
+                        raise data
+                    break
+                if mode == "tasks":
+                    event = task_activity(data)
+                    if event:
+                        yield "activity", append_activity(run, event)
+                elif mode == "values":
+                    result = data
+                elif mode == "updates" and "__interrupt__" in data:
+                    interrupted = data["__interrupt__"]
+        finally:
+            stop.set()
         run.request_data = result.get("hiring_request", run.request_data)
         run.run_notes = result.get("run_notes", [])
         if interrupted:

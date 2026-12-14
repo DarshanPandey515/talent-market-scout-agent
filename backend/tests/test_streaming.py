@@ -1,4 +1,6 @@
 import json
+import time
+from types import SimpleNamespace
 
 import pytest
 from django.test import Client
@@ -249,3 +251,24 @@ def test_stream_tracks_parallel_analysis_tasks(client, monkeypatch):
     assert len(started) == 5
     assert started == finished
     assert completed[-1][1]["status"] == "COMPLETED"
+
+
+@pytest.mark.django_db(transaction=True)
+def test_stream_emits_keepalive_while_graph_waits(client, monkeypatch):
+    class SlowGraph:
+        def stream(self, *args, **kwargs):
+            time.sleep(0.05)
+            yield "values", {}
+            yield (
+                "updates",
+                {
+                    "__interrupt__": [
+                        SimpleNamespace(value={"kind": "plan_approval", "plan": {}})
+                    ]
+                },
+            )
+
+    monkeypatch.setattr(views, "get_graph", lambda: SlowGraph())
+    monkeypatch.setattr(views, "HEARTBEAT_SECONDS", 0.01)
+    chunks = [chunk.decode() for chunk in start(client).streaming_content]
+    assert any(chunk.startswith(": keepalive") for chunk in chunks)
