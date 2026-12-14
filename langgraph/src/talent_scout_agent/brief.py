@@ -1,3 +1,5 @@
+import json
+
 from .analysis import normalize_skill, skill_excerpt
 from .schemas import (
     HiringOutlook,
@@ -53,7 +55,7 @@ def build_brief(
             if isinstance(item.get("provider_matching_count"), int)
         )
     )
-    reason = (
+    outlook_details = (
         "Insufficient evidence for a comparative hiring outlook. Competitive is an unassessed schema placeholder, not a supported conclusion about hiring conditions. "
         + (
             "No relevant postings were retained. "
@@ -69,6 +71,8 @@ def build_brief(
         )
         + "Posting recency is descriptive of the selected date windows, not independent evidence of unusually high demand. No comparative demand benchmark, candidate-supply, or time-to-hire evidence is available."
     )
+    reason = "Insufficient comparable market and candidate-supply data; hiring difficulty remains unassessed."
+    notes = [*notes, "Assumption: " + outlook_details]
     band = SalaryBand(
         low=metrics.salary_p25,
         high=metrics.salary_p75,
@@ -141,7 +145,7 @@ def build_brief(
         )
     if request.get("work_mode") == "remote":
         assumptions.append(
-            f"Remote market requested: {request.get('remote_scope') or 'unresolved'}. Actual queries are limited to {plan.get('location', request['location'])}, {plan.get('country_code', request.get('country_code', 'unknown country')).upper()} on Adzuna; this is not a global remote search. Advertisement location does not prove candidate eligibility; only explicit compatibility evidence confirms preferences."
+            f"Remote market requested: {request.get('remote_scope') or 'unspecified'}. Actual queries are limited to {plan.get('location', request['location'])}, {plan.get('country_code', request.get('country_code', 'unknown country')).upper()} on Adzuna; this is not a global remote search. Advertisement location does not prove candidate eligibility; only explicit compatibility evidence confirms preferences."
         )
     if len(ids) < plan.get("target_postings", 50):
         assumptions.append(
@@ -184,7 +188,7 @@ def build_brief(
         recommendations=Recommendations(
             suggested_title=request["role"],
             salary_band=band,
-            lead_skills=[skill for skill, _ in metrics.top_skills[:5]],
+            lead_skills=[],
             lead_skills_confidence=skill_confidence,
         ),
         hiring_outlook=HiringOutlook(
@@ -277,7 +281,7 @@ def render_markdown(brief: MarketBrief, metrics: MarketMetrics) -> str:
         f"- Lead skills ({brief.recommendations.lead_skills_confidence} confidence): {', '.join(brief.recommendations.lead_skills) or 'Insufficient evidence'}",
         f"- Salary band: {salary_text}",
         f"- Rationale: {brief.recommendation_reason}",
-        f"- Hiring outlook: {brief.hiring_outlook.label}. {brief.hiring_outlook.reason}",
+        f"- Hiring outlook: {brief.hiring_outlook.label if brief.hiring_outlook.evidence_sufficient else 'Hiring difficulty unassessed'}. {brief.hiring_outlook.reason}",
         f"- Outlook evidence sufficient: {'yes' if brief.hiring_outlook.evidence_sufficient else 'no'}",
         "",
         "## Run notes",
@@ -294,6 +298,22 @@ def render_markdown(brief: MarketBrief, metrics: MarketMetrics) -> str:
     ):
         lines += ["", f"### {heading}", ""] + [
             f"- {entry}" for entry in entries or ["None"]
+        ]
+    lines += ["", "## Skill classification", ""]
+    for candidate in brief.skill_candidates:
+        lines.append(
+            f"- {candidate['canonical_name']}: {candidate['category']}; {candidate['posting_count']} postings; extraction confidence {candidate['extraction_confidence']}; classification confidence {candidate['classification_confidence']}; recommendation eligible: {candidate['recommendation_eligible']}"
+        )
+    lines += ["", "## Clarification records", ""]
+    for question in brief.run_notes.clarification_history:
+        lines.append(
+            f"- {question['id']} ({question['field']}): {question['text']} Status: {question['status']}; answer: {question.get('answer') or 'unanswered'}; reason: {question['reason']}"
+        )
+    if brief.run_notes.execution_trace:
+        lines += ["", "## Verification execution trace", ""]
+        lines += [
+            f"- {json.dumps(event, ensure_ascii=False)}"
+            for event in brief.run_notes.execution_trace
         ]
     lines += ["", "## Sources", ""]
     for source in brief.sources:
@@ -353,7 +373,11 @@ def apply_interpretation(
         raise ValueError("Duplicate summary fact")
     if selection.suggested_title not in allowed_titles:
         raise ValueError("Interpretation changes the approved role")
-    skills = {skill for skill, _ in brief.metrics.top_skills}
+    skills = {
+        candidate["canonical_name"]
+        for candidate in brief.skill_candidates
+        if candidate.get("recommendation_eligible")
+    }
     if not set(selection.lead_skills) <= skills or len(
         set(selection.lead_skills)
     ) != len(selection.lead_skills):
@@ -366,12 +390,19 @@ def apply_interpretation(
         facts[index] for index in selection.recommendation_fact_ids
     )
     brief.recommendations.suggested_title = selection.suggested_title
-    brief.recommendations.lead_skills = selection.lead_skills
-    counts = dict(brief.metrics.top_skills)
+    counts = {c["canonical_name"]: c["posting_count"] for c in brief.skill_candidates}
+    brief.recommendations.lead_skills = sorted(
+        selection.lead_skills, key=lambda name: (-counts[name], name)
+    )
     brief.recommendations.lead_skills_confidence = min(
         (
-            confidence(counts[skill], bool(brief.run_notes.failed_batches))
-            for skill in selection.lead_skills
+            value
+            for candidate in brief.skill_candidates
+            if candidate["canonical_name"] in selection.lead_skills
+            for value in (
+                candidate["extraction_confidence"],
+                candidate["classification_confidence"],
+            )
         ),
         key={"low": 0, "medium": 1, "high": 2}.get,
         default="low",
