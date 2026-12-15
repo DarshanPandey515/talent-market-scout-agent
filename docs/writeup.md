@@ -1,79 +1,44 @@
-# Talent Market Scout — Design write-up
+# Talent Market Scout Agent — Technical Write-up
 
-## Architecture (high level)
+## 1. Architecture
 
-The agent is a **LangGraph StateGraph** with a typed schema. It takes a hiring request, clarifies what it needs, fetches real postings, analyses them, and outputs a market brief.
+The application uses a LangGraph StateGraph to orchestrate the talent market research workflow. A typed state schema maintains the original request, normalized requirements, search plan, retrieved postings, batch analysis results, and final report.
 
-```
-graph TD
-    A[Hiring request] --> B{Clear request?}
-    B -- Yes --> C[Fetch & analyse postings]
-    B -- No --> D[Ask clarifying questions]
-    D --> E[User answers]
-    E --> C
-    C --> E[Generate brief]
-```
+The workflow consists of request assessment, clarification, search planning, job retrieval, coverage evaluation, parallel analysis, metric computation, and report generation.
 
-- **State** is checkpointed in PostgreSQL so a paused run resumes on the same thread after a page refresh.
-- Two conditional edges route the flow: *clarify or skip*, and *enough postings or fetch again*.
-- Postings are split into batches so the LLM never exceeds the context window (≈8000 chars).
-- The brief is generated through Pydantic models — JSON and Markdown come from the same validated structure.
+Django REST Framework exposes the backend API, while React provides the user interface. Adzuna supplies real job postings. PostgreSQL stores application data and LangGraph checkpoints.
 
-## Human-in-the-loop
+The LLM integration uses Groq as the primary provider, with OpenRouter and Google configured as fallback providers.
 
-- If the request is ambiguous (e.g. "Engineer" could be software, civil, or mechanical), the graph pauses and asks 1–3 targeted questions.
-- The user's answers are bound to structured question IDs; partial answers leave unanswered IDs pending.
-- `Command(resume=...` continues the same checkpointed thread — the workflow survives a browser refresh.
-- Clear requests proceed without questions; ambiguous ones always pause before gathering postings.
+## 2. Human-in-the-Loop
 
-## Evidence and output
+The agent does not silently guess when essential request information is ambiguous.
 
-- **Role relevance** is evaluated separately from seniority, work arrangement, and candidate eligibility.
-- **Known preference conflicts** are excluded; **unknown** evidence remains unknown.
-- **Skills** are extracted with exact supporting quotes; aliases (e.g. Postgres/PSQL) are normalised to one canonical skill per posting.
-- **Salary**: only employer-disclosed ranges are used. No annualisation, no currency conversion, no fabrication. If insufficient disclosed data exists, the brief says so.
-- The brief always reports: disclosure share, percentile over disclosed ranges only, and which provenance is excluded.
+LangGraph's `interrupt()` pauses execution and presents clarification questions to the user. The frontend collects the answers and resumes the same workflow using `Command(resume=...)` and the existing thread ID.
 
-## Failure modes (honest)
+A PostgreSQL checkpointer preserves the graph state across interruptions, allowing the workflow to continue without repeating completed steps.
 
-- Niche roles or small locations may yield very few postings; the brief notes how many were retrieved and analysed.
-- LLM timeouts and malformed output are handled with retries and a deterministic rule-based fallback (skill extraction).
-- API rate limits are tracked; after exhausting retries, the brief continues with whatever was collected and flags the degradation.
-- Empty samples explicitly mark "insufficient evidence" rather than claiming favourable conditions.
+A second approval point allows the user to review or edit the proposed search plan before job retrieval.
 
-## What’s next (future improvements)
+## 3. Failure Modes and Recovery
 
-- Add a **LangGraph Store** so user preferences (currency, remote scope) persist across separate hiring runs.
-- Broaden the skill-extraction vocabulary with a documented fallback vocabulary.
-- Add a second user-approval pause before the search plan is executed.
-- Add currency conversion when the requested currency has comparable disclosed data.
+The implementation handles uncertainty and failures at multiple stages:
 
-## Evaluation checklist (what the assessment reviews)
+- **Ambiguous requests:** Pause for clarification instead of proceeding with unsupported assumptions.
+- **Insufficient search coverage:** Evaluate retrieved postings and broaden the search within bounded retry limits.
+- **Provider failures:** Classify errors and retry supported transient failures with bounded attempts.
+- **Context-limit failures:** Split oversized analysis batches into smaller batches and retry.
+- **Failed batch analysis:** Use deterministic skill extraction as a fallback when LLM analysis cannot complete.
+- **Insufficient evidence:** Avoid unsupported salary and market conclusions; distinguish missing evidence from negative findings.
 
-| Criterion | What’s verified |
-|---|---|
-| Graph architecture & state design | Typed StateGraph, clear nodes/edges, routing decisions in the graph |
-| Human-in-the-loop & robustness | Pause happens at the right moment, resumes correctly, edge cases don't crash |
-| Output quality | Every number traces back to real postings; no fabricated salary bands |
-| Prompting & structured output | Reliable prompts, Pydantic models, not free-text parsing |
-| Code quality & README | Readable code, setup instructions, no secrets committed |
-| Good to have & stretch | LangGraph Store for long-term memory (not in 3-day scope) |
-| Write-up | Clear reasoning, honest self-assessment |
+For larger result sets, LangGraph's `Send` API dispatches independent posting batches for parallel analysis. The results are aggregated before final metric computation.
 
-## Files to know
+## 4. What's Next
 
-| Path | Purpose |
-|---|---|
-| `langgraph/src/talent_scout_agent/graph.py` | StateGraph, nodes, conditional edges, interrupt/resume |
-| `langgraph/src/talent_scout_agent/brief.py` | Pydantic models, brief generation, Markdown render |
-| `langgraph/src/talent_scout_agent/analysis.py` | Batch analysis, skill extraction, salary computation |
-| `langgraph/src/talent_scout_agent/providers.py` | LLM calls, retries, fallback on model failure |
-| `backend/src/talent_scout_backend/urls.py` | API routes: POST /api/runs/, GET /api/runs/{id}/, POST /api/runs/{id}/resume/ |
-| `backend/Dockerfile` | Gunicorn CMD with `$PORT`, gthread workers, SSE safety |
-| `frontend/vercel.json` | Rewrites `/api/:path*` → Railway URL (trailing-slash fix) |
-| `samples/ai-fresher/` | Clear request sample — goes straight through |
-| `samples/ambiguous/` | Ambiguous request sample — triggers clarification pause |
+The next improvement would be cross-run user memory using LangGraph Store.
 
----
+Current PostgreSQL checkpointing provides execution-level persistence: it allows an interrupted workflow to resume. It does not automatically preserve user preferences across separate workflows.
 
-*3-day individual project. The full assessment PDF is at `docs/deployment.md` (removed from repo per submission rules). The write-up above is concise and intentionally high-level so any reviewer — technical or not — can understand the core design.*
+A LangGraph Store integration could persist reusable preferences such as salary currency, preferred locations, seniority, and work mode across new requests.
+
+Other improvements include integrating additional job data providers, expanding market coverage, and improving salary evidence normalization.
