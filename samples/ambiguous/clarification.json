@@ -1,0 +1,23 @@
+{
+  "status": "interrupted",
+  "thread_id": "ef3efbe0-78c1-49d5-8826-8cc0a05feba7",
+  "reason": "The requested role is ambiguous and the search country was not specified.",
+  "questions": [
+    {
+      "id": "q1-role",
+      "field": "role",
+      "text": "What specific discipline or function does the Engineer role refer to?",
+      "reason": "Role 'Engineer' is ambiguous across multiple disciplines.",
+      "necessity": "required_field",
+      "round": 1
+    },
+    {
+      "id": "q1-country_code",
+      "field": "country_code",
+      "text": "What is the ISO country code for the location?",
+      "reason": "Country code not specified.",
+      "necessity": "required_field",
+      "round": 1
+    }
+  ]
+}
